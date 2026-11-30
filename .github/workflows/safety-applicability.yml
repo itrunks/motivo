@@ -1,0 +1,16 @@
+name: Safety applicability
+on:
+  push:
+    branches: [stage8-catalogue-local]
+    paths:
+      - 'scripts/validate_safety_applicability.py'
+      - '.github/workflows/safety-applicability.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/validate_safety_applicability.py
