@@ -359,3 +359,7 @@ Import contract CI passed at 537ff24. Independently observed Fronx and Venue OEM
 
 ## Stage 3 alternative source checkpoint
 All four CI workflows passed at ce0b33d. Wikidata structured data CC0 verified; three global identity matches (Venue, i20, Fronx) recorded, not current India availability. NHTSA vPIC US scope, OGD India dataset-specific review pending, VAHAN authorization constraints, existing provider contract unverified. Zero promotions; 251 quarantined. No Firebase writes. See stage3-alternative-sources-2026-11-30.json.
+
+
+## Wikidata ingestion checkpoint
+Bounded cached Action API adapter implemented. Live execution environment DNS resolution failed; zero new matched identities, 251 queued, no availability inferred. OGD catalogue search found aggregate vehicle registration reports, not suitable model-level evidence. Adapter execution and tests pending. No Firebase writes.
