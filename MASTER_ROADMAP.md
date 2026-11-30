@@ -433,3 +433,7 @@ Baseline repository/emulator CI 46402619447 passed. Opt-in loopback web loader a
 ### Browser emulator checkpoint
 
 CI 46403046987 and 46403047153 passed; static regression artifact 15371131924 retrieved. Local refresh and real browser/emulator tests for empty, populated, invalid pointer, retry and rollback refresh added; CI pending. Server immutability architecture documented, not deployed. Loading-state timing assertion remains pending. No OEM checks or production writes.
+
+### Local publisher QA checkpoint
+
+At commit 872ba37, normalized validation and offline planner tests passed in run 46403819440. Emulator publisher tests and live browser run 46403819357 are pending. No new screenshots available at inspection. Create-only publisher and overwrite rejection test are implemented but not yet verified. Production launch remains NO GO.
