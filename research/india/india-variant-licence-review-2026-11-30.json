@@ -1,0 +1,50 @@
+{
+  "checkedAt": "2026-11-30",
+  "priorCI": {
+    "run": 46408894216,
+    "conclusion": "success"
+  },
+  "sources": [
+    {
+      "id": "motorkhoj",
+      "url": "https://motorkhoj.in/",
+      "termsReviewed": [
+        "https://www.motorkhoj.in/privacy"
+      ],
+      "publisher": "Wolooka Technologies",
+      "reportedCars": 828,
+      "reportedVariantsAllVehicleTypes": 7903,
+      "licence": null,
+      "api": null,
+      "download": null,
+      "sourceRegisterAccess": "attempt failed",
+      "decision": "hold redistribution rights and field provenance"
+    },
+    {
+      "id": "autoplus_sample",
+      "url": "https://huggingface.co/datasets/kireetialugunulla/India-Auto-Spec-Taxonomy-Sample",
+      "licence": "Apache-2.0",
+      "licenceUrl": "https://www.apache.org/licenses/LICENSE-2.0",
+      "sampleRowsVisible": 5,
+      "formats": [
+        "json",
+        "parquet"
+      ],
+      "fileTreeAccess": "attempt failed",
+      "fieldSourceUrlsVisible": false,
+      "decision": "hold import pending upstream rights and field-specific provenance; licence claim recorded"
+    },
+    {
+      "id": "apex_db",
+      "url": "https://apex-db.org/sources",
+      "licenceUrl": "https://apex-db.org/docs/license",
+      "downloadInfo": "https://apex-db.org/vehicle-specifications-database-download",
+      "reportedVariants": 43077,
+      "indiaSpecificCoverage": "not established",
+      "decision": "exclude aggregate; explicit customer-facing and redistribution restrictions without enterprise unlock"
+    }
+  ],
+  "eligibleRecordsRetrieved": 0,
+  "productionApproved": 0,
+  "productionWrites": 0
+}
