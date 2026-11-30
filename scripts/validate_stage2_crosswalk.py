@@ -26,3 +26,12 @@ for path in {r['evidence_path'] for r in links}:
         for u in [m.get('observations',{}).get('brochure'),m.get('observations',{}).get('price_conflict_source'),m.get('observations',{}).get('maintenance',{}).get('source_url')]:
             if u: assert (m['brand'],m['model'],u) in seen, u
 print(f'PASS: {len(registry)} sources, {len(links)} mappings')
+
+# Optional gaps are nonblocking; legacy unverified status remains readable.
+for path in {r['evidence_path'] for r in links}:
+    for m in json.loads((root/path).read_text())['models']:
+        for gap in m.get('gaps', []):
+            if isinstance(gap, dict) and gap.get('status') == 'not_available':
+                assert gap.get('reason'), 'Unavailable field requires explanation'
+            if isinstance(gap, dict) and gap.get('status') == 'not_supported':
+                assert gap.get('source_url'), 'Explicit absence requires OEM evidence'
