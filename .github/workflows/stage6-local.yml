@@ -1,7 +1,7 @@
 name: Stage 6 local validation
 on:
   push:
-    branches: [stage6-firebase-local]
+    branches: [stage6-firebase-local, stage8-catalogue-local]
   workflow_dispatch:
 permissions:
   contents: read
@@ -22,4 +22,5 @@ jobs:
       - run: node scripts/test_catalogue_local.cjs
       - run: npm install
       - run: npm install --no-save --package-lock=false firebase-tools @firebase/rules-unit-testing
-      - run: npx firebase emulators:exec --only firestore --project demo-motivo-local --config firebase.local.json "node scripts/test_firestore_local.cjs"
+      - run: npx tsc src/data/catalogueRepository.ts --target es2022 --module commonjs --outDir .local-test --skipLibCheck
+      - run: npx firebase emulators:exec --only firestore --project demo-motivo-local --config firebase.local.json "node scripts/test_firestore_local.cjs && node scripts/test_catalogue_repository.cjs"
