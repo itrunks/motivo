@@ -1,0 +1,3 @@
+import type {Vehicle} from '@/types/vehicle';
+const base:Vehicle={id:'qa-a',brand:'QA Synthetic',name:'Alpha',variant:'Test trim',bodyStyle:'Hatchback',fuel:'Petrol',transmission:'Manual',priceLabel:'Test price',priceLakhs:10,claimedMileage:null,realWorldMileage:null,engine:null,dataStatus:'approved',features:{ABS:true,ESC:false},priorityScores:{Safety:90,Mileage:90,Performance:90}};
+export const demoVehicles:Vehicle[]=[base,{...base,id:'qa-b',name:'Beta',priceLakhs:12,features:{ABS:null,ESC:true},priorityScores:{}},{...base,id:'qa-c',name:'Gamma',fuel:'Diesel',priceLakhs:14,features:{ABS:false},priorityScores:{Safety:60,Mileage:60,Performance:60}},{...base,id:'qa-hidden',name:'Hidden',dataStatus:'quarantined'}];
