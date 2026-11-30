@@ -403,3 +403,7 @@ Separate stage6-firebase-local branch: proposed rules and demo-project emulator 
 ### Stage 6 normalized validation checkpoint
 
 Reuses normalized catalogue validator with actual source registry, requires published lineage, exact collection structure and safety variant/model consistency; emits offline checksum and no activation. Rollback validates current version and integer target count. Browser selected-state test identifiers added across branches after repeated assertion failures. CI pending; production rules unchanged. No OEM checks or deployment.
+
+### E2E checkpoint
+
+Stage 4 Chromium smoke passed (46400321882). Stage 6 integrated local validation passed (46400442054). Stage 5 consent browser fix awaits CI. Stage 7 isolated synthetic fixture matrix implemented on stage7-e2e; production data unchanged. Chromium, Firefox and WebKit results pending. No deployment.
