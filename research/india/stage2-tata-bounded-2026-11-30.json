@@ -1,0 +1,1029 @@
+{
+  "retrieval_scope": "Official indexed OEM evidence retrieved 2026-11-30",
+  "models": [
+    {
+      "brand": "Tata Motors",
+      "model": "Sierra",
+      "source_url": "https://dealer-locator.cars.tatamotors.com/tata-motors-cars-showroom-kaveri-garage-piratiyur-car-dealer-piratiyur-tiruchirappalli-77044/Home",
+      "checked_at": "2026-11-30",
+      "status": "bounded_oem_identity_evidence",
+      "publication_review": "pending",
+      "observations": {
+        "model_named_in_source": true,
+        "evidence_type": "OEM dealer catalogue"
+      },
+      "gaps": [
+        {
+          "field": "exact_variant_matrix",
+          "status": "not_available",
+          "reason": "Not established in bounded identity review"
+        },
+        {
+          "field": "variant_feature_applicability",
+          "status": "not_available",
+          "reason": "Not established in bounded identity review"
+        },
+        {
+          "field": "current_variant_prices",
+          "status": "not_available",
+          "reason": "Not established in bounded identity review"
+        },
+        {
+          "field": "NVH",
+          "status": "not_available",
+          "reason": "Not established in bounded identity review"
+        },
+        {
+          "field": "suspension_tuning",
+          "status": "not_available",
+          "reason": "Not established in bounded identity review"
+        },
+        {
+          "field": "real_world_efficiency",
+          "status": "not_available",
+          "reason": "Not established in bounded identity review"
+        },
+        {
+          "field": "ownership_cost",
+          "status": "not_available",
+          "reason": "Not established in bounded identity review"
+        },
+        {
+          "field": "OEM_accessories",
+          "status": "not_available",
+          "reason": "Not established in bounded identity review"
+        },
+        {
+          "field": "warranty",
+          "status": "not_available",
+          "reason": "Not established in bounded identity review"
+        },
+        {
+          "field": "current_india_retail_availability",
+          "status": "not_available",
+          "reason": "Not established in bounded identity review"
+        }
+      ]
+    },
+    {
+      "brand": "Tata Motors",
+      "model": "Sierra.ev",
+      "source_url": "https://ev.tatamotors.com/product-compare.html",
+      "checked_at": "2026-11-30",
+      "status": "bounded_oem_identity_evidence",
+      "publication_review": "pending",
+      "observations": {
+        "model_named_in_source": true,
+        "evidence_type": "OEM catalogue"
+      },
+      "gaps": [
+        {
+          "field": "exact_variant_matrix",
+          "status": "not_available",
+          "reason": "Not established in bounded identity review"
+        },
+        {
+          "field": "variant_feature_applicability",
+          "status": "not_available",
+          "reason": "Not established in bounded identity review"
+        },
+        {
+          "field": "current_variant_prices",
+          "status": "not_available",
+          "reason": "Not established in bounded identity review"
+        },
+        {
+          "field": "NVH",
+          "status": "not_available",
+          "reason": "Not established in bounded identity review"
+        },
+        {
+          "field": "suspension_tuning",
+          "status": "not_available",
+          "reason": "Not established in bounded identity review"
+        },
+        {
+          "field": "real_world_efficiency",
+          "status": "not_available",
+          "reason": "Not established in bounded identity review"
+        },
+        {
+          "field": "ownership_cost",
+          "status": "not_available",
+          "reason": "Not established in bounded identity review"
+        },
+        {
+          "field": "OEM_accessories",
+          "status": "not_available",
+          "reason": "Not established in bounded identity review"
+        },
+        {
+          "field": "warranty",
+          "status": "not_available",
+          "reason": "Not established in bounded identity review"
+        },
+        {
+          "field": "current_india_retail_availability",
+          "status": "not_available",
+          "reason": "Not established in bounded identity review"
+        }
+      ]
+    },
+    {
+      "brand": "Tata Motors",
+      "model": "Harrier",
+      "source_url": "https://dealer-locator.cars.tatamotors.com/tata-motors-cars-showroom-kaveri-garage-piratiyur-car-dealer-piratiyur-tiruchirappalli-77044/Home",
+      "checked_at": "2026-11-30",
+      "status": "bounded_oem_identity_evidence",
+      "publication_review": "pending",
+      "observations": {
+        "model_named_in_source": true,
+        "evidence_type": "OEM dealer catalogue"
+      },
+      "gaps": [
+        {
+          "field": "exact_variant_matrix",
+          "status": "not_available",
+          "reason": "Not established in bounded identity review"
+        },
+        {
+          "field": "variant_feature_applicability",
+          "status": "not_available",
+          "reason": "Not established in bounded identity review"
+        },
+        {
+          "field": "current_variant_prices",
+          "status": "not_available",
+          "reason": "Not established in bounded identity review"
+        },
+        {
+          "field": "NVH",
+          "status": "not_available",
+          "reason": "Not established in bounded identity review"
+        },
+        {
+          "field": "suspension_tuning",
+          "status": "not_available",
+          "reason": "Not established in bounded identity review"
+        },
+        {
+          "field": "real_world_efficiency",
+          "status": "not_available",
+          "reason": "Not established in bounded identity review"
+        },
+        {
+          "field": "ownership_cost",
+          "status": "not_available",
+          "reason": "Not established in bounded identity review"
+        },
+        {
+          "field": "OEM_accessories",
+          "status": "not_available",
+          "reason": "Not established in bounded identity review"
+        },
+        {
+          "field": "warranty",
+          "status": "not_available",
+          "reason": "Not established in bounded identity review"
+        },
+        {
+          "field": "current_india_retail_availability",
+          "status": "not_available",
+          "reason": "Not established in bounded identity review"
+        }
+      ]
+    },
+    {
+      "brand": "Tata Motors",
+      "model": "Harrier.ev",
+      "source_url": "https://ev.tatamotors.com/product-compare.html",
+      "checked_at": "2026-11-30",
+      "status": "bounded_oem_identity_evidence",
+      "publication_review": "pending",
+      "observations": {
+        "model_named_in_source": true,
+        "evidence_type": "OEM catalogue"
+      },
+      "gaps": [
+        {
+          "field": "exact_variant_matrix",
+          "status": "not_available",
+          "reason": "Not established in bounded identity review"
+        },
+        {
+          "field": "variant_feature_applicability",
+          "status": "not_available",
+          "reason": "Not established in bounded identity review"
+        },
+        {
+          "field": "current_variant_prices",
+          "status": "not_available",
+          "reason": "Not established in bounded identity review"
+        },
+        {
+          "field": "NVH",
+          "status": "not_available",
+          "reason": "Not established in bounded identity review"
+        },
+        {
+          "field": "suspension_tuning",
+          "status": "not_available",
+          "reason": "Not established in bounded identity review"
+        },
+        {
+          "field": "real_world_efficiency",
+          "status": "not_available",
+          "reason": "Not established in bounded identity review"
+        },
+        {
+          "field": "ownership_cost",
+          "status": "not_available",
+          "reason": "Not established in bounded identity review"
+        },
+        {
+          "field": "OEM_accessories",
+          "status": "not_available",
+          "reason": "Not established in bounded identity review"
+        },
+        {
+          "field": "warranty",
+          "status": "not_available",
+          "reason": "Not established in bounded identity review"
+        },
+        {
+          "field": "current_india_retail_availability",
+          "status": "not_available",
+          "reason": "Not established in bounded identity review"
+        }
+      ]
+    },
+    {
+      "brand": "Tata Motors",
+      "model": "Safari",
+      "source_url": "https://dealer-locator.cars.tatamotors.com/tata-motors-cars-showroom-kaveri-garage-piratiyur-car-dealer-piratiyur-tiruchirappalli-77044/Home",
+      "checked_at": "2026-11-30",
+      "status": "bounded_oem_identity_evidence",
+      "publication_review": "pending",
+      "observations": {
+        "model_named_in_source": true,
+        "evidence_type": "OEM dealer catalogue"
+      },
+      "gaps": [
+        {
+          "field": "exact_variant_matrix",
+          "status": "not_available",
+          "reason": "Not established in bounded identity review"
+        },
+        {
+          "field": "variant_feature_applicability",
+          "status": "not_available",
+          "reason": "Not established in bounded identity review"
+        },
+        {
+          "field": "current_variant_prices",
+          "status": "not_available",
+          "reason": "Not established in bounded identity review"
+        },
+        {
+          "field": "NVH",
+          "status": "not_available",
+          "reason": "Not established in bounded identity review"
+        },
+        {
+          "field": "suspension_tuning",
+          "status": "not_available",
+          "reason": "Not established in bounded identity review"
+        },
+        {
+          "field": "real_world_efficiency",
+          "status": "not_available",
+          "reason": "Not established in bounded identity review"
+        },
+        {
+          "field": "ownership_cost",
+          "status": "not_available",
+          "reason": "Not established in bounded identity review"
+        },
+        {
+          "field": "OEM_accessories",
+          "status": "not_available",
+          "reason": "Not established in bounded identity review"
+        },
+        {
+          "field": "warranty",
+          "status": "not_available",
+          "reason": "Not established in bounded identity review"
+        },
+        {
+          "field": "current_india_retail_availability",
+          "status": "not_available",
+          "reason": "Not established in bounded identity review"
+        }
+      ]
+    },
+    {
+      "brand": "Tata Motors",
+      "model": "Nexon",
+      "source_url": "https://dealer-locator.cars.tatamotors.com/tata-motors-cars-showroom-kaveri-garage-piratiyur-car-dealer-piratiyur-tiruchirappalli-77044/Home",
+      "checked_at": "2026-11-30",
+      "status": "bounded_oem_identity_evidence",
+      "publication_review": "pending",
+      "observations": {
+        "model_named_in_source": true,
+        "evidence_type": "OEM dealer catalogue"
+      },
+      "gaps": [
+        {
+          "field": "exact_variant_matrix",
+          "status": "not_available",
+          "reason": "Not established in bounded identity review"
+        },
+        {
+          "field": "variant_feature_applicability",
+          "status": "not_available",
+          "reason": "Not established in bounded identity review"
+        },
+        {
+          "field": "current_variant_prices",
+          "status": "not_available",
+          "reason": "Not established in bounded identity review"
+        },
+        {
+          "field": "NVH",
+          "status": "not_available",
+          "reason": "Not established in bounded identity review"
+        },
+        {
+          "field": "suspension_tuning",
+          "status": "not_available",
+          "reason": "Not established in bounded identity review"
+        },
+        {
+          "field": "real_world_efficiency",
+          "status": "not_available",
+          "reason": "Not established in bounded identity review"
+        },
+        {
+          "field": "ownership_cost",
+          "status": "not_available",
+          "reason": "Not established in bounded identity review"
+        },
+        {
+          "field": "OEM_accessories",
+          "status": "not_available",
+          "reason": "Not established in bounded identity review"
+        },
+        {
+          "field": "warranty",
+          "status": "not_available",
+          "reason": "Not established in bounded identity review"
+        },
+        {
+          "field": "current_india_retail_availability",
+          "status": "not_available",
+          "reason": "Not established in bounded identity review"
+        }
+      ]
+    },
+    {
+      "brand": "Tata Motors",
+      "model": "Nexon.ev",
+      "source_url": "https://ev.tatamotors.com/product-compare.html",
+      "checked_at": "2026-11-30",
+      "status": "bounded_oem_identity_evidence",
+      "publication_review": "pending",
+      "observations": {
+        "model_named_in_source": true,
+        "evidence_type": "OEM catalogue"
+      },
+      "gaps": [
+        {
+          "field": "exact_variant_matrix",
+          "status": "not_available",
+          "reason": "Not established in bounded identity review"
+        },
+        {
+          "field": "variant_feature_applicability",
+          "status": "not_available",
+          "reason": "Not established in bounded identity review"
+        },
+        {
+          "field": "current_variant_prices",
+          "status": "not_available",
+          "reason": "Not established in bounded identity review"
+        },
+        {
+          "field": "NVH",
+          "status": "not_available",
+          "reason": "Not established in bounded identity review"
+        },
+        {
+          "field": "suspension_tuning",
+          "status": "not_available",
+          "reason": "Not established in bounded identity review"
+        },
+        {
+          "field": "real_world_efficiency",
+          "status": "not_available",
+          "reason": "Not established in bounded identity review"
+        },
+        {
+          "field": "ownership_cost",
+          "status": "not_available",
+          "reason": "Not established in bounded identity review"
+        },
+        {
+          "field": "OEM_accessories",
+          "status": "not_available",
+          "reason": "Not established in bounded identity review"
+        },
+        {
+          "field": "warranty",
+          "status": "not_available",
+          "reason": "Not established in bounded identity review"
+        },
+        {
+          "field": "current_india_retail_availability",
+          "status": "not_available",
+          "reason": "Not established in bounded identity review"
+        }
+      ]
+    },
+    {
+      "brand": "Tata Motors",
+      "model": "Punch",
+      "source_url": "https://dealer-locator.cars.tatamotors.com/tata-motors-cars-showroom-kaveri-garage-piratiyur-car-dealer-piratiyur-tiruchirappalli-77044/Home",
+      "checked_at": "2026-11-30",
+      "status": "bounded_oem_identity_evidence",
+      "publication_review": "pending",
+      "observations": {
+        "model_named_in_source": true,
+        "evidence_type": "OEM dealer catalogue"
+      },
+      "gaps": [
+        {
+          "field": "exact_variant_matrix",
+          "status": "not_available",
+          "reason": "Not established in bounded identity review"
+        },
+        {
+          "field": "variant_feature_applicability",
+          "status": "not_available",
+          "reason": "Not established in bounded identity review"
+        },
+        {
+          "field": "current_variant_prices",
+          "status": "not_available",
+          "reason": "Not established in bounded identity review"
+        },
+        {
+          "field": "NVH",
+          "status": "not_available",
+          "reason": "Not established in bounded identity review"
+        },
+        {
+          "field": "suspension_tuning",
+          "status": "not_available",
+          "reason": "Not established in bounded identity review"
+        },
+        {
+          "field": "real_world_efficiency",
+          "status": "not_available",
+          "reason": "Not established in bounded identity review"
+        },
+        {
+          "field": "ownership_cost",
+          "status": "not_available",
+          "reason": "Not established in bounded identity review"
+        },
+        {
+          "field": "OEM_accessories",
+          "status": "not_available",
+          "reason": "Not established in bounded identity review"
+        },
+        {
+          "field": "warranty",
+          "status": "not_available",
+          "reason": "Not established in bounded identity review"
+        },
+        {
+          "field": "current_india_retail_availability",
+          "status": "not_available",
+          "reason": "Not established in bounded identity review"
+        }
+      ]
+    },
+    {
+      "brand": "Tata Motors",
+      "model": "Punch.ev",
+      "source_url": "https://ev.tatamotors.com/product-compare.html",
+      "checked_at": "2026-11-30",
+      "status": "bounded_oem_identity_evidence",
+      "publication_review": "pending",
+      "observations": {
+        "model_named_in_source": true,
+        "evidence_type": "OEM catalogue"
+      },
+      "gaps": [
+        {
+          "field": "exact_variant_matrix",
+          "status": "not_available",
+          "reason": "Not established in bounded identity review"
+        },
+        {
+          "field": "variant_feature_applicability",
+          "status": "not_available",
+          "reason": "Not established in bounded identity review"
+        },
+        {
+          "field": "current_variant_prices",
+          "status": "not_available",
+          "reason": "Not established in bounded identity review"
+        },
+        {
+          "field": "NVH",
+          "status": "not_available",
+          "reason": "Not established in bounded identity review"
+        },
+        {
+          "field": "suspension_tuning",
+          "status": "not_available",
+          "reason": "Not established in bounded identity review"
+        },
+        {
+          "field": "real_world_efficiency",
+          "status": "not_available",
+          "reason": "Not established in bounded identity review"
+        },
+        {
+          "field": "ownership_cost",
+          "status": "not_available",
+          "reason": "Not established in bounded identity review"
+        },
+        {
+          "field": "OEM_accessories",
+          "status": "not_available",
+          "reason": "Not established in bounded identity review"
+        },
+        {
+          "field": "warranty",
+          "status": "not_available",
+          "reason": "Not established in bounded identity review"
+        },
+        {
+          "field": "current_india_retail_availability",
+          "status": "not_available",
+          "reason": "Not established in bounded identity review"
+        }
+      ]
+    },
+    {
+      "brand": "Tata Motors",
+      "model": "Altroz",
+      "source_url": "https://dealer-locator.cars.tatamotors.com/tata-motors-cars-showroom-kaveri-garage-piratiyur-car-dealer-piratiyur-tiruchirappalli-77044/Home",
+      "checked_at": "2026-11-30",
+      "status": "bounded_oem_identity_evidence",
+      "publication_review": "pending",
+      "observations": {
+        "model_named_in_source": true,
+        "evidence_type": "OEM dealer catalogue"
+      },
+      "gaps": [
+        {
+          "field": "exact_variant_matrix",
+          "status": "not_available",
+          "reason": "Not established in bounded identity review"
+        },
+        {
+          "field": "variant_feature_applicability",
+          "status": "not_available",
+          "reason": "Not established in bounded identity review"
+        },
+        {
+          "field": "current_variant_prices",
+          "status": "not_available",
+          "reason": "Not established in bounded identity review"
+        },
+        {
+          "field": "NVH",
+          "status": "not_available",
+          "reason": "Not established in bounded identity review"
+        },
+        {
+          "field": "suspension_tuning",
+          "status": "not_available",
+          "reason": "Not established in bounded identity review"
+        },
+        {
+          "field": "real_world_efficiency",
+          "status": "not_available",
+          "reason": "Not established in bounded identity review"
+        },
+        {
+          "field": "ownership_cost",
+          "status": "not_available",
+          "reason": "Not established in bounded identity review"
+        },
+        {
+          "field": "OEM_accessories",
+          "status": "not_available",
+          "reason": "Not established in bounded identity review"
+        },
+        {
+          "field": "warranty",
+          "status": "not_available",
+          "reason": "Not established in bounded identity review"
+        },
+        {
+          "field": "current_india_retail_availability",
+          "status": "not_available",
+          "reason": "Not established in bounded identity review"
+        }
+      ]
+    },
+    {
+      "brand": "Tata Motors",
+      "model": "Tiago",
+      "source_url": "https://dealer-locator.cars.tatamotors.com/tata-motors-cars-showroom-kaveri-garage-piratiyur-car-dealer-piratiyur-tiruchirappalli-77044/Home",
+      "checked_at": "2026-11-30",
+      "status": "bounded_oem_identity_evidence",
+      "publication_review": "pending",
+      "observations": {
+        "model_named_in_source": true,
+        "evidence_type": "OEM dealer catalogue"
+      },
+      "gaps": [
+        {
+          "field": "exact_variant_matrix",
+          "status": "not_available",
+          "reason": "Not established in bounded identity review"
+        },
+        {
+          "field": "variant_feature_applicability",
+          "status": "not_available",
+          "reason": "Not established in bounded identity review"
+        },
+        {
+          "field": "current_variant_prices",
+          "status": "not_available",
+          "reason": "Not established in bounded identity review"
+        },
+        {
+          "field": "NVH",
+          "status": "not_available",
+          "reason": "Not established in bounded identity review"
+        },
+        {
+          "field": "suspension_tuning",
+          "status": "not_available",
+          "reason": "Not established in bounded identity review"
+        },
+        {
+          "field": "real_world_efficiency",
+          "status": "not_available",
+          "reason": "Not established in bounded identity review"
+        },
+        {
+          "field": "ownership_cost",
+          "status": "not_available",
+          "reason": "Not established in bounded identity review"
+        },
+        {
+          "field": "OEM_accessories",
+          "status": "not_available",
+          "reason": "Not established in bounded identity review"
+        },
+        {
+          "field": "warranty",
+          "status": "not_available",
+          "reason": "Not established in bounded identity review"
+        },
+        {
+          "field": "current_india_retail_availability",
+          "status": "not_available",
+          "reason": "Not established in bounded identity review"
+        }
+      ]
+    },
+    {
+      "brand": "Tata Motors",
+      "model": "Tiago.ev",
+      "source_url": "https://ev.tatamotors.com/product-compare.html",
+      "checked_at": "2026-11-30",
+      "status": "bounded_oem_identity_evidence",
+      "publication_review": "pending",
+      "observations": {
+        "model_named_in_source": true,
+        "evidence_type": "OEM catalogue"
+      },
+      "gaps": [
+        {
+          "field": "exact_variant_matrix",
+          "status": "not_available",
+          "reason": "Not established in bounded identity review"
+        },
+        {
+          "field": "variant_feature_applicability",
+          "status": "not_available",
+          "reason": "Not established in bounded identity review"
+        },
+        {
+          "field": "current_variant_prices",
+          "status": "not_available",
+          "reason": "Not established in bounded identity review"
+        },
+        {
+          "field": "NVH",
+          "status": "not_available",
+          "reason": "Not established in bounded identity review"
+        },
+        {
+          "field": "suspension_tuning",
+          "status": "not_available",
+          "reason": "Not established in bounded identity review"
+        },
+        {
+          "field": "real_world_efficiency",
+          "status": "not_available",
+          "reason": "Not established in bounded identity review"
+        },
+        {
+          "field": "ownership_cost",
+          "status": "not_available",
+          "reason": "Not established in bounded identity review"
+        },
+        {
+          "field": "OEM_accessories",
+          "status": "not_available",
+          "reason": "Not established in bounded identity review"
+        },
+        {
+          "field": "warranty",
+          "status": "not_available",
+          "reason": "Not established in bounded identity review"
+        },
+        {
+          "field": "current_india_retail_availability",
+          "status": "not_available",
+          "reason": "Not established in bounded identity review"
+        }
+      ]
+    },
+    {
+      "brand": "Tata Motors",
+      "model": "Curvv",
+      "source_url": "https://dealer-locator.cars.tatamotors.com/tata-motors-cars-showroom-kaveri-garage-piratiyur-car-dealer-piratiyur-tiruchirappalli-77044/Home",
+      "checked_at": "2026-11-30",
+      "status": "bounded_oem_identity_evidence",
+      "publication_review": "pending",
+      "observations": {
+        "model_named_in_source": true,
+        "evidence_type": "OEM dealer catalogue"
+      },
+      "gaps": [
+        {
+          "field": "exact_variant_matrix",
+          "status": "not_available",
+          "reason": "Not established in bounded identity review"
+        },
+        {
+          "field": "variant_feature_applicability",
+          "status": "not_available",
+          "reason": "Not established in bounded identity review"
+        },
+        {
+          "field": "current_variant_prices",
+          "status": "not_available",
+          "reason": "Not established in bounded identity review"
+        },
+        {
+          "field": "NVH",
+          "status": "not_available",
+          "reason": "Not established in bounded identity review"
+        },
+        {
+          "field": "suspension_tuning",
+          "status": "not_available",
+          "reason": "Not established in bounded identity review"
+        },
+        {
+          "field": "real_world_efficiency",
+          "status": "not_available",
+          "reason": "Not established in bounded identity review"
+        },
+        {
+          "field": "ownership_cost",
+          "status": "not_available",
+          "reason": "Not established in bounded identity review"
+        },
+        {
+          "field": "OEM_accessories",
+          "status": "not_available",
+          "reason": "Not established in bounded identity review"
+        },
+        {
+          "field": "warranty",
+          "status": "not_available",
+          "reason": "Not established in bounded identity review"
+        },
+        {
+          "field": "current_india_retail_availability",
+          "status": "not_available",
+          "reason": "Not established in bounded identity review"
+        }
+      ]
+    },
+    {
+      "brand": "Tata Motors",
+      "model": "Curvv.ev",
+      "source_url": "https://ev.tatamotors.com/product-compare.html",
+      "checked_at": "2026-11-30",
+      "status": "bounded_oem_identity_evidence",
+      "publication_review": "pending",
+      "observations": {
+        "model_named_in_source": true,
+        "evidence_type": "OEM catalogue"
+      },
+      "gaps": [
+        {
+          "field": "exact_variant_matrix",
+          "status": "not_available",
+          "reason": "Not established in bounded identity review"
+        },
+        {
+          "field": "variant_feature_applicability",
+          "status": "not_available",
+          "reason": "Not established in bounded identity review"
+        },
+        {
+          "field": "current_variant_prices",
+          "status": "not_available",
+          "reason": "Not established in bounded identity review"
+        },
+        {
+          "field": "NVH",
+          "status": "not_available",
+          "reason": "Not established in bounded identity review"
+        },
+        {
+          "field": "suspension_tuning",
+          "status": "not_available",
+          "reason": "Not established in bounded identity review"
+        },
+        {
+          "field": "real_world_efficiency",
+          "status": "not_available",
+          "reason": "Not established in bounded identity review"
+        },
+        {
+          "field": "ownership_cost",
+          "status": "not_available",
+          "reason": "Not established in bounded identity review"
+        },
+        {
+          "field": "OEM_accessories",
+          "status": "not_available",
+          "reason": "Not established in bounded identity review"
+        },
+        {
+          "field": "warranty",
+          "status": "not_available",
+          "reason": "Not established in bounded identity review"
+        },
+        {
+          "field": "current_india_retail_availability",
+          "status": "not_available",
+          "reason": "Not established in bounded identity review"
+        }
+      ]
+    },
+    {
+      "brand": "Tata Motors",
+      "model": "Tigor",
+      "source_url": "https://dealer-locator.cars.tatamotors.com/tata-motors-cars-showroom-kaveri-garage-piratiyur-car-dealer-piratiyur-tiruchirappalli-77044/Home",
+      "checked_at": "2026-11-30",
+      "status": "bounded_oem_identity_evidence",
+      "publication_review": "pending",
+      "observations": {
+        "model_named_in_source": true,
+        "evidence_type": "OEM dealer catalogue"
+      },
+      "gaps": [
+        {
+          "field": "exact_variant_matrix",
+          "status": "not_available",
+          "reason": "Not established in bounded identity review"
+        },
+        {
+          "field": "variant_feature_applicability",
+          "status": "not_available",
+          "reason": "Not established in bounded identity review"
+        },
+        {
+          "field": "current_variant_prices",
+          "status": "not_available",
+          "reason": "Not established in bounded identity review"
+        },
+        {
+          "field": "NVH",
+          "status": "not_available",
+          "reason": "Not established in bounded identity review"
+        },
+        {
+          "field": "suspension_tuning",
+          "status": "not_available",
+          "reason": "Not established in bounded identity review"
+        },
+        {
+          "field": "real_world_efficiency",
+          "status": "not_available",
+          "reason": "Not established in bounded identity review"
+        },
+        {
+          "field": "ownership_cost",
+          "status": "not_available",
+          "reason": "Not established in bounded identity review"
+        },
+        {
+          "field": "OEM_accessories",
+          "status": "not_available",
+          "reason": "Not established in bounded identity review"
+        },
+        {
+          "field": "warranty",
+          "status": "not_available",
+          "reason": "Not established in bounded identity review"
+        },
+        {
+          "field": "current_india_retail_availability",
+          "status": "not_available",
+          "reason": "Not established in bounded identity review"
+        }
+      ]
+    },
+    {
+      "brand": "Tata Motors",
+      "model": "Tigor.ev",
+      "source_url": "https://ev.tatamotors.com/product-compare.html",
+      "checked_at": "2026-11-30",
+      "status": "bounded_oem_identity_evidence",
+      "publication_review": "pending",
+      "observations": {
+        "model_named_in_source": true,
+        "evidence_type": "OEM catalogue"
+      },
+      "gaps": [
+        {
+          "field": "exact_variant_matrix",
+          "status": "not_available",
+          "reason": "Not established in bounded identity review"
+        },
+        {
+          "field": "variant_feature_applicability",
+          "status": "not_available",
+          "reason": "Not established in bounded identity review"
+        },
+        {
+          "field": "current_variant_prices",
+          "status": "not_available",
+          "reason": "Not established in bounded identity review"
+        },
+        {
+          "field": "NVH",
+          "status": "not_available",
+          "reason": "Not established in bounded identity review"
+        },
+        {
+          "field": "suspension_tuning",
+          "status": "not_available",
+          "reason": "Not established in bounded identity review"
+        },
+        {
+          "field": "real_world_efficiency",
+          "status": "not_available",
+          "reason": "Not established in bounded identity review"
+        },
+        {
+          "field": "ownership_cost",
+          "status": "not_available",
+          "reason": "Not established in bounded identity review"
+        },
+        {
+          "field": "OEM_accessories",
+          "status": "not_available",
+          "reason": "Not established in bounded identity review"
+        },
+        {
+          "field": "warranty",
+          "status": "not_available",
+          "reason": "Not established in bounded identity review"
+        },
+        {
+          "field": "current_india_retail_availability",
+          "status": "not_available",
+          "reason": "Not established in bounded identity review"
+        }
+      ]
+    }
+  ]
+}
