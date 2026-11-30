@@ -1,0 +1,44 @@
+{
+  "checkedAt": "2026-11-30",
+  "license": {
+    "url": "https://data.gov.in/Godl",
+    "terms": "https://www.data.gov.in/terms-of-use",
+    "commercialReuse": "Permitted for covered data with attribution; dataset-specific terms and exclusions apply"
+  },
+  "sources": [
+    {
+      "url": "https://data.gov.in/catalogs/",
+      "dataset": "Vehicle Statistics Report for the year 2026",
+      "publisher": "Karnataka Transport Department",
+      "scope": "Office/month/category registration counts",
+      "decision": "not variant specifications",
+      "recordsRetrieved": 0
+    },
+    {
+      "url": "https://portal.transport-data.org/%40vahan/vahan-vehicle-registrations-india",
+      "scope": "Registration aggregates by maker, fuel, category and emissions",
+      "decision": "dataset licence not verified; no promotion",
+      "recordsRetrieved": 0
+    },
+    {
+      "url": "https://dataful.in/collections/1246/",
+      "scope": "Maker/model registration data",
+      "decision": "HFI exclusive; no paid access",
+      "recordsRetrieved": 0
+    },
+    {
+      "url": "https://huggingface.co/datasets/bhavabhuthi/tco-india",
+      "scope": "Third-party scraped car specifications and prices",
+      "decision": "upstream rights unverified",
+      "recordsRetrieved": 0
+    },
+    {
+      "url": "https://huggingface.co/datasets/25mca001/india-ev-range-dataset",
+      "scope": "Modelled EV range with reported vehicle specs",
+      "decision": "upstream provenance and licence unverified; no measured range inference",
+      "recordsRetrieved": 0
+    }
+  ],
+  "approvedRecords": 0,
+  "productionWrites": 0
+}
