@@ -1,0 +1,65 @@
+{
+  "checked_at": "2026-11-30",
+  "sources": [
+    {
+      "name": "Wikidata",
+      "license": "CC0 structured data only",
+      "policy_url": "https://www.wikidata.org/wiki/Wikidata%3ALicensing",
+      "access_url": "https://www.wikidata.org/wiki/Wikidata%3AData_access/en",
+      "decision": "eligible_license_for_structured_identity_reference_only",
+      "limitations": "Community data; current India availability and variant facts not established; exclude images and prose."
+    },
+    {
+      "name": "NHTSA vPIC",
+      "url": "https://vpic.nhtsa.dot.gov/api/",
+      "policy_url": "https://vpic.nhtsa.dot.gov/api/home/index/faq",
+      "decision": "reference_only_non_india_scope",
+      "limitations": "US regulatory submissions; no transfer of US specifications to India."
+    },
+    {
+      "name": "OGD India",
+      "url": "https://www.data.gov.in/",
+      "decision": "candidate_dataset_review_required",
+      "limitations": "Portal states Government Open Data License India; no specific model dataset retrieved."
+    },
+    {
+      "name": "VAHAN",
+      "policy_url": "https://www.morth.gov.in/sites/default/files/circulars_document/Data-Sharing-policy-20082025-merged.pdf",
+      "decision": "authorization_required_for_restricted_access",
+      "limitations": "No personal registration records requested; no catalogue access established."
+    },
+    {
+      "name": "Lets Pick My Car",
+      "decision": "contract_and_coverage_unverified",
+      "limitations": "Existing integration does not establish redistribution rights; no metered API call made."
+    }
+  ],
+  "identity_observations": [
+    {
+      "brand": "Hyundai",
+      "model": "Venue",
+      "url": "https://www.wikidata.org/wiki/Q62381823",
+      "scope": "global model identity corroboration only",
+      "india_current_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "Hyundai",
+      "model": "i20",
+      "url": "https://www.wikidata.org/wiki/Q494379",
+      "scope": "global model identity corroboration only",
+      "india_current_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "Maruti Suzuki",
+      "model": "Fronx",
+      "url": "https://www.wikidata.org/wiki/Q116180373",
+      "scope": "global model identity corroboration only",
+      "india_current_availability": "not_available",
+      "publication_status": "quarantined"
+    }
+  ],
+  "promoted": 0,
+  "production_writes": 0
+}
