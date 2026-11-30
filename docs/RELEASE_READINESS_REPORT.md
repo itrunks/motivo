@@ -21,3 +21,7 @@ Run 46401495323 completed successfully, including populated cross-browser tests,
 ### Local publisher QA checkpoint
 
 At commit 872ba37, normalized validation and offline planner tests passed in run 46403819440. Emulator publisher tests and live browser run 46403819357 are pending. No new screenshots available at inspection. Create-only publisher and overwrite rejection test are implemented but not yet verified. Production launch remains NO GO.
+
+### Verified live browser baseline
+
+Runs 46403619778 and 46403619926 passed at d433868. Artifacts 15370832955 and 15370638054 downloaded and verified to contain six PNGs each. Live Chromium empty/populated/error/retry/rollback refresh passed; static three-browser regression passed. Extended live matrix and create-only publisher mutation test at 872ba37 remain pending. Production decision unchanged: NO GO.
