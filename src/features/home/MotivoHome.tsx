@@ -1,38 +1,41 @@
 import {useMemo,useState} from 'react';
-import {ScrollView,StyleSheet,Text,TouchableOpacity,View,useWindowDimensions} from 'react-native';
+import {ScrollView,StyleSheet,Text,TextInput,TouchableOpacity,View,useWindowDimensions} from 'react-native';
 import {SafeAreaView} from 'react-native-safe-area-context';
 import {Ionicons} from '@expo/vector-icons';
 import {colors} from '@/theme/colors';
 import {demoVehicles} from '@/data/vehicles';
-import type {BodyStyle,FuelType,TransmissionType} from '@/types/vehicle';
+import type {BodyStyle,FuelType,TransmissionType,PriorityKey} from '@/types/vehicle';
 
 const bodies:BodyStyle[]=['Hatchback','Premium hatchback','Sedan','Compact SUV','Mid-size SUV','Full-size SUV','MPV','MUV','Crossover'];
 const fuels:Array<FuelType|'Any'>=['Any','Petrol','Diesel','CNG','Hybrid','Electric'];
 const gearboxes:Array<TransmissionType|'Any'>=['Any','Manual','AMT','CVT','DCT','Torque Converter','Automatic'];
-const priorities=['Safety','Mileage','Performance','Comfort','Features','Reliability','Service cost','Resale value','Space'];
+import {recommend,display} from './recommendations';
+const priorities:PriorityKey[]=['Safety','Mileage','Performance','Comfort','Features','Reliability','Service cost','Resale value','Space'];
 
 export function MotivoHome(){
  const [budget,setBudget]=useState(15);
  const [fuel,setFuel]=useState<FuelType|'Any'>('Any');
  const [transmission,setTransmission]=useState<TransmissionType|'Any'>('Any');
  const [body,setBody]=useState<BodyStyle[]|'Any'>('Any');
- const [selectedPriorities,setSelectedPriorities]=useState<string[]>(['Safety','Mileage','Performance']);
+ const [selectedPriorities,setSelectedPriorities]=useState<PriorityKey[]>(['Safety','Mileage','Performance']);
+ const [query,setQuery]=useState('');
+ const [includeUnknown,setIncludeUnknown]=useState(false);
+ const [comparison,setComparison]=useState<string[]>([]);
  const {width}=useWindowDimensions();
  const wide=width>=960;
- const matches=useMemo(()=>{
-  const filtered=demoVehicles.filter(v=>v.priceLakhs<=budget&&(fuel==='Any'||v.fuel===fuel)&&(transmission==='Any'||v.transmission===transmission)&&(body==='Any'||body.includes(v.bodyStyle)));
-  const score=(v:typeof demoVehicles[number])=>selectedPriorities.length?selectedPriorities.reduce((sum,key)=>sum+(v.priorityScores[key as keyof typeof v.priorityScores]??0),0)/selectedPriorities.length:0;
-  return [...filtered].sort((a,b)=>score(b)-score(a));
- },[budget,fuel,transmission,body,selectedPriorities]);
+ const ranked=useMemo(()=>recommend(demoVehicles,{query,budget,fuel,transmission,body,priorities:selectedPriorities,includeUnknown}),[query,budget,fuel,transmission,body,selectedPriorities,includeUnknown]);
+ const matches=ranked.map(x=>x.vehicle);
+ const compared=demoVehicles.filter(v=>v.dataStatus==='approved'&&comparison.includes(v.id));
+ const toggleCompare=(id:string)=>setComparison(old=>old.includes(id)?old.filter(x=>x!==id):old.length<3?[...old,id]:old);
  const toggleBody=(item:BodyStyle)=>setBody(current=>{const active=current==='Any'?[]:current;const next=active.includes(item)?active.filter(x=>x!==item):[...active,item];return next.length?next:'Any';});
- const togglePriority=(item:string)=>setSelectedPriorities(current=>current.includes(item)?current.filter(x=>x!==item):[...current,item]);
+ const togglePriority=(item:PriorityKey)=>setSelectedPriorities(current=>current.includes(item)?current.filter(x=>x!==item):[...current,item]);
  return <SafeAreaView style={s.safe}><ScrollView contentContainerStyle={s.page}>
   <View style={s.nav}><View style={s.brand}><View style={s.logo}><Ionicons name="speedometer" size={19} color="#090b10"/></View><Text style={s.brandText}>motivo</Text></View><Text style={s.navCaption}>CAR RESEARCH, MADE CLEAR</Text></View>
   <View style={s.hero}><Text style={s.eyebrow}>THE CAR DECISION STUDIO</Text><Text style={s.heroTitle}>Find the car that{"\n"}fits your <Text style={{color:colors.accent}}>real life.</Text></Text><Text style={s.heroCopy}>Compare beyond brochures. Understand variant-level features, real-world mileage, safety and ownership before you decide.</Text><View style={s.heroFoot}><Text style={s.heroTag}>✓ Variant-first research</Text><Text style={s.heroTag}>✓ Evidence-led comparison</Text></View></View>
   <View style={[s.columns,wide&&s.columnsWide]}>
    <View style={[s.panel,wide&&{flex:1.1}]}>
     <Text style={s.eyebrow}>START WITH YOUR NEEDS</Text><Text style={s.heading}>Build your shortlist</Text>
-    <Text style={s.field}>Your on-road budget</Text><View style={s.budgetRow}><Text style={s.budget}>{'₹'+budget+' lakh'}</Text><Text style={s.muted}>Maximum budget</Text></View>
+    <Text style={s.field}>Search brand, model or variant</Text><TextInput accessibilityLabel="Search vehicles" value={query} onChangeText={setQuery} placeholder="Search cars" placeholderTextColor={colors.muted} style={s.search}/><Choice label="Include unknown filter values" active={includeUnknown} onPress={()=>setIncludeUnknown(x=>!x)}/><Text style={s.field}>Your on-road budget</Text><View style={s.budgetRow}><Text style={s.budget}>{'₹'+budget+' lakh'}</Text><Text style={s.muted}>Maximum budget</Text></View>
     <View style={s.chips}>{[7,10,12,15,18,22,30].map(n=><Choice key={n} label={String(n)} active={budget===n} onPress={()=>setBudget(n)}/>)}</View>
     <Text style={s.field}>Fuel preference</Text><View style={s.chips}>{fuels.map(x=><Choice key={x} label={x} active={fuel===x} onPress={()=>setFuel(x)}/>)}</View>
     <Text style={s.field}>Transmission</Text><View style={s.chips}>{gearboxes.map(x=><Choice key={x} label={x} active={transmission===x} onPress={()=>setTransmission(x)}/>)}</View>
@@ -46,16 +49,17 @@ export function MotivoHome(){
    <View style={[s.panel,s.results,wide&&{flex:0.9}]}>
     <Text style={s.eyebrow}>YOUR MATCHING GARAGE</Text><Text style={s.heading}>{matches.length+' matching cars'}</Text>
     <Text style={s.muted}>Updates instantly · Verified data only · ranked by your selected priorities</Text>
-    {matches.length?matches.map((v,index)=><View key={v.id} style={s.car}><View style={s.carTop}><View style={{flex:1}}><Text style={s.carBrand}>{v.brand}</Text><Text style={s.carName}>{v.name}</Text><Text style={s.muted}>{v.variant}</Text></View><Text style={s.price}>{v.priceLabel}</Text></View><Text style={s.rankLabel}>#{index+1} priority match</Text><View style={s.chips}><Tag label={v.bodyStyle}/><Tag label={v.fuel}/><Tag label={v.transmission}/></View><View style={s.rule}/><Info label="CLAIMED MILEAGE" value={v.claimedMileage}/><Info label="REAL-WORLD" value={v.realWorldMileage}/><Info label="ENGINE" value={v.engine}/><Text style={s.demo}>SOURCE DATA · VERIFY BEFORE PURCHASE</Text></View>):<View style={s.empty}><Text style={s.emptyTitle}>No vehicles match these filters</Text><Text style={s.mutedCenter}>No verified vehicle data is currently available from the connected free public sources. We will not display invented specifications or prices.</Text><TouchableOpacity onPress={()=>{setBody('Any');setFuel('Any');setTransmission('Any');}} style={s.reset}><Text style={s.link}>Clear body, fuel and transmission filters</Text></TouchableOpacity></View>}
+    {matches.length?matches.map((v,index)=><View key={v.id} style={s.car}><View style={s.carTop}><View style={{flex:1}}><Text style={s.carBrand}>{v.brand}</Text><Text style={s.carName}>{v.name}</Text><Text style={s.muted}>{v.variant}</Text></View><Text style={s.price}>{display(v.priceLabel)}</Text></View><Text style={s.rankLabel}>{ranked[index].score===null?'Priority score not available':Math.round(ranked[index].score!)+' / 100 priority score'}</Text><View style={s.chips}><Tag label={display(v.bodyStyle)}/><Tag label={display(v.fuel)}/><Tag label={display(v.transmission)}/></View><View style={s.rule}/><Info label="CLAIMED MILEAGE" value={display(v.claimedMileage)}/><Info label="REAL-WORLD" value={display(v.realWorldMileage)}/><Info label="ENGINE" value={display(v.engine)}/><Choice label={comparison.includes(v.id)?"Remove from comparison":comparison.length>=3?"Comparison full (3 cars)":"Add to comparison"} active={comparison.includes(v.id)} onPress={()=>toggleCompare(v.id)}/><Text style={s.demo}>SOURCE DATA · VERIFY BEFORE PURCHASE</Text></View>):<View style={s.empty}><Text style={s.emptyTitle}>No vehicles match these filters</Text><Text style={s.mutedCenter}>No verified vehicle data is currently available from the connected free public sources. We will not display invented specifications or prices.</Text><TouchableOpacity onPress={()=>{setBody('Any');setFuel('Any');setTransmission('Any');setQuery('');setIncludeUnknown(false);setBudget(30);}} style={s.reset}><Text style={s.link}>Reset filters (₹30 lakh maximum)</Text></TouchableOpacity></View>}
    </View>
   </View>
-  <View style={s.footer}><Text style={s.footerLogo}>motivo.</Text><Text style={s.muted}>Make the next car decision a better one.</Text><Text style={s.footerSmall}>RESEARCH FIRST. DECIDE WITH CONFIDENCE.</Text></View>
+  <View style={[s.panel,{marginTop:20}]}><Text style={s.heading}>Compare cars ({compared.length}/3)</Text>{compared.length<2?<Text style={s.muted}>Select at least two eligible cars to compare. Unknown values are not treated as absent features.</Text>:<ScrollView horizontal><View style={{flexDirection:"row",gap:12}}>{compared.map(v=><View key={v.id} style={{width:210}}><Text style={s.carName}>{v.brand} {v.name}</Text><Info label="VARIANT" value={display(v.variant)}/><Info label="PRICE" value={display(v.priceLabel)}/><Info label="FUEL" value={display(v.fuel)}/><Info label="TRANSMISSION" value={display(v.transmission)}/><Info label="BODY" value={display(v.bodyStyle)}/><Info label="ENGINE" value={display(v.engine)}/><Info label="MILEAGE" value={display(v.claimedMileage)}/><Info label="REAL WORLD" value={display(v.realWorldMileage)}/><Choice label="Remove" active={false} onPress={()=>toggleCompare(v.id)}/></View>)}</View></ScrollView>}</View><View style={s.footer}><Text style={s.footerLogo}>motivo.</Text><Text style={s.muted}>Make the next car decision a better one.</Text><Text style={s.footerSmall}>RESEARCH FIRST. DECIDE WITH CONFIDENCE.</Text></View>
  </ScrollView></SafeAreaView>;
 }
 function Choice({label,active,onPress}:{label:string;active:boolean;onPress:()=>void}){return <TouchableOpacity onPress={onPress} style={[s.choice,active&&s.choiceActive]}><Text style={[s.choiceText,active&&{color:colors.accent}]}>{label}</Text>{active&&<Ionicons name="checkmark" size={12} color={colors.accent}/>}</TouchableOpacity>;}
 function Tag({label}:{label:string}){return <View style={s.tag}><Text style={s.tagText}>{label}</Text></View>;}
 function Info({label,value}:{label:string;value:string}){return <View style={s.info}><Text style={s.infoLabel}>{label}</Text><Text style={s.infoValue}>{value}</Text></View>;}
 const s=StyleSheet.create({
+ search:{borderWidth:1,borderColor:colors.border,borderRadius:9,padding:12,color:colors.text,marginBottom:10},
  safe:{flex:1,backgroundColor:colors.background},page:{width:'100%',maxWidth:1440,alignSelf:'center',paddingHorizontal:24,paddingBottom:44},
  nav:{height:76,borderBottomWidth:1,borderBottomColor:colors.border,flexDirection:'row',alignItems:'center',justifyContent:'space-between'},
  brand:{flexDirection:'row',alignItems:'center',gap:10},logo:{width:35,height:35,borderRadius:11,backgroundColor:colors.accent,alignItems:'center',justifyContent:'center'},brandText:{fontSize:25,fontWeight:'900',color:colors.text,letterSpacing:-1},navCaption:{color:colors.muted,fontSize:9,letterSpacing:2,fontWeight:'800'},
