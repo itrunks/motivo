@@ -1,0 +1,25 @@
+{
+  "aliases": [
+    {
+      "inventoryMake": "Maruti Suzuki",
+      "sourceMake": "Suzuki",
+      "relationship": "subsidiary_of",
+      "evidence": [
+        {
+          "url": "https://www.wikidata.org/wiki/Q963718",
+          "license": "CC0-1.0",
+          "property": "parent organization or unit"
+        },
+        {
+          "url": "https://www.pib.gov.in/Pressreleaseshare.aspx?PRID=1593589&lang=2&reg=48",
+          "date": "2019-11-26",
+          "scope": "independent factual corroboration only"
+        }
+      ],
+      "scope": "candidate discovery only",
+      "variantEquivalence": false
+    }
+  ],
+  "exactCoverage": 131,
+  "potentialCoverage": 139
+}
