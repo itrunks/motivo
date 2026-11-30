@@ -1,0 +1,71 @@
+{
+  "retrieval_scope": "Targeted OEM searches returned no model-specific evidence; candidate URL not confirmed",
+  "models": [
+    {
+      "brand": "Ferrari",
+      "model": "Amalfi Spider",
+      "source_url": "https://www.ferrari.com/en-IN",
+      "checked_at": "2026-11-30",
+      "status": "identity_unverified_exclude_from_publication",
+      "publication_review": "pending",
+      "observations": {},
+      "gaps": [
+        {
+          "field": "exact_variant_matrix",
+          "status": "not_available",
+          "reason": "Targeted OEM search did not establish model-specific evidence; exclude from public catalogue"
+        },
+        {
+          "field": "variant_feature_applicability",
+          "status": "not_available",
+          "reason": "Targeted OEM search did not establish model-specific evidence; exclude from public catalogue"
+        },
+        {
+          "field": "current_variant_prices",
+          "status": "not_available",
+          "reason": "Targeted OEM search did not establish model-specific evidence; exclude from public catalogue"
+        },
+        {
+          "field": "NVH",
+          "status": "not_available",
+          "reason": "Targeted OEM search did not establish model-specific evidence; exclude from public catalogue"
+        },
+        {
+          "field": "suspension_tuning",
+          "status": "not_available",
+          "reason": "Targeted OEM search did not establish model-specific evidence; exclude from public catalogue"
+        },
+        {
+          "field": "real_world_efficiency",
+          "status": "not_available",
+          "reason": "Targeted OEM search did not establish model-specific evidence; exclude from public catalogue"
+        },
+        {
+          "field": "ownership_cost",
+          "status": "not_available",
+          "reason": "Targeted OEM search did not establish model-specific evidence; exclude from public catalogue"
+        },
+        {
+          "field": "OEM_accessories",
+          "status": "not_available",
+          "reason": "Targeted OEM search did not establish model-specific evidence; exclude from public catalogue"
+        },
+        {
+          "field": "warranty",
+          "status": "not_available",
+          "reason": "Targeted OEM search did not establish model-specific evidence; exclude from public catalogue"
+        },
+        {
+          "field": "current_india_retail_availability",
+          "status": "not_available",
+          "reason": "Targeted OEM search did not establish model-specific evidence; exclude from public catalogue"
+        },
+        {
+          "field": "model_identity",
+          "status": "not_available",
+          "reason": "Targeted OEM search did not establish model-specific evidence; exclude from public catalogue"
+        }
+      ]
+    }
+  ]
+}
