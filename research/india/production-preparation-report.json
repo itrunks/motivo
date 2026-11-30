@@ -1,0 +1,17 @@
+{
+  "date": "2026-11-30",
+  "inventoryModels": 251,
+  "inventoryCandidates": 535,
+  "brands": 35,
+  "wikidata": {
+    "unmatched": 162,
+    "matched": 79,
+    "ambiguous": 10
+  },
+  "quarantined": 251,
+  "unknownFields": 3263,
+  "approvedProductionVehicles": 0,
+  "activationAllowed": false,
+  "sourcePolicy": "Existing eligibility decisions only; global identity is not India variant evidence",
+  "productionWrites": 0
+}
