@@ -1,0 +1,1160 @@
+{
+  "source": "https://github.com/vehiclesdb/vehiclesdb/blob/v2026.11.16/dist/vehicles.min.json",
+  "attribution": "VehiclesDB contributors, CC BY 4.0; adapted candidate matching",
+  "rules": {
+    "normalization": "NFKD remove combining marks, lowercase, retain ASCII alphanumeric",
+    "aliasHypothesis": "Maruti Suzuki to Suzuki or Maruti; not approved equivalence"
+  },
+  "baselineExact": 131,
+  "counts": {
+    "unmatched": 112,
+    "candidate": 8
+  },
+  "rows": [
+    {
+      "id": "maruti_suzuki:alto k10",
+      "brand": "Maruti Suzuki",
+      "model": "Alto K10",
+      "candidates": [],
+      "status": "unmatched",
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "maruti_suzuki:celerio",
+      "brand": "Maruti Suzuki",
+      "model": "Celerio",
+      "candidates": [
+        {
+          "make": "Suzuki",
+          "makeId": "suzuki",
+          "model": "Celerio",
+          "modelId": "celerio",
+          "rule": "manufacturer_alias_hypothesis"
+        }
+      ],
+      "status": "candidate",
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "maruti_suzuki:eeco",
+      "brand": "Maruti Suzuki",
+      "model": "Eeco",
+      "candidates": [],
+      "status": "unmatched",
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "maruti_suzuki:ertiga",
+      "brand": "Maruti Suzuki",
+      "model": "Ertiga",
+      "candidates": [
+        {
+          "make": "Suzuki",
+          "makeId": "suzuki",
+          "model": "Ertiga",
+          "modelId": "ertiga",
+          "rule": "manufacturer_alias_hypothesis"
+        }
+      ],
+      "status": "candidate",
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "maruti_suzuki:s-presso",
+      "brand": "Maruti Suzuki",
+      "model": "S-Presso",
+      "candidates": [],
+      "status": "unmatched",
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "maruti_suzuki:swift",
+      "brand": "Maruti Suzuki",
+      "model": "Swift",
+      "candidates": [
+        {
+          "make": "Suzuki",
+          "makeId": "suzuki",
+          "model": "Swift",
+          "modelId": "swift",
+          "rule": "manufacturer_alias_hypothesis"
+        }
+      ],
+      "status": "candidate",
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "maruti_suzuki:victoris",
+      "brand": "Maruti Suzuki",
+      "model": "Victoris",
+      "candidates": [],
+      "status": "unmatched",
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "maruti_suzuki:brezza",
+      "brand": "Maruti Suzuki",
+      "model": "Brezza",
+      "candidates": [],
+      "status": "unmatched",
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "maruti_suzuki:baleno",
+      "brand": "Maruti Suzuki",
+      "model": "Baleno",
+      "candidates": [
+        {
+          "make": "Suzuki",
+          "makeId": "suzuki",
+          "model": "Baleno",
+          "modelId": "baleno",
+          "rule": "manufacturer_alias_hypothesis"
+        }
+      ],
+      "status": "candidate",
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "maruti_suzuki:grand vitara",
+      "brand": "Maruti Suzuki",
+      "model": "Grand Vitara",
+      "candidates": [
+        {
+          "make": "Suzuki",
+          "makeId": "suzuki",
+          "model": "Grand Vitara",
+          "modelId": "grand-vitara",
+          "rule": "manufacturer_alias_hypothesis"
+        }
+      ],
+      "status": "candidate",
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "maruti_suzuki:fronx",
+      "brand": "Maruti Suzuki",
+      "model": "Fronx",
+      "candidates": [
+        {
+          "make": "Suzuki",
+          "makeId": "suzuki",
+          "model": "Fronx",
+          "modelId": "fronx",
+          "rule": "manufacturer_alias_hypothesis"
+        }
+      ],
+      "status": "candidate",
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "maruti_suzuki:jimny",
+      "brand": "Maruti Suzuki",
+      "model": "Jimny",
+      "candidates": [
+        {
+          "make": "Suzuki",
+          "makeId": "suzuki",
+          "model": "Jimny",
+          "modelId": "jimny",
+          "rule": "manufacturer_alias_hypothesis"
+        }
+      ],
+      "status": "candidate",
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "maruti_suzuki:xl6",
+      "brand": "Maruti Suzuki",
+      "model": "XL6",
+      "candidates": [],
+      "status": "unmatched",
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "maruti_suzuki:invicto",
+      "brand": "Maruti Suzuki",
+      "model": "Invicto",
+      "candidates": [],
+      "status": "unmatched",
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "maruti_suzuki:evitara",
+      "brand": "Maruti Suzuki",
+      "model": "eVitara",
+      "candidates": [
+        {
+          "make": "Suzuki",
+          "makeId": "suzuki",
+          "model": "E Vitara",
+          "modelId": "e-vitara",
+          "rule": "manufacturer_alias_hypothesis"
+        }
+      ],
+      "status": "candidate",
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "hyundai:verna",
+      "brand": "Hyundai",
+      "model": "Verna",
+      "candidates": [],
+      "status": "unmatched",
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "hyundai:aura",
+      "brand": "Hyundai",
+      "model": "Aura",
+      "candidates": [],
+      "status": "unmatched",
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "hyundai:venue n line",
+      "brand": "Hyundai",
+      "model": "Venue N Line",
+      "candidates": [],
+      "status": "unmatched",
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "hyundai:creta n line",
+      "brand": "Hyundai",
+      "model": "Creta N Line",
+      "candidates": [],
+      "status": "unmatched",
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "hyundai:exter",
+      "brand": "Hyundai",
+      "model": "Exter",
+      "candidates": [],
+      "status": "unmatched",
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "hyundai:alcazar",
+      "brand": "Hyundai",
+      "model": "Alcazar",
+      "candidates": [],
+      "status": "unmatched",
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "hyundai:grand i10 nios",
+      "brand": "Hyundai",
+      "model": "Grand i10 NIOS",
+      "candidates": [],
+      "status": "unmatched",
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "hyundai:i20 n line",
+      "brand": "Hyundai",
+      "model": "i20 N Line",
+      "candidates": [],
+      "status": "unmatched",
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "hyundai:creta electric",
+      "brand": "Hyundai",
+      "model": "Creta Electric",
+      "candidates": [],
+      "status": "unmatched",
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "mahindra:xuv 3xo",
+      "brand": "Mahindra",
+      "model": "XUV 3XO",
+      "candidates": [],
+      "status": "unmatched",
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "mahindra:xuv 7xo",
+      "brand": "Mahindra",
+      "model": "XUV 7XO",
+      "candidates": [],
+      "status": "unmatched",
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "mahindra:thar roxx",
+      "brand": "Mahindra",
+      "model": "Thar ROXX",
+      "candidates": [],
+      "status": "unmatched",
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "mahindra:scorpio classic",
+      "brand": "Mahindra",
+      "model": "Scorpio Classic",
+      "candidates": [],
+      "status": "unmatched",
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "mahindra:bolero neo",
+      "brand": "Mahindra",
+      "model": "Bolero Neo",
+      "candidates": [],
+      "status": "unmatched",
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "mahindra:xuv400",
+      "brand": "Mahindra",
+      "model": "XUV400",
+      "candidates": [],
+      "status": "unmatched",
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "mahindra:xev 9e",
+      "brand": "Mahindra",
+      "model": "XEV 9e",
+      "candidates": [],
+      "status": "unmatched",
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "kia:carens clavis",
+      "brand": "Kia",
+      "model": "Carens Clavis",
+      "candidates": [],
+      "status": "unmatched",
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "kia:carens clavis ev",
+      "brand": "Kia",
+      "model": "Carens Clavis EV",
+      "candidates": [],
+      "status": "unmatched",
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "toyota:urban cruiser taisor",
+      "brand": "Toyota",
+      "model": "Urban Cruiser Taisor",
+      "candidates": [],
+      "status": "unmatched",
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "toyota:urban cruiser hyryder",
+      "brand": "Toyota",
+      "model": "Urban Cruiser Hyryder",
+      "candidates": [],
+      "status": "unmatched",
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "toyota:innova crysta",
+      "brand": "Toyota",
+      "model": "Innova Crysta",
+      "candidates": [],
+      "status": "unmatched",
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "toyota:innova hycross",
+      "brand": "Toyota",
+      "model": "Innova Hycross",
+      "candidates": [],
+      "status": "unmatched",
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "toyota:legender",
+      "brand": "Toyota",
+      "model": "Legender",
+      "candidates": [],
+      "status": "unmatched",
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "mg:comet ev",
+      "brand": "MG Motor",
+      "model": "Comet EV",
+      "candidates": [],
+      "status": "unmatched",
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "mg:windsor ev",
+      "brand": "MG Motor",
+      "model": "Windsor EV",
+      "candidates": [],
+      "status": "unmatched",
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "mg:zs ev",
+      "brand": "MG Motor",
+      "model": "ZS EV",
+      "candidates": [],
+      "status": "unmatched",
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "mg:hector",
+      "brand": "MG Motor",
+      "model": "Hector",
+      "candidates": [],
+      "status": "unmatched",
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "mg:astor",
+      "brand": "MG Motor",
+      "model": "Astor",
+      "candidates": [],
+      "status": "unmatched",
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "tata:sierra",
+      "brand": "Tata Motors",
+      "model": "Sierra",
+      "candidates": [],
+      "status": "unmatched",
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "tata:sierra.ev",
+      "brand": "Tata Motors",
+      "model": "Sierra.ev",
+      "candidates": [],
+      "status": "unmatched",
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "tata:harrier",
+      "brand": "Tata Motors",
+      "model": "Harrier",
+      "candidates": [],
+      "status": "unmatched",
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "tata:harrier.ev",
+      "brand": "Tata Motors",
+      "model": "Harrier.ev",
+      "candidates": [],
+      "status": "unmatched",
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "tata:safari",
+      "brand": "Tata Motors",
+      "model": "Safari",
+      "candidates": [],
+      "status": "unmatched",
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "tata:nexon",
+      "brand": "Tata Motors",
+      "model": "Nexon",
+      "candidates": [],
+      "status": "unmatched",
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "tata:nexon.ev",
+      "brand": "Tata Motors",
+      "model": "Nexon.ev",
+      "candidates": [],
+      "status": "unmatched",
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "tata:punch",
+      "brand": "Tata Motors",
+      "model": "Punch",
+      "candidates": [],
+      "status": "unmatched",
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "tata:punch.ev",
+      "brand": "Tata Motors",
+      "model": "Punch.ev",
+      "candidates": [],
+      "status": "unmatched",
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "tata:altroz",
+      "brand": "Tata Motors",
+      "model": "Altroz",
+      "candidates": [],
+      "status": "unmatched",
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "tata:tiago",
+      "brand": "Tata Motors",
+      "model": "Tiago",
+      "candidates": [],
+      "status": "unmatched",
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "tata:tiago.ev",
+      "brand": "Tata Motors",
+      "model": "Tiago.ev",
+      "candidates": [],
+      "status": "unmatched",
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "tata:curvv",
+      "brand": "Tata Motors",
+      "model": "Curvv",
+      "candidates": [],
+      "status": "unmatched",
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "tata:curvv.ev",
+      "brand": "Tata Motors",
+      "model": "Curvv.ev",
+      "candidates": [],
+      "status": "unmatched",
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "tata:tigor",
+      "brand": "Tata Motors",
+      "model": "Tigor",
+      "candidates": [],
+      "status": "unmatched",
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "tata:tigor.ev",
+      "brand": "Tata Motors",
+      "model": "Tigor.ev",
+      "candidates": [],
+      "status": "unmatched",
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "mini:cooper convertible",
+      "brand": "MINI",
+      "model": "Cooper Convertible",
+      "candidates": [],
+      "status": "unmatched",
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "mini:countryman c",
+      "brand": "MINI",
+      "model": "Countryman C",
+      "candidates": [],
+      "status": "unmatched",
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "mini:countryman electric",
+      "brand": "MINI",
+      "model": "Countryman Electric",
+      "candidates": [],
+      "status": "unmatched",
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "mini:john cooper works countryman all4",
+      "brand": "MINI",
+      "model": "John Cooper Works Countryman ALL4",
+      "candidates": [],
+      "status": "unmatched",
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "force_motors:gurkha",
+      "brand": "Force Motors",
+      "model": "Gurkha",
+      "candidates": [],
+      "status": "unmatched",
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "vinfast:vf mpv 7",
+      "brand": "VinFast",
+      "model": "VF MPV 7",
+      "candidates": [],
+      "status": "unmatched",
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "audi:rs q8 performance",
+      "brand": "Audi",
+      "model": "RS Q8 Performance",
+      "candidates": [],
+      "status": "unmatched",
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "bmw:3 series long wheelbase",
+      "brand": "BMW",
+      "model": "3 Series Long Wheelbase",
+      "candidates": [],
+      "status": "unmatched",
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "bmw:5 series long wheelbase",
+      "brand": "BMW",
+      "model": "5 Series Long Wheelbase",
+      "candidates": [],
+      "status": "unmatched",
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "bmw:m340i",
+      "brand": "BMW",
+      "model": "M340i",
+      "candidates": [],
+      "status": "unmatched",
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "bmw:x1 long wheelbase",
+      "brand": "BMW",
+      "model": "X1 Long Wheelbase",
+      "candidates": [],
+      "status": "unmatched",
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "bmw:x6 m60i",
+      "brand": "BMW",
+      "model": "X6 M60i",
+      "candidates": [],
+      "status": "unmatched",
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "bmw:i5 long wheelbase",
+      "brand": "BMW",
+      "model": "i5 Long Wheelbase",
+      "candidates": [],
+      "status": "unmatched",
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "bmw:ix1 long wheelbase",
+      "brand": "BMW",
+      "model": "iX1 Long Wheelbase",
+      "candidates": [],
+      "status": "unmatched",
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "bmw:m4 competition",
+      "brand": "BMW",
+      "model": "M4 Competition",
+      "candidates": [],
+      "status": "unmatched",
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "bmw:m440i convertible",
+      "brand": "BMW",
+      "model": "M440i Convertible",
+      "candidates": [],
+      "status": "unmatched",
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "byd:emax 7",
+      "brand": "BYD",
+      "model": "eMAX 7",
+      "candidates": [],
+      "status": "unmatched",
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "citroen:aircrossx",
+      "brand": "Citroën",
+      "model": "AircrossX",
+      "candidates": [],
+      "status": "unmatched",
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "citroen:ë-c3x",
+      "brand": "Citroën",
+      "model": "ë-C3X",
+      "candidates": [],
+      "status": "unmatched",
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "citroen:c3x",
+      "brand": "Citroën",
+      "model": "C3X",
+      "candidates": [],
+      "status": "unmatched",
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "citroen:basaltx",
+      "brand": "Citroën",
+      "model": "BasaltX",
+      "candidates": [],
+      "status": "unmatched",
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "honda:new city",
+      "brand": "Honda",
+      "model": "New City",
+      "candidates": [],
+      "status": "unmatched",
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "honda:new amaze",
+      "brand": "Honda",
+      "model": "New Amaze",
+      "candidates": [],
+      "status": "unmatched",
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "honda:amaze - 2nd gen",
+      "brand": "Honda",
+      "model": "Amaze - 2nd Gen",
+      "candidates": [],
+      "status": "unmatched",
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "honda:all new zr-v",
+      "brand": "Honda",
+      "model": "All New ZR-V",
+      "candidates": [],
+      "status": "unmatched",
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "honda:new elevate",
+      "brand": "Honda",
+      "model": "New Elevate",
+      "candidates": [],
+      "status": "unmatched",
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "jeep:meridian",
+      "brand": "Jeep",
+      "model": "Meridian",
+      "candidates": [],
+      "status": "unmatched",
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "maserati:grecale folgore",
+      "brand": "Maserati",
+      "model": "Grecale Folgore",
+      "candidates": [],
+      "status": "unmatched",
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "maserati:mcpura cielo",
+      "brand": "Maserati",
+      "model": "MCPURA Cielo",
+      "candidates": [],
+      "status": "unmatched",
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "bentley:bentayga extended wheelbase",
+      "brand": "Bentley",
+      "model": "Bentayga Extended Wheelbase",
+      "candidates": [],
+      "status": "unmatched",
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "bentley:continental gt convertible",
+      "brand": "Bentley",
+      "model": "Continental GT Convertible",
+      "candidates": [],
+      "status": "unmatched",
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "ferrari:amalfi spider",
+      "brand": "Ferrari",
+      "model": "Amalfi Spider",
+      "candidates": [],
+      "status": "unmatched",
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "ferrari:12cilindri coupe",
+      "brand": "Ferrari",
+      "model": "12Cilindri Coupe",
+      "candidates": [],
+      "status": "unmatched",
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "mercedes_benz:e-class sedan long",
+      "brand": "Mercedes-Benz",
+      "model": "E-Class Sedan Long",
+      "candidates": [],
+      "status": "unmatched",
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "mercedes_benz:mercedes-maybach s-class",
+      "brand": "Mercedes-Benz",
+      "model": "Mercedes-Maybach S-Class",
+      "candidates": [],
+      "status": "unmatched",
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "mercedes_benz:e-class sedan",
+      "brand": "Mercedes-Benz",
+      "model": "E-Class Sedan",
+      "candidates": [],
+      "status": "unmatched",
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "mercedes_benz:mercedes-maybach eqs suv",
+      "brand": "Mercedes-Benz",
+      "model": "Mercedes-Maybach EQS SUV",
+      "candidates": [],
+      "status": "unmatched",
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "mercedes_benz:mercedes-maybach gls",
+      "brand": "Mercedes-Benz",
+      "model": "Mercedes-Maybach GLS",
+      "candidates": [],
+      "status": "unmatched",
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "mercedes_benz:glc coupé",
+      "brand": "Mercedes-Benz",
+      "model": "GLC Coupé",
+      "candidates": [],
+      "status": "unmatched",
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "mercedes_benz:gle coupé",
+      "brand": "Mercedes-Benz",
+      "model": "GLE Coupé",
+      "candidates": [],
+      "status": "unmatched",
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "mercedes_benz:cle cabriolet",
+      "brand": "Mercedes-Benz",
+      "model": "CLE Cabriolet",
+      "candidates": [],
+      "status": "unmatched",
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "mercedes_benz:mercedes-maybach sl monogram series",
+      "brand": "Mercedes-Benz",
+      "model": "Mercedes-Maybach SL Monogram Series",
+      "candidates": [],
+      "status": "unmatched",
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "mercedes_benz:a-class hatchback",
+      "brand": "Mercedes-Benz",
+      "model": "A-Class Hatchback",
+      "candidates": [],
+      "status": "unmatched",
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "mercedes_benz:cle coupé",
+      "brand": "Mercedes-Benz",
+      "model": "CLE Coupé",
+      "candidates": [],
+      "status": "unmatched",
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "mercedes_benz:mercedes-amg gt coupé",
+      "brand": "Mercedes-Benz",
+      "model": "Mercedes-AMG GT Coupé",
+      "candidates": [],
+      "status": "unmatched",
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "mercedes_benz:glc electric",
+      "brand": "Mercedes-Benz",
+      "model": "GLC Electric",
+      "candidates": [],
+      "status": "unmatched",
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "mercedes_benz:eqs suv",
+      "brand": "Mercedes-Benz",
+      "model": "EQS SUV",
+      "candidates": [],
+      "status": "unmatched",
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "nissan:gravite",
+      "brand": "Nissan",
+      "model": "Gravite",
+      "candidates": [],
+      "status": "unmatched",
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "volvo_cars:xc90",
+      "brand": "Volvo Cars",
+      "model": "XC90",
+      "candidates": [],
+      "status": "unmatched",
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "volvo_cars:xc60",
+      "brand": "Volvo Cars",
+      "model": "XC60",
+      "candidates": [],
+      "status": "unmatched",
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "volvo_cars:ec40",
+      "brand": "Volvo Cars",
+      "model": "EC40",
+      "candidates": [],
+      "status": "unmatched",
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "volvo_cars:ex30",
+      "brand": "Volvo Cars",
+      "model": "EX30",
+      "candidates": [],
+      "status": "unmatched",
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "volvo_cars:ex90",
+      "brand": "Volvo Cars",
+      "model": "EX90",
+      "candidates": [],
+      "status": "unmatched",
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "mg:hector tomahawk ev",
+      "brand": "MG Motor",
+      "model": "Hector Tomahawk EV",
+      "candidates": [],
+      "status": "unmatched",
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "mg:hector tomahawk phev",
+      "brand": "MG Motor",
+      "model": "Hector Tomahawk PHEV",
+      "candidates": [],
+      "status": "unmatched",
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "mg:majestor",
+      "brand": "MG Motor",
+      "model": "Majestor",
+      "candidates": [],
+      "status": "unmatched",
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "mg:cyberster",
+      "brand": "MG Motor",
+      "model": "Cyberster",
+      "candidates": [],
+      "status": "unmatched",
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "mg:m9",
+      "brand": "MG Motor",
+      "model": "M9",
+      "candidates": [],
+      "status": "unmatched",
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "toyota:urban cruiser ebella",
+      "brand": "Toyota",
+      "model": "Urban Cruiser Ebella",
+      "candidates": [],
+      "status": "unmatched",
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "mahindra:xuv 3xo ev",
+      "brand": "Mahindra",
+      "model": "XUV 3XO EV",
+      "candidates": [],
+      "status": "unmatched",
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "mahindra:xev 9s",
+      "brand": "Mahindra",
+      "model": "XEV 9S",
+      "candidates": [],
+      "status": "unmatched",
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    }
+  ],
+  "publicationApproved": false
+}
