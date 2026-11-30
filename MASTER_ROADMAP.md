@@ -351,3 +351,7 @@ Optional fields unavailable after bounded review are `not_available`, never `not
 
 ## Stage 3 eligibility checkpoint
 Stage 2 and Stage 3 CI passed at 90943a6. Reviewed repository registries: 53 Stage 2 entries and 23 central entries, zero approved factual-publication sources. No independent OEM fact verification established in this checkpoint; 251 quarantined, zero promoted. Existing catalogue schema and Firestore API reviewed; offline import plan contains zero documents across six catalogue collections. New import contract CI pending. No Firebase writes. Source factual-use approval and verified identity remain mandatory before promotion.
+
+
+## Stage 3 source review checkpoint
+Import contract CI passed at 537ff24. Independently observed Fronx and Venue OEM product identities; NEXA terms do not establish commercial reuse permission, Hyundai terms restrict use and copying. Both remain quarantined pending legal eligibility; no other sources independently reviewed in this checkpoint. Added isolated populated synthetic catalogue test and negative pending-source test; CI pending. Zero production documents or Firebase writes.
