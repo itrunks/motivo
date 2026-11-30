@@ -1,0 +1,27 @@
+{
+  "sources": [
+    {
+      "url": "https://motorkhoj.in/",
+      "reportedModels": 828,
+      "reportedVariantsAllVehicleTypes": 7903,
+      "scope": "India catalogue, provisional, source dates reported",
+      "decision": "hold explicit commercial redistribution and upstream rights not established"
+    },
+    {
+      "url": "https://huggingface.co/datasets/kireetialugunulla/India-Auto-Spec-Taxonomy-Sample",
+      "reportedSampleRows": 5,
+      "decision": "hold explicit reuse licence and provenance not established; sample not full database"
+    },
+    {
+      "url": "https://apex-db.org/sources",
+      "decision": "hold India market applicability and per-field source rights; mixed derived and primary data"
+    },
+    {
+      "url": "https://huggingface.co/datasets/bhavabhuthi/tco-india",
+      "decision": "hold conflicting non-commercial notice and compilation licence; upstream rights unresolved"
+    }
+  ],
+  "eligibleRecordsRetrieved": 0,
+  "productionApproved": 0,
+  "productionWrites": 0
+}
