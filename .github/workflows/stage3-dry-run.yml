@@ -10,3 +10,4 @@ jobs:
           python-version: '3.12'
       - run: python scripts/validate_stage3_dry_run.py
       - run: python scripts/validate_stage3_import_contract.py
+      - run: python scripts/test_stage3_populated_contract.py
