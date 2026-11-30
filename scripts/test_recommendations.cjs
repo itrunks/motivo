@@ -1,0 +1,13 @@
+const assert=require('node:assert/strict');
+const {recommend,display}=require(process.argv[2]);
+const v={id:'test',brand:'Test',name:'Car',variant:'A',dataStatus:'approved',priceLakhs:10,fuel:'Petrol',transmission:'Manual',bodyStyle:'Sedan',priorityScores:{Safety:80}};
+const f={query:'test car',budget:15,fuel:'Petrol',transmission:'Manual',body:'Any',priorities:['Safety'],includeUnknown:false};
+assert.equal(recommend([v],f)[0].score,80);
+assert.equal(recommend([{...v,dataStatus:'quarantined'}],f).length,0);
+assert.equal(recommend([{...v,priceLakhs:null}],f).length,0);
+assert.equal(recommend([{...v,priceLakhs:null}],{...f,includeUnknown:true}).length,1);
+assert.equal(recommend([v],{...f,priorities:['Safety','Mileage']})[0].score,null);
+assert.equal(recommend([v],{...f,query:'other'}).length,0);
+assert.equal(display(null),'Not available');
+assert.equal(display(0),'0');
+console.log('PASS: 8 recommendation assertions');
