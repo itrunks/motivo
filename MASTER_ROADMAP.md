@@ -407,3 +407,7 @@ Reuses normalized catalogue validator with actual source registry, requires publ
 ### E2E checkpoint
 
 Stage 4 Chromium smoke passed (46400321882). Stage 6 integrated local validation passed (46400442054). Stage 5 consent browser fix awaits CI. Stage 7 isolated synthetic fixture matrix implemented on stage7-e2e; production data unchanged. Chromium, Firefox and WebKit results pending. No deployment.
+
+### Stage 7/8 checkpoint
+
+Consent browser CI 46400973536 and emulator retest 46400957961 passed. Stage 7 synthetic build passed; browser execution pending. Accessibility and offline smoke assertions added. Stage 8 checklist prepared. No deployment.
