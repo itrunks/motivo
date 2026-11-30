@@ -1,0 +1,1153 @@
+{
+  "retrieval_scope": "Official India indexed catalogues retrieved 2026-11-30; bounded catalogue re-review, not individual variant brochures",
+  "models": [
+    {
+      "brand": "Maruti Suzuki",
+      "model": "Alto K10",
+      "source_url": "https://www.marutisuzuki.com/arena",
+      "checked_at": "2026-11-30",
+      "status": "bounded_indexed_oem_review",
+      "publication_review": "pending",
+      "observations": {
+        "channel": "Arena",
+        "listed": true,
+        "starting_price_inr": 369900,
+        "price_scope": "catalogue observation, not local on-road or invoice quote",
+        "category_source": "https://www.marutisuzuki.com/arena/hatchback-cars",
+        "fuel_types": [
+          "petrol",
+          "CNG"
+        ],
+        "transmission_types": [
+          "manual",
+          "automatic"
+        ],
+        "six_airbags_standard_as_reported_june_2025": true,
+        "safety_source": "https://www.marutisuzuki.com/content/dam/arena-eds/corporate/press-release/assets/documents/2025/june/Press_Release_Maruti_Suzuki_All_New_Dzire_becomes_India_first_5_star_Bharat_NCAP_rated_sedan.pdf"
+      },
+      "gaps": [
+        {
+          "field": "exact_variant_matrix",
+          "status": "unverified",
+          "reason": "Individual current variant documentation not reviewed"
+        },
+        {
+          "field": "variant_feature_applicability",
+          "status": "unverified",
+          "reason": "Individual current variant documentation not reviewed"
+        },
+        {
+          "field": "current_variant_prices",
+          "status": "unverified",
+          "reason": "Individual current variant documentation not reviewed"
+        },
+        {
+          "field": "NVH",
+          "status": "unverified",
+          "reason": "Individual current variant documentation not reviewed"
+        },
+        {
+          "field": "suspension_tuning",
+          "status": "unverified",
+          "reason": "Individual current variant documentation not reviewed"
+        },
+        {
+          "field": "real_world_efficiency",
+          "status": "unverified",
+          "reason": "Individual current variant documentation not reviewed"
+        },
+        {
+          "field": "ownership_cost",
+          "status": "unverified",
+          "reason": "Individual current variant documentation not reviewed"
+        },
+        {
+          "field": "OEM_accessories",
+          "status": "unverified",
+          "reason": "Individual current variant documentation not reviewed"
+        },
+        {
+          "field": "warranty",
+          "status": "unverified",
+          "reason": "Individual current variant documentation not reviewed"
+        }
+      ]
+    },
+    {
+      "brand": "Maruti Suzuki",
+      "model": "Celerio",
+      "source_url": "https://www.marutisuzuki.com/arena",
+      "checked_at": "2026-11-30",
+      "status": "bounded_indexed_oem_review",
+      "publication_review": "pending",
+      "observations": {
+        "channel": "Arena",
+        "listed": true,
+        "starting_price_inr": 469900,
+        "price_scope": "catalogue observation, not local on-road or invoice quote",
+        "category_source": "https://www.marutisuzuki.com/arena/hatchback-cars",
+        "fuel_types": [
+          "petrol",
+          "CNG"
+        ],
+        "transmission_types": [
+          "manual",
+          "automatic"
+        ],
+        "six_airbags_standard_as_reported_june_2025": true,
+        "safety_source": "https://www.marutisuzuki.com/content/dam/arena-eds/corporate/press-release/assets/documents/2025/june/Press_Release_Maruti_Suzuki_All_New_Dzire_becomes_India_first_5_star_Bharat_NCAP_rated_sedan.pdf"
+      },
+      "gaps": [
+        {
+          "field": "exact_variant_matrix",
+          "status": "unverified",
+          "reason": "Individual current variant documentation not reviewed"
+        },
+        {
+          "field": "variant_feature_applicability",
+          "status": "unverified",
+          "reason": "Individual current variant documentation not reviewed"
+        },
+        {
+          "field": "current_variant_prices",
+          "status": "unverified",
+          "reason": "Individual current variant documentation not reviewed"
+        },
+        {
+          "field": "NVH",
+          "status": "unverified",
+          "reason": "Individual current variant documentation not reviewed"
+        },
+        {
+          "field": "suspension_tuning",
+          "status": "unverified",
+          "reason": "Individual current variant documentation not reviewed"
+        },
+        {
+          "field": "real_world_efficiency",
+          "status": "unverified",
+          "reason": "Individual current variant documentation not reviewed"
+        },
+        {
+          "field": "ownership_cost",
+          "status": "unverified",
+          "reason": "Individual current variant documentation not reviewed"
+        },
+        {
+          "field": "OEM_accessories",
+          "status": "unverified",
+          "reason": "Individual current variant documentation not reviewed"
+        },
+        {
+          "field": "warranty",
+          "status": "unverified",
+          "reason": "Individual current variant documentation not reviewed"
+        }
+      ]
+    },
+    {
+      "brand": "Maruti Suzuki",
+      "model": "Eeco",
+      "source_url": "https://www.marutisuzuki.com/arena",
+      "checked_at": "2026-11-30",
+      "status": "bounded_indexed_oem_review",
+      "publication_review": "pending",
+      "observations": {
+        "channel": "Arena",
+        "listed": true,
+        "starting_price_inr": 530900,
+        "price_scope": "catalogue observation, not local on-road or invoice quote",
+        "alternate_price_inr": 528400,
+        "price_status": "conflicting_data",
+        "alternate_source": "https://www.marutisuzuki.com/arena/van-cars",
+        "category_source": "https://www.marutisuzuki.com/arena/van-cars",
+        "fuel_types": [
+          "petrol",
+          "CNG"
+        ],
+        "transmission_types": [
+          "manual"
+        ],
+        "six_airbags_standard_as_reported_june_2025": true,
+        "safety_source": "https://www.marutisuzuki.com/content/dam/arena-eds/corporate/press-release/assets/documents/2025/june/Press_Release_Maruti_Suzuki_All_New_Dzire_becomes_India_first_5_star_Bharat_NCAP_rated_sedan.pdf"
+      },
+      "gaps": [
+        {
+          "field": "exact_variant_matrix",
+          "status": "unverified",
+          "reason": "Individual current variant documentation not reviewed"
+        },
+        {
+          "field": "variant_feature_applicability",
+          "status": "unverified",
+          "reason": "Individual current variant documentation not reviewed"
+        },
+        {
+          "field": "current_variant_prices",
+          "status": "unverified",
+          "reason": "Individual current variant documentation not reviewed"
+        },
+        {
+          "field": "NVH",
+          "status": "unverified",
+          "reason": "Individual current variant documentation not reviewed"
+        },
+        {
+          "field": "suspension_tuning",
+          "status": "unverified",
+          "reason": "Individual current variant documentation not reviewed"
+        },
+        {
+          "field": "real_world_efficiency",
+          "status": "unverified",
+          "reason": "Individual current variant documentation not reviewed"
+        },
+        {
+          "field": "ownership_cost",
+          "status": "unverified",
+          "reason": "Individual current variant documentation not reviewed"
+        },
+        {
+          "field": "OEM_accessories",
+          "status": "unverified",
+          "reason": "Individual current variant documentation not reviewed"
+        },
+        {
+          "field": "warranty",
+          "status": "unverified",
+          "reason": "Individual current variant documentation not reviewed"
+        }
+      ]
+    },
+    {
+      "brand": "Maruti Suzuki",
+      "model": "Ertiga",
+      "source_url": "https://www.marutisuzuki.com/arena",
+      "checked_at": "2026-11-30",
+      "status": "bounded_indexed_oem_review",
+      "publication_review": "pending",
+      "observations": {
+        "channel": "Arena",
+        "listed": true,
+        "starting_price_inr": 895000,
+        "price_scope": "catalogue observation, not local on-road or invoice quote",
+        "alternate_price_inr": 890000,
+        "price_status": "conflicting_data",
+        "alternate_source": "https://www.marutisuzuki.com/arena/compare-cars"
+      },
+      "gaps": [
+        {
+          "field": "exact_variant_matrix",
+          "status": "unverified",
+          "reason": "Individual current variant documentation not reviewed"
+        },
+        {
+          "field": "variant_feature_applicability",
+          "status": "unverified",
+          "reason": "Individual current variant documentation not reviewed"
+        },
+        {
+          "field": "current_variant_prices",
+          "status": "unverified",
+          "reason": "Individual current variant documentation not reviewed"
+        },
+        {
+          "field": "NVH",
+          "status": "unverified",
+          "reason": "Individual current variant documentation not reviewed"
+        },
+        {
+          "field": "suspension_tuning",
+          "status": "unverified",
+          "reason": "Individual current variant documentation not reviewed"
+        },
+        {
+          "field": "real_world_efficiency",
+          "status": "unverified",
+          "reason": "Individual current variant documentation not reviewed"
+        },
+        {
+          "field": "ownership_cost",
+          "status": "unverified",
+          "reason": "Individual current variant documentation not reviewed"
+        },
+        {
+          "field": "OEM_accessories",
+          "status": "unverified",
+          "reason": "Individual current variant documentation not reviewed"
+        },
+        {
+          "field": "warranty",
+          "status": "unverified",
+          "reason": "Individual current variant documentation not reviewed"
+        }
+      ]
+    },
+    {
+      "brand": "Maruti Suzuki",
+      "model": "S-Presso",
+      "source_url": "https://www.marutisuzuki.com/arena",
+      "checked_at": "2026-11-30",
+      "status": "bounded_indexed_oem_review",
+      "publication_review": "pending",
+      "observations": {
+        "channel": "Arena",
+        "listed": true,
+        "starting_price_inr": 349900,
+        "price_scope": "catalogue observation, not local on-road or invoice quote",
+        "category_source": "https://www.marutisuzuki.com/arena/hatchback-cars",
+        "fuel_types": [
+          "petrol",
+          "CNG"
+        ],
+        "transmission_types": [
+          "manual",
+          "automatic"
+        ]
+      },
+      "gaps": [
+        {
+          "field": "exact_variant_matrix",
+          "status": "unverified",
+          "reason": "Individual current variant documentation not reviewed"
+        },
+        {
+          "field": "variant_feature_applicability",
+          "status": "unverified",
+          "reason": "Individual current variant documentation not reviewed"
+        },
+        {
+          "field": "current_variant_prices",
+          "status": "unverified",
+          "reason": "Individual current variant documentation not reviewed"
+        },
+        {
+          "field": "NVH",
+          "status": "unverified",
+          "reason": "Individual current variant documentation not reviewed"
+        },
+        {
+          "field": "suspension_tuning",
+          "status": "unverified",
+          "reason": "Individual current variant documentation not reviewed"
+        },
+        {
+          "field": "real_world_efficiency",
+          "status": "unverified",
+          "reason": "Individual current variant documentation not reviewed"
+        },
+        {
+          "field": "ownership_cost",
+          "status": "unverified",
+          "reason": "Individual current variant documentation not reviewed"
+        },
+        {
+          "field": "OEM_accessories",
+          "status": "unverified",
+          "reason": "Individual current variant documentation not reviewed"
+        },
+        {
+          "field": "warranty",
+          "status": "unverified",
+          "reason": "Individual current variant documentation not reviewed"
+        }
+      ]
+    },
+    {
+      "brand": "Maruti Suzuki",
+      "model": "Swift",
+      "source_url": "https://www.marutisuzuki.com/arena",
+      "checked_at": "2026-11-30",
+      "status": "bounded_indexed_oem_review",
+      "publication_review": "pending",
+      "observations": {
+        "channel": "Arena",
+        "listed": true,
+        "starting_price_inr": 583900,
+        "price_scope": "catalogue observation, not local on-road or invoice quote",
+        "category_source": "https://www.marutisuzuki.com/arena/hatchback-cars",
+        "fuel_types": [
+          "petrol",
+          "CNG"
+        ],
+        "transmission_types": [
+          "manual",
+          "automatic"
+        ],
+        "six_airbags_standard_as_reported_june_2025": true,
+        "safety_source": "https://www.marutisuzuki.com/content/dam/arena-eds/corporate/press-release/assets/documents/2025/june/Press_Release_Maruti_Suzuki_All_New_Dzire_becomes_India_first_5_star_Bharat_NCAP_rated_sedan.pdf"
+      },
+      "gaps": [
+        {
+          "field": "exact_variant_matrix",
+          "status": "unverified",
+          "reason": "Individual current variant documentation not reviewed"
+        },
+        {
+          "field": "variant_feature_applicability",
+          "status": "unverified",
+          "reason": "Individual current variant documentation not reviewed"
+        },
+        {
+          "field": "current_variant_prices",
+          "status": "unverified",
+          "reason": "Individual current variant documentation not reviewed"
+        },
+        {
+          "field": "NVH",
+          "status": "unverified",
+          "reason": "Individual current variant documentation not reviewed"
+        },
+        {
+          "field": "suspension_tuning",
+          "status": "unverified",
+          "reason": "Individual current variant documentation not reviewed"
+        },
+        {
+          "field": "real_world_efficiency",
+          "status": "unverified",
+          "reason": "Individual current variant documentation not reviewed"
+        },
+        {
+          "field": "ownership_cost",
+          "status": "unverified",
+          "reason": "Individual current variant documentation not reviewed"
+        },
+        {
+          "field": "OEM_accessories",
+          "status": "unverified",
+          "reason": "Individual current variant documentation not reviewed"
+        },
+        {
+          "field": "warranty",
+          "status": "unverified",
+          "reason": "Individual current variant documentation not reviewed"
+        }
+      ]
+    },
+    {
+      "brand": "Maruti Suzuki",
+      "model": "Victoris",
+      "source_url": "https://www.marutisuzuki.com/arena",
+      "checked_at": "2026-11-30",
+      "status": "bounded_indexed_oem_review",
+      "publication_review": "pending",
+      "observations": {
+        "channel": "Arena",
+        "listed": true,
+        "starting_price_inr": 1059900,
+        "price_scope": "catalogue observation, not local on-road or invoice quote",
+        "alternate_price_inr": 1049900,
+        "price_status": "conflicting_data",
+        "alternate_source": "https://www.marutisuzuki.com/arena/suv-cars",
+        "category_source": "https://www.marutisuzuki.com/arena/suv-cars",
+        "fuel_types": [
+          "petrol",
+          "CNG",
+          "strong hybrid"
+        ],
+        "transmission_types": [
+          "manual",
+          "automatic"
+        ]
+      },
+      "gaps": [
+        {
+          "field": "exact_variant_matrix",
+          "status": "unverified",
+          "reason": "Individual current variant documentation not reviewed"
+        },
+        {
+          "field": "variant_feature_applicability",
+          "status": "unverified",
+          "reason": "Individual current variant documentation not reviewed"
+        },
+        {
+          "field": "current_variant_prices",
+          "status": "unverified",
+          "reason": "Individual current variant documentation not reviewed"
+        },
+        {
+          "field": "NVH",
+          "status": "unverified",
+          "reason": "Individual current variant documentation not reviewed"
+        },
+        {
+          "field": "suspension_tuning",
+          "status": "unverified",
+          "reason": "Individual current variant documentation not reviewed"
+        },
+        {
+          "field": "real_world_efficiency",
+          "status": "unverified",
+          "reason": "Individual current variant documentation not reviewed"
+        },
+        {
+          "field": "ownership_cost",
+          "status": "unverified",
+          "reason": "Individual current variant documentation not reviewed"
+        },
+        {
+          "field": "OEM_accessories",
+          "status": "unverified",
+          "reason": "Individual current variant documentation not reviewed"
+        },
+        {
+          "field": "warranty",
+          "status": "unverified",
+          "reason": "Individual current variant documentation not reviewed"
+        }
+      ]
+    },
+    {
+      "brand": "Maruti Suzuki",
+      "model": "Wagon R",
+      "source_url": "https://www.marutisuzuki.com/arena",
+      "checked_at": "2026-11-30",
+      "status": "bounded_indexed_oem_review",
+      "publication_review": "pending",
+      "observations": {
+        "channel": "Arena",
+        "listed": true,
+        "starting_price_inr": 498900,
+        "price_scope": "catalogue observation, not local on-road or invoice quote",
+        "category_source": "https://www.marutisuzuki.com/arena/hatchback-cars",
+        "fuel_types": [
+          "petrol",
+          "CNG"
+        ],
+        "transmission_types": [
+          "manual",
+          "automatic"
+        ],
+        "six_airbags_standard_as_reported_june_2025": true,
+        "safety_source": "https://www.marutisuzuki.com/content/dam/arena-eds/corporate/press-release/assets/documents/2025/june/Press_Release_Maruti_Suzuki_All_New_Dzire_becomes_India_first_5_star_Bharat_NCAP_rated_sedan.pdf"
+      },
+      "gaps": [
+        {
+          "field": "exact_variant_matrix",
+          "status": "unverified",
+          "reason": "Individual current variant documentation not reviewed"
+        },
+        {
+          "field": "variant_feature_applicability",
+          "status": "unverified",
+          "reason": "Individual current variant documentation not reviewed"
+        },
+        {
+          "field": "current_variant_prices",
+          "status": "unverified",
+          "reason": "Individual current variant documentation not reviewed"
+        },
+        {
+          "field": "NVH",
+          "status": "unverified",
+          "reason": "Individual current variant documentation not reviewed"
+        },
+        {
+          "field": "suspension_tuning",
+          "status": "unverified",
+          "reason": "Individual current variant documentation not reviewed"
+        },
+        {
+          "field": "real_world_efficiency",
+          "status": "unverified",
+          "reason": "Individual current variant documentation not reviewed"
+        },
+        {
+          "field": "ownership_cost",
+          "status": "unverified",
+          "reason": "Individual current variant documentation not reviewed"
+        },
+        {
+          "field": "OEM_accessories",
+          "status": "unverified",
+          "reason": "Individual current variant documentation not reviewed"
+        },
+        {
+          "field": "warranty",
+          "status": "unverified",
+          "reason": "Individual current variant documentation not reviewed"
+        }
+      ]
+    },
+    {
+      "brand": "Maruti Suzuki",
+      "model": "Dzire",
+      "source_url": "https://www.marutisuzuki.com/arena",
+      "checked_at": "2026-11-30",
+      "status": "bounded_indexed_oem_review",
+      "publication_review": "pending",
+      "observations": {
+        "channel": "Arena",
+        "listed": true,
+        "starting_price_inr": 633600,
+        "price_scope": "catalogue observation, not local on-road or invoice quote",
+        "alternate_price_inr": 630600,
+        "price_status": "conflicting_data",
+        "alternate_source": "https://www.marutisuzuki.com/arena/compare-cars",
+        "six_airbags_standard_as_reported_june_2025": true,
+        "safety_source": "https://www.marutisuzuki.com/content/dam/arena-eds/corporate/press-release/assets/documents/2025/june/Press_Release_Maruti_Suzuki_All_New_Dzire_becomes_India_first_5_star_Bharat_NCAP_rated_sedan.pdf",
+        "bharat_ncap_stars": 5
+      },
+      "gaps": [
+        {
+          "field": "exact_variant_matrix",
+          "status": "unverified",
+          "reason": "Individual current variant documentation not reviewed"
+        },
+        {
+          "field": "variant_feature_applicability",
+          "status": "unverified",
+          "reason": "Individual current variant documentation not reviewed"
+        },
+        {
+          "field": "current_variant_prices",
+          "status": "unverified",
+          "reason": "Individual current variant documentation not reviewed"
+        },
+        {
+          "field": "NVH",
+          "status": "unverified",
+          "reason": "Individual current variant documentation not reviewed"
+        },
+        {
+          "field": "suspension_tuning",
+          "status": "unverified",
+          "reason": "Individual current variant documentation not reviewed"
+        },
+        {
+          "field": "real_world_efficiency",
+          "status": "unverified",
+          "reason": "Individual current variant documentation not reviewed"
+        },
+        {
+          "field": "ownership_cost",
+          "status": "unverified",
+          "reason": "Individual current variant documentation not reviewed"
+        },
+        {
+          "field": "OEM_accessories",
+          "status": "unverified",
+          "reason": "Individual current variant documentation not reviewed"
+        },
+        {
+          "field": "warranty",
+          "status": "unverified",
+          "reason": "Individual current variant documentation not reviewed"
+        }
+      ]
+    },
+    {
+      "brand": "Maruti Suzuki",
+      "model": "Brezza",
+      "source_url": "https://www.marutisuzuki.com/arena",
+      "checked_at": "2026-11-30",
+      "status": "bounded_indexed_oem_review",
+      "publication_review": "pending",
+      "observations": {
+        "channel": "Arena",
+        "listed": true,
+        "starting_price_inr": 754900,
+        "price_scope": "catalogue observation, not local on-road or invoice quote",
+        "alternate_price_inr": 739900,
+        "price_status": "conflicting_data",
+        "alternate_source": "https://www.marutisuzuki.com/arena/suv-cars",
+        "category_source": "https://www.marutisuzuki.com/arena/suv-cars",
+        "fuel_types": [
+          "petrol",
+          "CNG"
+        ],
+        "transmission_types": [
+          "manual",
+          "automatic"
+        ],
+        "six_airbags_standard_as_reported_june_2025": true,
+        "safety_source": "https://www.marutisuzuki.com/content/dam/arena-eds/corporate/press-release/assets/documents/2025/june/Press_Release_Maruti_Suzuki_All_New_Dzire_becomes_India_first_5_star_Bharat_NCAP_rated_sedan.pdf"
+      },
+      "gaps": [
+        {
+          "field": "exact_variant_matrix",
+          "status": "unverified",
+          "reason": "Individual current variant documentation not reviewed"
+        },
+        {
+          "field": "variant_feature_applicability",
+          "status": "unverified",
+          "reason": "Individual current variant documentation not reviewed"
+        },
+        {
+          "field": "current_variant_prices",
+          "status": "unverified",
+          "reason": "Individual current variant documentation not reviewed"
+        },
+        {
+          "field": "NVH",
+          "status": "unverified",
+          "reason": "Individual current variant documentation not reviewed"
+        },
+        {
+          "field": "suspension_tuning",
+          "status": "unverified",
+          "reason": "Individual current variant documentation not reviewed"
+        },
+        {
+          "field": "real_world_efficiency",
+          "status": "unverified",
+          "reason": "Individual current variant documentation not reviewed"
+        },
+        {
+          "field": "ownership_cost",
+          "status": "unverified",
+          "reason": "Individual current variant documentation not reviewed"
+        },
+        {
+          "field": "OEM_accessories",
+          "status": "unverified",
+          "reason": "Individual current variant documentation not reviewed"
+        },
+        {
+          "field": "warranty",
+          "status": "unverified",
+          "reason": "Individual current variant documentation not reviewed"
+        }
+      ]
+    },
+    {
+      "brand": "Maruti Suzuki",
+      "model": "Baleno",
+      "source_url": "https://www.nexaexperience.com/search",
+      "checked_at": "2026-11-30",
+      "status": "bounded_indexed_oem_review",
+      "publication_review": "pending",
+      "observations": {
+        "channel": "NEXA",
+        "listed": true,
+        "starting_price_inr": 598900,
+        "price_scope": "catalogue observation, not local on-road or invoice quote"
+      },
+      "gaps": [
+        {
+          "field": "exact_variant_matrix",
+          "status": "unverified",
+          "reason": "Individual current variant documentation not reviewed"
+        },
+        {
+          "field": "variant_feature_applicability",
+          "status": "unverified",
+          "reason": "Individual current variant documentation not reviewed"
+        },
+        {
+          "field": "current_variant_prices",
+          "status": "unverified",
+          "reason": "Individual current variant documentation not reviewed"
+        },
+        {
+          "field": "NVH",
+          "status": "unverified",
+          "reason": "Individual current variant documentation not reviewed"
+        },
+        {
+          "field": "suspension_tuning",
+          "status": "unverified",
+          "reason": "Individual current variant documentation not reviewed"
+        },
+        {
+          "field": "real_world_efficiency",
+          "status": "unverified",
+          "reason": "Individual current variant documentation not reviewed"
+        },
+        {
+          "field": "ownership_cost",
+          "status": "unverified",
+          "reason": "Individual current variant documentation not reviewed"
+        },
+        {
+          "field": "OEM_accessories",
+          "status": "unverified",
+          "reason": "Individual current variant documentation not reviewed"
+        },
+        {
+          "field": "warranty",
+          "status": "unverified",
+          "reason": "Individual current variant documentation not reviewed"
+        }
+      ]
+    },
+    {
+      "brand": "Maruti Suzuki",
+      "model": "Grand Vitara",
+      "source_url": "https://www.nexaexperience.com/search",
+      "checked_at": "2026-11-30",
+      "status": "bounded_indexed_oem_review",
+      "publication_review": "pending",
+      "observations": {
+        "channel": "NEXA",
+        "listed": true,
+        "starting_price_inr": 1076500,
+        "price_scope": "catalogue observation, not local on-road or invoice quote",
+        "alternate_price_inr": 1045000,
+        "price_status": "conflicting_data",
+        "alternate_source": "https://www.nexaexperience.com/search",
+        "six_airbags_standard_as_reported_june_2025": true,
+        "safety_source": "https://www.marutisuzuki.com/content/dam/arena-eds/corporate/press-release/assets/documents/2025/june/Press_Release_Maruti_Suzuki_All_New_Dzire_becomes_India_first_5_star_Bharat_NCAP_rated_sedan.pdf"
+      },
+      "gaps": [
+        {
+          "field": "exact_variant_matrix",
+          "status": "unverified",
+          "reason": "Individual current variant documentation not reviewed"
+        },
+        {
+          "field": "variant_feature_applicability",
+          "status": "unverified",
+          "reason": "Individual current variant documentation not reviewed"
+        },
+        {
+          "field": "current_variant_prices",
+          "status": "unverified",
+          "reason": "Individual current variant documentation not reviewed"
+        },
+        {
+          "field": "NVH",
+          "status": "unverified",
+          "reason": "Individual current variant documentation not reviewed"
+        },
+        {
+          "field": "suspension_tuning",
+          "status": "unverified",
+          "reason": "Individual current variant documentation not reviewed"
+        },
+        {
+          "field": "real_world_efficiency",
+          "status": "unverified",
+          "reason": "Individual current variant documentation not reviewed"
+        },
+        {
+          "field": "ownership_cost",
+          "status": "unverified",
+          "reason": "Individual current variant documentation not reviewed"
+        },
+        {
+          "field": "OEM_accessories",
+          "status": "unverified",
+          "reason": "Individual current variant documentation not reviewed"
+        },
+        {
+          "field": "warranty",
+          "status": "unverified",
+          "reason": "Individual current variant documentation not reviewed"
+        }
+      ]
+    },
+    {
+      "brand": "Maruti Suzuki",
+      "model": "Fronx",
+      "source_url": "https://www.nexaexperience.com/search",
+      "checked_at": "2026-11-30",
+      "status": "bounded_indexed_oem_review",
+      "publication_review": "pending",
+      "observations": {
+        "channel": "NEXA",
+        "listed": true,
+        "starting_price_inr": 694900,
+        "price_scope": "catalogue observation, not local on-road or invoice quote"
+      },
+      "gaps": [
+        {
+          "field": "exact_variant_matrix",
+          "status": "unverified",
+          "reason": "Individual current variant documentation not reviewed"
+        },
+        {
+          "field": "variant_feature_applicability",
+          "status": "unverified",
+          "reason": "Individual current variant documentation not reviewed"
+        },
+        {
+          "field": "current_variant_prices",
+          "status": "unverified",
+          "reason": "Individual current variant documentation not reviewed"
+        },
+        {
+          "field": "NVH",
+          "status": "unverified",
+          "reason": "Individual current variant documentation not reviewed"
+        },
+        {
+          "field": "suspension_tuning",
+          "status": "unverified",
+          "reason": "Individual current variant documentation not reviewed"
+        },
+        {
+          "field": "real_world_efficiency",
+          "status": "unverified",
+          "reason": "Individual current variant documentation not reviewed"
+        },
+        {
+          "field": "ownership_cost",
+          "status": "unverified",
+          "reason": "Individual current variant documentation not reviewed"
+        },
+        {
+          "field": "OEM_accessories",
+          "status": "unverified",
+          "reason": "Individual current variant documentation not reviewed"
+        },
+        {
+          "field": "warranty",
+          "status": "unverified",
+          "reason": "Individual current variant documentation not reviewed"
+        }
+      ]
+    },
+    {
+      "brand": "Maruti Suzuki",
+      "model": "Jimny",
+      "source_url": "https://www.nexaexperience.com/search",
+      "checked_at": "2026-11-30",
+      "status": "bounded_indexed_oem_review",
+      "publication_review": "pending",
+      "observations": {
+        "channel": "NEXA",
+        "listed": true,
+        "starting_price_inr": 1269000,
+        "price_scope": "catalogue observation, not local on-road or invoice quote",
+        "six_airbags_standard_as_reported_june_2025": true,
+        "safety_source": "https://www.marutisuzuki.com/content/dam/arena-eds/corporate/press-release/assets/documents/2025/june/Press_Release_Maruti_Suzuki_All_New_Dzire_becomes_India_first_5_star_Bharat_NCAP_rated_sedan.pdf"
+      },
+      "gaps": [
+        {
+          "field": "exact_variant_matrix",
+          "status": "unverified",
+          "reason": "Individual current variant documentation not reviewed"
+        },
+        {
+          "field": "variant_feature_applicability",
+          "status": "unverified",
+          "reason": "Individual current variant documentation not reviewed"
+        },
+        {
+          "field": "current_variant_prices",
+          "status": "unverified",
+          "reason": "Individual current variant documentation not reviewed"
+        },
+        {
+          "field": "NVH",
+          "status": "unverified",
+          "reason": "Individual current variant documentation not reviewed"
+        },
+        {
+          "field": "suspension_tuning",
+          "status": "unverified",
+          "reason": "Individual current variant documentation not reviewed"
+        },
+        {
+          "field": "real_world_efficiency",
+          "status": "unverified",
+          "reason": "Individual current variant documentation not reviewed"
+        },
+        {
+          "field": "ownership_cost",
+          "status": "unverified",
+          "reason": "Individual current variant documentation not reviewed"
+        },
+        {
+          "field": "OEM_accessories",
+          "status": "unverified",
+          "reason": "Individual current variant documentation not reviewed"
+        },
+        {
+          "field": "warranty",
+          "status": "unverified",
+          "reason": "Individual current variant documentation not reviewed"
+        }
+      ]
+    },
+    {
+      "brand": "Maruti Suzuki",
+      "model": "XL6",
+      "source_url": "https://www.nexaexperience.com/search",
+      "checked_at": "2026-11-30",
+      "status": "bounded_indexed_oem_review",
+      "publication_review": "pending",
+      "observations": {
+        "channel": "NEXA",
+        "listed": true,
+        "starting_price_inr": 1167300,
+        "price_scope": "catalogue observation, not local on-road or invoice quote"
+      },
+      "gaps": [
+        {
+          "field": "exact_variant_matrix",
+          "status": "unverified",
+          "reason": "Individual current variant documentation not reviewed"
+        },
+        {
+          "field": "variant_feature_applicability",
+          "status": "unverified",
+          "reason": "Individual current variant documentation not reviewed"
+        },
+        {
+          "field": "current_variant_prices",
+          "status": "unverified",
+          "reason": "Individual current variant documentation not reviewed"
+        },
+        {
+          "field": "NVH",
+          "status": "unverified",
+          "reason": "Individual current variant documentation not reviewed"
+        },
+        {
+          "field": "suspension_tuning",
+          "status": "unverified",
+          "reason": "Individual current variant documentation not reviewed"
+        },
+        {
+          "field": "real_world_efficiency",
+          "status": "unverified",
+          "reason": "Individual current variant documentation not reviewed"
+        },
+        {
+          "field": "ownership_cost",
+          "status": "unverified",
+          "reason": "Individual current variant documentation not reviewed"
+        },
+        {
+          "field": "OEM_accessories",
+          "status": "unverified",
+          "reason": "Individual current variant documentation not reviewed"
+        },
+        {
+          "field": "warranty",
+          "status": "unverified",
+          "reason": "Individual current variant documentation not reviewed"
+        }
+      ]
+    },
+    {
+      "brand": "Maruti Suzuki",
+      "model": "Invicto",
+      "source_url": "https://www.nexaexperience.com/search",
+      "checked_at": "2026-11-30",
+      "status": "bounded_indexed_oem_review",
+      "publication_review": "pending",
+      "observations": {
+        "channel": "NEXA",
+        "listed": true,
+        "starting_price_inr": 2527400,
+        "price_scope": "catalogue observation, not local on-road or invoice quote",
+        "six_airbags_standard_as_reported_june_2025": true,
+        "safety_source": "https://www.marutisuzuki.com/content/dam/arena-eds/corporate/press-release/assets/documents/2025/june/Press_Release_Maruti_Suzuki_All_New_Dzire_becomes_India_first_5_star_Bharat_NCAP_rated_sedan.pdf"
+      },
+      "gaps": [
+        {
+          "field": "exact_variant_matrix",
+          "status": "unverified",
+          "reason": "Individual current variant documentation not reviewed"
+        },
+        {
+          "field": "variant_feature_applicability",
+          "status": "unverified",
+          "reason": "Individual current variant documentation not reviewed"
+        },
+        {
+          "field": "current_variant_prices",
+          "status": "unverified",
+          "reason": "Individual current variant documentation not reviewed"
+        },
+        {
+          "field": "NVH",
+          "status": "unverified",
+          "reason": "Individual current variant documentation not reviewed"
+        },
+        {
+          "field": "suspension_tuning",
+          "status": "unverified",
+          "reason": "Individual current variant documentation not reviewed"
+        },
+        {
+          "field": "real_world_efficiency",
+          "status": "unverified",
+          "reason": "Individual current variant documentation not reviewed"
+        },
+        {
+          "field": "ownership_cost",
+          "status": "unverified",
+          "reason": "Individual current variant documentation not reviewed"
+        },
+        {
+          "field": "OEM_accessories",
+          "status": "unverified",
+          "reason": "Individual current variant documentation not reviewed"
+        },
+        {
+          "field": "warranty",
+          "status": "unverified",
+          "reason": "Individual current variant documentation not reviewed"
+        }
+      ]
+    },
+    {
+      "brand": "Maruti Suzuki",
+      "model": "eVitara",
+      "source_url": "https://www.nexaexperience.com/search",
+      "checked_at": "2026-11-30",
+      "status": "bounded_indexed_oem_review",
+      "publication_review": "pending",
+      "observations": {
+        "channel": "NEXA",
+        "listed": true,
+        "starting_price_inr": null,
+        "price_scope": "catalogue observation, not local on-road or invoice quote"
+      },
+      "gaps": [
+        {
+          "field": "exact_variant_matrix",
+          "status": "unverified",
+          "reason": "Individual current variant documentation not reviewed"
+        },
+        {
+          "field": "variant_feature_applicability",
+          "status": "unverified",
+          "reason": "Individual current variant documentation not reviewed"
+        },
+        {
+          "field": "current_variant_prices",
+          "status": "unverified",
+          "reason": "Individual current variant documentation not reviewed"
+        },
+        {
+          "field": "NVH",
+          "status": "unverified",
+          "reason": "Individual current variant documentation not reviewed"
+        },
+        {
+          "field": "suspension_tuning",
+          "status": "unverified",
+          "reason": "Individual current variant documentation not reviewed"
+        },
+        {
+          "field": "real_world_efficiency",
+          "status": "unverified",
+          "reason": "Individual current variant documentation not reviewed"
+        },
+        {
+          "field": "ownership_cost",
+          "status": "unverified",
+          "reason": "Individual current variant documentation not reviewed"
+        },
+        {
+          "field": "OEM_accessories",
+          "status": "unverified",
+          "reason": "Individual current variant documentation not reviewed"
+        },
+        {
+          "field": "warranty",
+          "status": "unverified",
+          "reason": "Individual current variant documentation not reviewed"
+        }
+      ]
+    }
+  ]
+}
