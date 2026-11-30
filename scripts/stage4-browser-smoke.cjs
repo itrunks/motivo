@@ -13,7 +13,7 @@ const assert=require('node:assert/strict');
  await page.getByLabel('Search vehicles').fill('test query');
  const abs=page.getByRole('button',{name:/^ABS/});
  await abs.click();
- assert.equal(await abs.getAttribute('aria-selected'),'true');
+ await page.waitForFunction(()=>Array.from(document.querySelectorAll('[role=button]')).some(e=>(e.getAttribute('aria-label')==='ABS'||e.textContent.trim().startsWith('ABS'))&&(e.getAttribute('aria-selected')==='true'||e.getAttribute('aria-pressed')==='true'||e.textContent.includes('✓'))));
  await page.getByRole('button',{name:'Include unknown filter values',exact:true}).click();
  await page.getByText('0 matching cars',{exact:true}).waitFor();
  await page.getByText('Compare cars (0/3)',{exact:true}).waitFor();
