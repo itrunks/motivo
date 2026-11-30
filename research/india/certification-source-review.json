@@ -1,0 +1,36 @@
+{
+  "sources": [
+    {
+      "id": "arai",
+      "url": "https://www.araiindia.com/certification/conformity-of-production/isc-iupr/cop-vehicles-engines",
+      "scope": "certification process",
+      "decision": "no public bulk passenger variant data or reuse grant established"
+    },
+    {
+      "id": "icat",
+      "url": "https://english.nabindia.in/homologation-certification/",
+      "scope": "certification services",
+      "decision": "no public bulk records or reuse grant established"
+    },
+    {
+      "id": "bncap",
+      "url": "https://www.bncap.in/vehicle-safety-ratings/",
+      "example": "https://www.bncap.in/wp-content/uploads/2025/01/FACT-SHEET_BE-6.pdf",
+      "terms": [
+        "https://www.bncap.in/disclaimer/",
+        "https://www.bncap.in/wp-content/uploads/2024/08/LOGO-USAGE-AND-LABELLING-GUIDELINES-V01-1.pdf",
+        "https://www.bncap.in/wp-content/uploads/2025/04/Safety-Rating-Usage-Guidelines.pdf"
+      ],
+      "decision": "hold bulk import; factual reuse review distinct from branding approval; preserve applicability annexures"
+    },
+    {
+      "id": "mhi",
+      "url": "https://heavyindustries.gov.in/en/pm-e-drive-1",
+      "scope": "scheme categories do not include general private passenger electric cars",
+      "decision": "context only"
+    }
+  ],
+  "eligibleRecordsRetrieved": 0,
+  "productionApproved": 0,
+  "productionWrites": 0
+}
