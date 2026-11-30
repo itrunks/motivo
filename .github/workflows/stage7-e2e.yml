@@ -1,7 +1,7 @@
 name: Stage 7 isolated E2E
 on:
   push:
-    branches: [stage7-e2e]
+    branches: [stage7-e2e, stage8-catalogue-local]
   workflow_dispatch:
 permissions:
   contents: read
@@ -15,6 +15,7 @@ jobs:
         with:
           node-version: 22
       - run: npm install
+      - run: npm run typecheck
       - run: |
           cp scripts/fixtures/vehicles.e2e.ts src/data/vehicles.ts
           npx expo export --platform web --output-dir dist
