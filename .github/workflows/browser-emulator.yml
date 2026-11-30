@@ -21,7 +21,7 @@ jobs:
       - run: npm install
       - run: EXPO_PUBLIC_MOTIVO_LOCAL_CATALOGUE=1 npx expo export --platform web --output-dir dist
       - run: npm install --no-save --package-lock=false firebase-tools @firebase/rules-unit-testing playwright
-      - run: npx playwright install --with-deps chromium
+      - run: npx playwright install --with-deps chromium firefox webkit
       - run: |
           mkdir -p /tmp/motivo-web/motivo
           cp -a dist/. /tmp/motivo-web/motivo/
