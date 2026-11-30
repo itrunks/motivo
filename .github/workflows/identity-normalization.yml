@@ -1,0 +1,20 @@
+name: Identity normalization validation
+on:
+  push:
+    branches: [stage8-catalogue-local]
+    paths:
+      - 'research/india/*identity-mapping.json'
+      - 'research/india/identity-normalization-candidates.json'
+      - 'research/india/manufacturer-alias-registry.json'
+      - 'scripts/validate_identity_normalization.py'
+      - '.github/workflows/identity-normalization.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/validate_combined_identity.py
+      - run: python3 scripts/validate_identity_normalization.py
