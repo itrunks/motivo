@@ -335,3 +335,7 @@ Four global OEM model identities reviewed; 36 India applicability gaps retained.
 ## 2026-11-30 Stage 2 checkpoint
 
 158 completed_with_gaps, 92 review_required, 1 pending (Ferrari Amalfi Spider). Škoda, Volkswagen, Volvo Cars, Isuzu and Lotus bounded records closed after successful Stage 2 lineage CI on 9796225df77e06230c53068070ff08476068abb4 (run 46155392902); TypeScript and Pages also passed. Structural validation is not independent OEM factual or rights verification. Ferrari corporate Q2 2025 presentation lists Amalfi, not Spider; Spider-specific evidence remains unresolved. No production import approval.
+
+
+## Owner-approved optional evidence policy (2026-11-30)
+Optional fields unavailable after bounded review are `not_available`, never `not_supported` unless explicitly confirmed by OEM. Preserve conflicting observations as `conflicting_data`. Close bounded reviews as `completed_with_gaps`; defer optional enrichment until after launch. Model identity and market availability must not be inferred from missing evidence. Structural validation does not certify factual accuracy. Security, legal/source rights, production validation and explicit Firebase approval remain mandatory gates. No fabricated facts or production import.
