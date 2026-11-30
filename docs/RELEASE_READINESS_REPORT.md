@@ -17,3 +17,7 @@ Verified follow-up: populated cross-browser baseline run 46401170819 passed; art
 ### Verified enhanced local QA — 2026-11-30
 
 Run 46401495323 completed successfully, including populated cross-browser tests, accessible control/focus and offline interaction assertions. Artifact 15370335872 retrieved; ZIP verified to contain six PNGs (Chromium, Firefox, WebKit at 390 and 1280 px). Implemented local smoke suite passes. Full accessibility conformance, live API failure handling, approved production data, legal/operator approval, actual snapshot integrity and atomic rollback, infrastructure approval and owner acceptance remain open. NO GO for production. No OEM checks, production writes, main merge or deployment.
+
+### Local publisher QA checkpoint
+
+At commit 872ba37, normalized validation and offline planner tests passed in run 46403819440. Emulator publisher tests and live browser run 46403819357 are pending. No new screenshots available at inspection. Create-only publisher and overwrite rejection test are implemented but not yet verified. Production launch remains NO GO.
