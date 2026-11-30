@@ -1,0 +1,59 @@
+{
+  "run": 46405612717,
+  "artifact": 15371084291,
+  "tco": {
+    "revision": "c52432a46fa6b8449a56df2e9ae6a67040d0151e",
+    "license": "cc-by-4.0",
+    "public": true,
+    "gated": false,
+    "files": [
+      [
+        "brands",
+        6294
+      ],
+      [
+        "models",
+        21509
+      ],
+      [
+        "variants",
+        472759
+      ],
+      [
+        "prices",
+        685499
+      ],
+      [
+        "cities",
+        39659
+      ],
+      [
+        "cities.cleaned",
+        41724
+      ],
+      [
+        "brand_groups",
+        2485
+      ],
+      [
+        "sales_monthly",
+        69793
+      ]
+    ],
+    "decision": "hold_upstream_rights_and_usage_notice"
+  },
+  "ogd": {
+    "status": 503,
+    "decision": "hold_resource_specific_licence_and_scope"
+  },
+  "identity": {
+    "matched": 79,
+    "ambiguous": 10,
+    "unmatched": 162
+  },
+  "unknownFields": 3263,
+  "quarantined": 251,
+  "rawRecordsRetrieved": 0,
+  "approvedRecords": 0,
+  "productionWrites": 0
+}
