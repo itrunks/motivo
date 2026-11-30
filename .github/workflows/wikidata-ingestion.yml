@@ -1,0 +1,44 @@
+name: Wikidata ingestion
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/wikidata-ingestion.yml'
+permissions:
+  contents: read
+concurrency:
+  group: wikidata-ingestion
+  cancel-in-progress: false
+jobs:
+  ingest:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python scripts/test_wikidata_identities.py
+      - uses: actions/cache@v4
+        with:
+          path: .cache/wikidata
+          key: wikidata-v1-${{ github.run_id }}
+          restore-keys: wikidata-v1-
+      - name: Connectivity check
+        run: curl --fail --max-time 20 --user-agent 'MotivoResearch/1.0 (https://github.com/itrunks/motivo)' 'https://www.wikidata.org/w/api.php?action=query&meta=siteinfo&format=json' -o /tmp/wikidata-connectivity.json
+      - name: Sequential batches
+        run: |
+          for offset in $(seq 0 25 250); do
+            python scripts/ingest_wikidata_identities.py --offset "$offset" --limit 25 --output "results/batch-$offset.json"
+            if grep -q '"status": "retrieval_error"' "results/batch-$offset.json"; then
+              echo "Upstream error; stop rather than retry aggressively"
+              exit 1
+            fi
+          done
+      - run: python scripts/validate_wikidata_batches.py results
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: wikidata-research-results
+          path: results/
+          if-no-files-found: warn
