@@ -1,0 +1,23 @@
+{
+  "run": 46409464533,
+  "artifact": 15372364358,
+  "artifactSha256": "efab3d9b782b5f027d30f6f1bba3778faec64de84cfb2076ffcc9303280c4f43",
+  "revision": "c6bb5b08d8703ca01cabfc047382484f0247bb61",
+  "license": "Apache-2.0",
+  "public": true,
+  "gated": false,
+  "files": [
+    {
+      "path": "README.md",
+      "size": 1276,
+      "oid": "0c2d5d8e24e11f693172e2a11ebf8c34567bd198"
+    },
+    {
+      "path": "data/sample_taxonomy.jsonl",
+      "size": 1592,
+      "oid": "b6169338459e4e00dd3fa8a52d571aa42b7cd0ca"
+    }
+  ],
+  "fileContentsVerified": false,
+  "eligibleRecords": 0
+}
