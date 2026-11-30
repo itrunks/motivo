@@ -1,0 +1,19 @@
+name: Combined identity validation
+on:
+  push:
+    branches: [stage8-catalogue-local]
+    paths:
+      - 'research/india/*identity-mapping.json'
+      - 'research/india/stage3-dry-run-catalogue.json'
+      - 'research/india/consolidated-inventory-2026-11-28.json'
+      - 'scripts/validate_combined_identity.py'
+      - '.github/workflows/combined-identity.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/validate_combined_identity.py
