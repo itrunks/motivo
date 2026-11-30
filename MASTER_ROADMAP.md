@@ -505,3 +505,7 @@ Auto+ public metadata web retrieval inaccessible. BEE and FAME regulatory contex
 ### Certification research
 
 Isolated Auto+ metadata retry and structural validation workflow added. ARAI/NAB certification services reviewed; public bulk variant records and reuse grant not established. Bharat NCAP actual rating lists and model fact sheets identified; all-rights-reserved disclaimer and visual identity guidelines require separate factual reuse review. PM E-DRIVE categories do not cover general private passenger EVs. Zero eligible records imported. Permission drafts unsent; CI result pending.
+
+### Auto+ metadata and safety applicability
+
+CI 46409464533 passed; downloaded artifact 15372364358 SHA256 verified. Metadata and pinned tree retrieved; Apache-2.0 declared, sample blob identified, file contents and field provenance not verified. Bharat NCAP factual score reuse remains on hold separately from branding; unsent CIRT draft and fail-closed synthetic applicability validator added, CI pending. Zero production imports.
