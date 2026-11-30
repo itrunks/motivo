@@ -493,3 +493,7 @@ Regeneration CI 46408212805 passed including checksum step. All 112 remaining ro
 ### India variant source priority
 
 Extended candidate reproducibility validator and CI added; execution pending. New discovery: MotorKhoj, Auto+ sample, Apex DB; India applicability or explicit redistribution rights remain unresolved. TCO remains on hold. Zero eligible records retrieved, zero approved. Stop further global-only identity expansion in favor of India variant rights and provenance. No production changes.
+
+### India variant licence review
+
+Extended candidates CI 46408894216 passed. Auto+ public five-row sample declares Apache-2.0, but field source URLs absent from viewer and file tree inaccessible in this review. MotorKhoj privacy policy does not grant catalogue redistribution; source register retrieval failed. Apex licence expressly restricts customer-facing embedding and redistribution absent enterprise unlock; India-specific coverage not established. Research registry records review URLs and holds. Zero eligible records retrieved or approved; no production changes.
