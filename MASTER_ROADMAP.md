@@ -425,3 +425,7 @@ Run 46401495323 completed successfully, including populated cross-browser tests,
 ### Local catalogue integration checkpoint
 
 Injected read-only Firestore repository, bounded timeout/retry, active pointer consistency check, canonical snapshot checksum and emulator-only transactional rollback pointer implemented. Demo emulator tests cover empty/populated reads, transient and permanent errors, timeout, checksum rejection and stale rollback. CI pending. UI wiring and full schema validation remain open; rollback assumes immutable target snapshot. No production writes or deployment.
+
+### Local UI integration checkpoint
+
+Baseline repository/emulator CI 46402619447 passed. Opt-in loopback web loader and loading/error/retry states added; strict vehicle field validation and sealed rollback manifest checks added. Browser regression and emulator CI pending. Browser regression uses isolated static fixtures, not live emulator UI; dedicated browser/emulator integration still needed. Sealed manifest is not enforcement against privileged writers. No production deployment.
