@@ -383,3 +383,7 @@ Prior checkpoint 283ec7d passed TypeScript, Stage 2 lineage and Stage 3 dry-run 
 ### Stage 4 browser validation gate
 
 Added isolated Chromium smoke workflow on stage4-website with Expo export, local HTTP server, mobile (390px) and desktop (1280px) checks, search and feature control interaction, empty catalogue and comparison state, page-error assertions and screenshots. No deployment. Latest feature CI lineage and dry run passed; TypeScript and browser smoke results must be verified before Stage 4 closure. Populated comparison rendering remains unverified because no eligible records exist. Stage 5 transition and main merge remain gated.
+
+## Stage 5 parallel development checkpoint
+
+Draft privacy, terms, source attribution and monetization notices; session-only opt-in controls and reset; deny-by-default provider gate; CI assertions added on stage5-privacy. Stage 4 browser QA remains open. Operator identity, legal review, persistent consent, actual provider integration and backend deletion remain launch gates. No deployment or OEM checks.
