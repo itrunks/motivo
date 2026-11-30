@@ -1,0 +1,25 @@
+name: Pinned sample research
+on:
+  push:
+    branches: [stage8-catalogue-local]
+    paths:
+      - 'scripts/research_autoplus_pinned.py'
+      - 'scripts/validate_stage6_normalized.py'
+      - 'scripts/validate_safety_applicability.py'
+      - '.github/workflows/pinned-sample.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  research:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/validate_safety_applicability.py
+      - run: python3 scripts/validate_stage6_normalized.py
+      - run: python3 scripts/research_autoplus_pinned.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: autoplus-pinned-review
+          path: research-output/autoplus-pinned-review.json
