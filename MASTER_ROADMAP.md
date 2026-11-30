@@ -375,3 +375,7 @@ Workflow run 46361863460, artifact 15351186940: 251 normalized research identiti
 ## Stage 4 development checkpoint — 2026-11-30
 
 Branch stage4-website: search, unknown-aware filters, approved-only recommendation scoring, and up to three-car comparison implemented. Eight recommendation assertions added to CI. No eligible production records currently available; no research data promoted. No Firebase deployment. Main merge and public release remain gated on CI and local UI QA.
+
+### Stage 4 feature checkpoint
+
+Prior checkpoint 283ec7d passed TypeScript, Stage 2 lineage and Stage 3 dry-run CI (runs 46397616290, 46397616440, 46397616445). Added 20 tri-state feature filters and comparison fields, accessible selection state and 14 recommendation assertions. New CI and rendered browser QA remain pending; no production records promoted, no Firebase deployment.
