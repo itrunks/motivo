@@ -1,0 +1,26 @@
+{
+  "sources": [
+    {
+      "id": "vehiclesdb_global_identity",
+      "url": "https://github.com/vehiclesdb/vehiclesdb/tree/v2026.11.16",
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "scope": "global identity only; India absent from documented countries",
+      "publicationApproval": false
+    },
+    {
+      "id": "gor3a_vehicle_makes_models",
+      "url": "https://github.com/gor3a/vehicle-makes-models",
+      "license": "ODbL-1.0",
+      "upstream": "autoevolution.com",
+      "scope": "global and Egypt additions; India applicability unverified",
+      "publicationApproval": false,
+      "decision": "hold upstream rights and share-alike review"
+    }
+  ],
+  "counts": {
+    "unmatched": 142,
+    "matched": 109
+  },
+  "productionWrites": 0
+}
