@@ -461,3 +461,7 @@ Fixed preparation CI 46404828224 passed. TCO card declares CC0 facts and CC-BY c
 ### Isolated alternative research workflow
 
 Read-only CI added for free public TCO dataset metadata/file listing and OGD catalogue discovery. Existing rights holds prevent raw downloads; report includes existing identity counts and per-field null coverage, not new mappings. No eligible resource yet established. CI result pending. No OEM audits, paid APIs, production writes or deployment.
+
+### Verified alternative metadata execution
+
+Run 46405612717 passed; artifact 15371084291 inspected. TCO public metadata and eight car Parquet file entries retrieved, revision c52432a; declared CC-BY-4.0, upstream rights hold remains. OGD returned HTTP 503; bounded retry added, rerun pending. No raw records or new mappings, all 251 models quarantined, 3263 null fields retained. Production NO GO.
