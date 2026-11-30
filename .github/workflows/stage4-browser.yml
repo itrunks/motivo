@@ -18,7 +18,11 @@ jobs:
       - run: npm install --no-save --package-lock=false playwright
       - run: npx playwright install --with-deps chromium
       - run: |
-          python -m http.server 8765 --directory dist > /tmp/motivo-http.log 2>&1 &
+          mkdir -p /tmp/motivo-web/motivo
+          cp -a dist/. /tmp/motivo-web/
+          cp -a dist/. /tmp/motivo-web/motivo/
+          python -m http.server 8765 --directory /tmp/motivo-web > /tmp/motivo-http.log 2>&1 &
+          for i in $(seq 1 20); do curl -fsS http://127.0.0.1:8765/ >/dev/null && break; sleep 1; done
           node scripts/stage4-browser-smoke.cjs
       - uses: actions/upload-artifact@v4
         if: always()
