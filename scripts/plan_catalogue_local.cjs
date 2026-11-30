@@ -12,7 +12,7 @@ function planImport(records,version){
  return {mode:'offline-dry-run',version,count:docs.length,checksum:crypto.createHash('sha256').update(JSON.stringify(docs)).digest('hex'),activationAllowed:false,activationCandidate:docs.length>0,productionWrites:0,documents:docs};
 }
 function planRollback(current,previous){
- if(!current||!previous||current.version===previous.version||previous.validated!==true||previous.count<=0||! /^[a-f0-9]{64}$/.test(previous.checksum||'')||! /^[a-zA-Z0-9_-]{1,80}$/.test(previous.version))throw Error('Invalid rollback target');
+ if(!current||!previous||! /^[a-zA-Z0-9_-]{1,80}$/.test(current.version||'')||current.version===previous.version||previous.validated!==true||!Number.isSafeInteger(previous.count)||previous.count<=0||! /^[a-f0-9]{64}$/.test(previous.checksum||'')||! /^[a-zA-Z0-9_-]{1,80}$/.test(previous.version))throw Error('Invalid rollback target');
  return {mode:'offline-dry-run',path:'publicConfig/catalogue',expectedActiveVersion:current.version,proposedActiveVersion:previous.version,requiresOwnerApproval:true,productionWrites:0};
 }
 module.exports={planImport,planRollback};
