@@ -1,0 +1,27 @@
+{
+  "date": "2026-11-30",
+  "approval": false,
+  "decisions": [
+    {
+      "source_id": "msil_nexa_fronx_product",
+      "url": "https://www.nexaexperience.com/fronx",
+      "terms": "https://www.nexaexperience.com/terms-of-use",
+      "identity": "Fronx",
+      "identity_evidence": "OEM product page heading and variant navigation observed",
+      "identity_status": "verified_as_named_product",
+      "decision": "pending_legal_review",
+      "reason": "Terms assert ownership of material and prohibit misuse; no express commercial reuse grant established."
+    },
+    {
+      "source_id": "hmil_venue_highlights",
+      "url": "https://www.hyundai.com/in/en/find-a-car/venue/highlights",
+      "terms": "https://www.hyundai.com/in/en/utility/legal-disclaimer/terms-and-conditions-of-the-website",
+      "identity": "Venue",
+      "identity_evidence": "OEM product page heading and India product navigation observed",
+      "identity_status": "verified_as_named_product",
+      "decision": "hold_restricted",
+      "reason": "Personal-use licence; restrictions on storage, reproduction and automated or manual copying."
+    }
+  ],
+  "scope": "Identity observation only; no copied assets or specifications; no legal approval; remaining sources not independently reviewed."
+}
