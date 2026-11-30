@@ -1,0 +1,15 @@
+rules_version = '2';
+service cloud.firestore {
+ match /databases/{database}/documents {
+  function active(version) {
+   return exists(/databases/$(database)/documents/publicConfig/catalogue)
+    && get(/databases/$(database)/documents/publicConfig/catalogue).data.activeVersion == version;
+  }
+  match /publicConfig/catalogue { allow get: if true; allow list, write: if false; }
+  match /catalogueVersions/{version}/vehicles/{id} {
+   allow get, list: if active(version) && resource.data.dataStatus == 'approved';
+   allow write: if false;
+  }
+  match /{document=**} { allow read, write: if false; }
+ }
+}
