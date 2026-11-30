@@ -25,3 +25,7 @@ At commit 872ba37, normalized validation and offline planner tests passed in run
 ### Verified live browser baseline
 
 Runs 46403619778 and 46403619926 passed at d433868. Artifacts 15370832955 and 15370638054 downloaded and verified to contain six PNGs each. Live Chromium empty/populated/error/retry/rollback refresh passed; static three-browser regression passed. Extended live matrix and create-only publisher mutation test at 872ba37 remain pending. Production decision unchanged: NO GO.
+
+### Verified local publisher checkpoint
+
+Run 46403819440 at 872ba37 passed all job steps, including repository, security rules, create-only publisher overwrite rejection and original row preservation. Extended live browser run 46403819357 reached browser/emulator execution after successful build and browser installation; artifacts pending at inspection. Production remains NO GO; privileged writer immutability, approved data and legal/infrastructure gates remain open.
