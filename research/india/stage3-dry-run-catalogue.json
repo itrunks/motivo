@@ -70,7 +70,14 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "unmatched",
+        "matched_ids": [],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "maruti_suzuki:celerio",
@@ -137,7 +144,14 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "unmatched",
+        "matched_ids": [],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "maruti_suzuki:eeco",
@@ -204,7 +218,14 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "unmatched",
+        "matched_ids": [],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "maruti_suzuki:ertiga",
@@ -271,7 +292,14 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "unmatched",
+        "matched_ids": [],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "maruti_suzuki:s-presso",
@@ -338,7 +366,14 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "unmatched",
+        "matched_ids": [],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "maruti_suzuki:swift",
@@ -405,7 +440,14 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "unmatched",
+        "matched_ids": [],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "maruti_suzuki:victoris",
@@ -472,7 +514,14 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "unmatched",
+        "matched_ids": [],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "maruti_suzuki:wagon r",
@@ -539,7 +588,16 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "matched",
+        "matched_ids": [
+          "Q87705301"
+        ],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "maruti_suzuki:dzire",
@@ -606,7 +664,16 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "matched",
+        "matched_ids": [
+          "Q30640335"
+        ],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "maruti_suzuki:brezza",
@@ -673,7 +740,14 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "unmatched",
+        "matched_ids": [],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "maruti_suzuki:baleno",
@@ -740,7 +814,14 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "unmatched",
+        "matched_ids": [],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "maruti_suzuki:grand vitara",
@@ -807,7 +888,14 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "unmatched",
+        "matched_ids": [],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "maruti_suzuki:fronx",
@@ -874,7 +962,14 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "unmatched",
+        "matched_ids": [],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "maruti_suzuki:jimny",
@@ -941,7 +1036,14 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "unmatched",
+        "matched_ids": [],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "maruti_suzuki:xl6",
@@ -1008,7 +1110,14 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "unmatched",
+        "matched_ids": [],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "maruti_suzuki:invicto",
@@ -1075,7 +1184,14 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "unmatched",
+        "matched_ids": [],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "maruti_suzuki:evitara",
@@ -1142,7 +1258,14 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "unmatched",
+        "matched_ids": [],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "hyundai:verna",
@@ -1209,7 +1332,14 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "unmatched",
+        "matched_ids": [],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "hyundai:aura",
@@ -1276,7 +1406,14 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "unmatched",
+        "matched_ids": [],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "hyundai:venue",
@@ -1343,7 +1480,14 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "unmatched",
+        "matched_ids": [],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "hyundai:venue n line",
@@ -1410,7 +1554,14 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "unmatched",
+        "matched_ids": [],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "hyundai:creta",
@@ -1477,7 +1628,14 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "unmatched",
+        "matched_ids": [],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "hyundai:creta n line",
@@ -1544,7 +1702,14 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "unmatched",
+        "matched_ids": [],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "hyundai:exter",
@@ -1611,7 +1776,14 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "unmatched",
+        "matched_ids": [],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "hyundai:alcazar",
@@ -1678,7 +1850,14 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "unmatched",
+        "matched_ids": [],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "hyundai:grand i10 nios",
@@ -1745,7 +1924,14 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "unmatched",
+        "matched_ids": [],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "hyundai:i20",
@@ -1812,7 +1998,14 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "unmatched",
+        "matched_ids": [],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "hyundai:i20 n line",
@@ -1879,7 +2072,14 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "unmatched",
+        "matched_ids": [],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "hyundai:ioniq 5",
@@ -1946,7 +2146,14 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "unmatched",
+        "matched_ids": [],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "hyundai:creta electric",
@@ -2013,7 +2220,14 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "unmatched",
+        "matched_ids": [],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "hyundai:bayon",
@@ -2080,7 +2294,14 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "unmatched",
+        "matched_ids": [],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "mahindra:xuv 3xo",
@@ -2147,7 +2368,14 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "unmatched",
+        "matched_ids": [],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "mahindra:thar",
@@ -2214,7 +2442,16 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "matched",
+        "matched_ids": [
+          "Q962700"
+        ],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "mahindra:scorpio-n",
@@ -2281,7 +2518,14 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "unmatched",
+        "matched_ids": [],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "mahindra:xuv 7xo",
@@ -2348,7 +2592,14 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "unmatched",
+        "matched_ids": [],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "mahindra:thar roxx",
@@ -2415,7 +2666,14 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "unmatched",
+        "matched_ids": [],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "mahindra:scorpio classic",
@@ -2482,7 +2740,14 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "unmatched",
+        "matched_ids": [],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "mahindra:bolero neo",
@@ -2549,7 +2814,14 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "unmatched",
+        "matched_ids": [],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "mahindra:bolero",
@@ -2616,7 +2888,16 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "matched",
+        "matched_ids": [
+          "Q17050002"
+        ],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "mahindra:xuv400",
@@ -2683,7 +2964,14 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "unmatched",
+        "matched_ids": [],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "mahindra:be 6",
@@ -2750,7 +3038,16 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "matched",
+        "matched_ids": [
+          "Q134780679"
+        ],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "mahindra:xev 9e",
@@ -2817,7 +3114,14 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "unmatched",
+        "matched_ids": [],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "kia:sonet",
@@ -2884,7 +3188,16 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "matched",
+        "matched_ids": [
+          "Q97613890"
+        ],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "kia:syros",
@@ -2951,7 +3264,16 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "matched",
+        "matched_ids": [
+          "Q131469827"
+        ],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "kia:seltos",
@@ -3018,7 +3340,16 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "matched",
+        "matched_ids": [
+          "Q65044174"
+        ],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "kia:carens",
@@ -3085,7 +3416,16 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "matched",
+        "matched_ids": [
+          "Q488191"
+        ],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "kia:carens clavis",
@@ -3152,7 +3492,14 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "unmatched",
+        "matched_ids": [],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "kia:carnival",
@@ -3219,7 +3566,16 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "matched",
+        "matched_ids": [
+          "Q488173"
+        ],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "kia:carens clavis ev",
@@ -3286,7 +3642,14 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "unmatched",
+        "matched_ids": [],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "kia:ev6",
@@ -3353,7 +3716,16 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "matched",
+        "matched_ids": [
+          "Q105975708"
+        ],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "kia:ev9",
@@ -3420,7 +3792,16 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "matched",
+        "matched_ids": [
+          "Q110114350"
+        ],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "toyota:glanza",
@@ -3487,7 +3868,16 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "matched",
+        "matched_ids": [
+          "Q1355779"
+        ],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "toyota:urban cruiser taisor",
@@ -3554,7 +3944,14 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "unmatched",
+        "matched_ids": [],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "toyota:rumion",
@@ -3621,7 +4018,14 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "unmatched",
+        "matched_ids": [],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "toyota:urban cruiser hyryder",
@@ -3688,7 +4092,14 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "unmatched",
+        "matched_ids": [],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "toyota:innova crysta",
@@ -3755,7 +4166,14 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "unmatched",
+        "matched_ids": [],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "toyota:innova hycross",
@@ -3822,7 +4240,14 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "unmatched",
+        "matched_ids": [],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "toyota:hilux",
@@ -3889,7 +4314,16 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "matched",
+        "matched_ids": [
+          "Q848607"
+        ],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "toyota:fortuner",
@@ -3956,7 +4390,16 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "matched",
+        "matched_ids": [
+          "Q1424419"
+        ],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "toyota:legender",
@@ -4023,7 +4466,14 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "unmatched",
+        "matched_ids": [],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "toyota:camry",
@@ -4090,7 +4540,19 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "ambiguous",
+        "matched_ids": [
+          "Q500035",
+          "Q727218",
+          "Q1157541",
+          "Q2067325"
+        ],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "toyota:vellfire",
@@ -4157,7 +4619,19 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "ambiguous",
+        "matched_ids": [
+          "Q385463",
+          "Q65147581",
+          "Q1582046",
+          "Q112111632"
+        ],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "toyota:land cruiser 300",
@@ -4224,7 +4698,16 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "matched",
+        "matched_ids": [
+          "Q110899824"
+        ],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "mg:comet ev",
@@ -4291,7 +4774,14 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "unmatched",
+        "matched_ids": [],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "mg:windsor ev",
@@ -4358,7 +4848,14 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "unmatched",
+        "matched_ids": [],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "mg:zs ev",
@@ -4425,7 +4922,14 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "unmatched",
+        "matched_ids": [],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "mg:hector",
@@ -4492,7 +4996,14 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "unmatched",
+        "matched_ids": [],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "mg:astor",
@@ -4559,7 +5070,14 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "unmatched",
+        "matched_ids": [],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "tata:sierra",
@@ -4626,7 +5144,14 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "unmatched",
+        "matched_ids": [],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "tata:sierra.ev",
@@ -4693,7 +5218,14 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "unmatched",
+        "matched_ids": [],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "tata:harrier",
@@ -4760,7 +5292,14 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "unmatched",
+        "matched_ids": [],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "tata:harrier.ev",
@@ -4827,7 +5366,14 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "unmatched",
+        "matched_ids": [],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "tata:safari",
@@ -4894,7 +5440,14 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "unmatched",
+        "matched_ids": [],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "tata:nexon",
@@ -4961,7 +5514,14 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "unmatched",
+        "matched_ids": [],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "tata:nexon.ev",
@@ -5028,7 +5588,14 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "unmatched",
+        "matched_ids": [],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "tata:punch",
@@ -5095,7 +5662,14 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "unmatched",
+        "matched_ids": [],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "tata:punch.ev",
@@ -5162,7 +5736,14 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "unmatched",
+        "matched_ids": [],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "tata:altroz",
@@ -5229,7 +5810,14 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "unmatched",
+        "matched_ids": [],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "tata:tiago",
@@ -5296,7 +5884,14 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "unmatched",
+        "matched_ids": [],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "tata:tiago.ev",
@@ -5363,7 +5958,14 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "unmatched",
+        "matched_ids": [],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "tata:curvv",
@@ -5430,7 +6032,14 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "unmatched",
+        "matched_ids": [],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "tata:curvv.ev",
@@ -5497,7 +6106,14 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "unmatched",
+        "matched_ids": [],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "tata:tigor",
@@ -5564,7 +6180,14 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "unmatched",
+        "matched_ids": [],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "tata:tigor.ev",
@@ -5631,7 +6254,14 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "unmatched",
+        "matched_ids": [],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "mini:cooper",
@@ -5698,7 +6328,14 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "unmatched",
+        "matched_ids": [],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "mini:cooper convertible",
@@ -5765,7 +6402,14 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "unmatched",
+        "matched_ids": [],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "mini:countryman c",
@@ -5832,7 +6476,14 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "unmatched",
+        "matched_ids": [],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "mini:countryman electric",
@@ -5899,7 +6550,14 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "unmatched",
+        "matched_ids": [],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "mini:john cooper works countryman all4",
@@ -5966,7 +6624,14 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "unmatched",
+        "matched_ids": [],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "force_motors:gurkha",
@@ -6033,7 +6698,14 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "unmatched",
+        "matched_ids": [],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "tesla:model y",
@@ -6100,7 +6772,16 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "matched",
+        "matched_ids": [
+          "Q42298250"
+        ],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "vinfast:vf 6",
@@ -6167,7 +6848,16 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "matched",
+        "matched_ids": [
+          "Q115152621"
+        ],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "vinfast:vf 7",
@@ -6234,7 +6924,16 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "matched",
+        "matched_ids": [
+          "Q111784765"
+        ],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "vinfast:vf mpv 7",
@@ -6301,7 +7000,14 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "unmatched",
+        "matched_ids": [],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "audi:q3",
@@ -6368,7 +7074,16 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "matched",
+        "matched_ids": [
+          "Q758768"
+        ],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "audi:q5",
@@ -6435,7 +7150,16 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "matched",
+        "matched_ids": [
+          "Q758769"
+        ],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "audi:q7",
@@ -6502,7 +7226,16 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "matched",
+        "matched_ids": [
+          "Q118840"
+        ],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "audi:q8",
@@ -6569,7 +7302,16 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "matched",
+        "matched_ids": [
+          "Q16687488"
+        ],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "audi:a4",
@@ -6636,7 +7378,17 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "ambiguous",
+        "matched_ids": [
+          "Q758729",
+          "Q289369"
+        ],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "audi:a6",
@@ -6703,7 +7455,16 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "matched",
+        "matched_ids": [
+          "Q758718"
+        ],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "audi:q3 sportback",
@@ -6770,7 +7531,16 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "matched",
+        "matched_ids": [
+          "Q60849762"
+        ],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "audi:sq8",
@@ -6837,7 +7607,14 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "unmatched",
+        "matched_ids": [],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "audi:rs q8 performance",
@@ -6904,7 +7681,14 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "unmatched",
+        "matched_ids": [],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "bmw:2 series gran coupe",
@@ -6971,7 +7755,16 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "matched",
+        "matched_ids": [
+          "Q71291013"
+        ],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "bmw:3 series long wheelbase",
@@ -7038,7 +7831,14 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "unmatched",
+        "matched_ids": [],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "bmw:5 series long wheelbase",
@@ -7105,7 +7905,14 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "unmatched",
+        "matched_ids": [],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "bmw:7 series",
@@ -7172,7 +7979,16 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "matched",
+        "matched_ids": [
+          "Q503274"
+        ],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "bmw:m340i",
@@ -7239,7 +8055,14 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "unmatched",
+        "matched_ids": [],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "bmw:x1",
@@ -7306,7 +8129,16 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "matched",
+        "matched_ids": [
+          "Q746980"
+        ],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "bmw:x1 long wheelbase",
@@ -7373,7 +8205,14 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "unmatched",
+        "matched_ids": [],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "bmw:x3",
@@ -7440,7 +8279,16 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "matched",
+        "matched_ids": [
+          "Q796780"
+        ],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "bmw:x5",
@@ -7507,7 +8355,19 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "ambiguous",
+        "matched_ids": [
+          "Q796778",
+          "Q796465",
+          "Q796458",
+          "Q56290342"
+        ],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "bmw:x6 m60i",
@@ -7574,7 +8434,14 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "unmatched",
+        "matched_ids": [],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "bmw:x7",
@@ -7641,7 +8508,16 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "matched",
+        "matched_ids": [
+          "Q12062564"
+        ],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "bmw:i4",
@@ -7708,7 +8584,16 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "matched",
+        "matched_ids": [
+          "Q50886612"
+        ],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "bmw:i5",
@@ -7775,7 +8660,16 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "matched",
+        "matched_ids": [
+          "Q23021036"
+        ],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "bmw:i5 long wheelbase",
@@ -7842,7 +8736,14 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "unmatched",
+        "matched_ids": [],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "bmw:i7",
@@ -7909,7 +8810,16 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "matched",
+        "matched_ids": [
+          "Q111677072"
+        ],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "bmw:ix",
@@ -7976,7 +8886,16 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "matched",
+        "matched_ids": [
+          "Q86663388"
+        ],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "bmw:ix1 long wheelbase",
@@ -8043,7 +8962,14 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "unmatched",
+        "matched_ids": [],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "bmw:m2",
@@ -8110,7 +9036,16 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "matched",
+        "matched_ids": [
+          "Q31837867"
+        ],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "bmw:m4 competition",
@@ -8177,7 +9112,14 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "unmatched",
+        "matched_ids": [],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "bmw:m5",
@@ -8244,7 +9186,16 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "matched",
+        "matched_ids": [
+          "Q796598"
+        ],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "bmw:m440i convertible",
@@ -8311,7 +9262,14 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "unmatched",
+        "matched_ids": [],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "bmw:xm",
@@ -8378,7 +9336,16 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "matched",
+        "matched_ids": [
+          "Q109967114"
+        ],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "byd:atto 3",
@@ -8445,7 +9412,14 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "unmatched",
+        "matched_ids": [],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "byd:emax 7",
@@ -8512,7 +9486,14 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "unmatched",
+        "matched_ids": [],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "byd:seal",
@@ -8579,7 +9560,14 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "unmatched",
+        "matched_ids": [],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "byd:sealion 7",
@@ -8646,7 +9634,14 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "unmatched",
+        "matched_ids": [],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "citroen:aircrossx",
@@ -8713,7 +9708,14 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "unmatched",
+        "matched_ids": [],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "citroen:ë-c3x",
@@ -8780,7 +9782,14 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "unmatched",
+        "matched_ids": [],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "citroen:c5 aircross",
@@ -8847,7 +9856,14 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "unmatched",
+        "matched_ids": [],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "citroen:c3x",
@@ -8914,7 +9930,14 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "unmatched",
+        "matched_ids": [],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "citroen:basaltx",
@@ -8981,7 +10004,14 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "unmatched",
+        "matched_ids": [],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "honda:new city",
@@ -9048,7 +10078,14 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "unmatched",
+        "matched_ids": [],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "honda:new amaze",
@@ -9115,7 +10152,14 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "unmatched",
+        "matched_ids": [],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "honda:amaze - 2nd gen",
@@ -9182,7 +10226,14 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "unmatched",
+        "matched_ids": [],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "honda:all new zr-v",
@@ -9249,7 +10300,14 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "unmatched",
+        "matched_ids": [],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "honda:new elevate",
@@ -9316,7 +10374,14 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "unmatched",
+        "matched_ids": [],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "jeep:compass",
@@ -9383,7 +10448,16 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "matched",
+        "matched_ids": [
+          "Q1686208"
+        ],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "jeep:meridian",
@@ -9450,7 +10524,14 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "unmatched",
+        "matched_ids": [],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "jeep:wrangler",
@@ -9517,7 +10598,14 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "unmatched",
+        "matched_ids": [],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "jeep:grand cherokee",
@@ -9584,7 +10672,14 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "unmatched",
+        "matched_ids": [],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "lamborghini:urus se",
@@ -9651,7 +10746,14 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "unmatched",
+        "matched_ids": [],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "lamborghini:temerario",
@@ -9718,7 +10820,16 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "matched",
+        "matched_ids": [
+          "Q126102024"
+        ],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "lamborghini:revuelto",
@@ -9785,7 +10896,14 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "unmatched",
+        "matched_ids": [],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "land_rover:range rover",
@@ -9852,7 +10970,18 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "ambiguous",
+        "matched_ids": [
+          "Q1134042",
+          "Q7292684",
+          "Q7292685"
+        ],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "land_rover:range rover sport",
@@ -9919,7 +11048,16 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "matched",
+        "matched_ids": [
+          "Q1165231"
+        ],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "land_rover:range rover velar",
@@ -9986,7 +11124,14 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "unmatched",
+        "matched_ids": [],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "land_rover:range rover evoque",
@@ -10053,7 +11198,14 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "unmatched",
+        "matched_ids": [],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "land_rover:defender",
@@ -10120,7 +11272,14 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "unmatched",
+        "matched_ids": [],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "land_rover:discovery",
@@ -10187,7 +11346,14 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "unmatched",
+        "matched_ids": [],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "land_rover:discovery sport",
@@ -10254,7 +11420,14 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "unmatched",
+        "matched_ids": [],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "lexus:es",
@@ -10321,7 +11494,14 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "unmatched",
+        "matched_ids": [],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "lexus:nx",
@@ -10388,7 +11568,14 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "unmatched",
+        "matched_ids": [],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "lexus:rx",
@@ -10455,7 +11642,14 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "unmatched",
+        "matched_ids": [],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "lexus:lx",
@@ -10522,7 +11716,14 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "unmatched",
+        "matched_ids": [],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "lexus:lm",
@@ -10589,7 +11790,14 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "unmatched",
+        "matched_ids": [],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "maserati:grecale",
@@ -10656,7 +11864,16 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "matched",
+        "matched_ids": [
+          "Q100881867"
+        ],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "maserati:grecale folgore",
@@ -10723,7 +11940,14 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "unmatched",
+        "matched_ids": [],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "maserati:granturismo",
@@ -10790,7 +12014,16 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "matched",
+        "matched_ids": [
+          "Q123038"
+        ],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "maserati:grancabrio",
@@ -10857,7 +12090,16 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "matched",
+        "matched_ids": [
+          "Q10877486"
+        ],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "maserati:mcpura",
@@ -10924,7 +12166,14 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "unmatched",
+        "matched_ids": [],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "maserati:mcpura cielo",
@@ -10991,7 +12240,14 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "unmatched",
+        "matched_ids": [],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "maserati:gt2 stradale",
@@ -11058,7 +12314,14 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "unmatched",
+        "matched_ids": [],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "aston_martin:vantage",
@@ -11125,7 +12388,18 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "ambiguous",
+        "matched_ids": [
+          "Q750039",
+          "Q43452497",
+          "Q750050"
+        ],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "aston_martin:db12",
@@ -11192,7 +12466,16 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "matched",
+        "matched_ids": [
+          "Q118470977"
+        ],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "aston_martin:dbx",
@@ -11259,7 +12542,16 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "matched",
+        "matched_ids": [
+          "Q60964375"
+        ],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "aston_martin:vanquish",
@@ -11326,7 +12618,16 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "matched",
+        "matched_ids": [
+          "Q750019"
+        ],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "bentley:bentayga",
@@ -11393,7 +12694,16 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "matched",
+        "matched_ids": [
+          "Q19606707"
+        ],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "bentley:bentayga extended wheelbase",
@@ -11460,7 +12770,14 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "unmatched",
+        "matched_ids": [],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "bentley:continental gt",
@@ -11527,7 +12844,16 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "matched",
+        "matched_ids": [
+          "Q818306"
+        ],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "bentley:continental gt convertible",
@@ -11594,7 +12920,14 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "unmatched",
+        "matched_ids": [],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "bentley:flying spur",
@@ -11661,7 +12994,18 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "ambiguous",
+        "matched_ids": [
+          "Q818295",
+          "Q6429876",
+          "Q65130067"
+        ],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "ferrari:amalfi",
@@ -11728,7 +13072,16 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "matched",
+        "matched_ids": [
+          "Q136765954"
+        ],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "ferrari:amalfi spider",
@@ -11795,7 +13148,14 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "unmatched",
+        "matched_ids": [],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "ferrari:296 gtb",
@@ -11862,7 +13222,14 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "unmatched",
+        "matched_ids": [],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "ferrari:849 testarossa",
@@ -11929,7 +13296,16 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "matched",
+        "matched_ids": [
+          "Q136214701"
+        ],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "ferrari:12cilindri coupe",
@@ -11996,7 +13372,14 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "unmatched",
+        "matched_ids": [],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "ferrari:12cilindri spider",
@@ -12063,7 +13446,14 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "unmatched",
+        "matched_ids": [],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "ferrari:purosangue",
@@ -12130,7 +13520,16 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "matched",
+        "matched_ids": [
+          "Q108542232"
+        ],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "mclaren:artura",
@@ -12197,7 +13596,16 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "matched",
+        "matched_ids": [
+          "Q102562479"
+        ],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "mclaren:gts",
@@ -12264,7 +13672,16 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "matched",
+        "matched_ids": [
+          "Q123943311"
+        ],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "mclaren:750s",
@@ -12331,7 +13748,16 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "matched",
+        "matched_ids": [
+          "Q117884444"
+        ],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "mercedes_benz:cla",
@@ -12398,7 +13824,14 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "unmatched",
+        "matched_ids": [],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "mercedes_benz:c-class",
@@ -12465,7 +13898,14 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "unmatched",
+        "matched_ids": [],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "mercedes_benz:e-class sedan long",
@@ -12532,7 +13972,14 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "unmatched",
+        "matched_ids": [],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "mercedes_benz:s-class",
@@ -12599,7 +14046,14 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "unmatched",
+        "matched_ids": [],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "mercedes_benz:mercedes-maybach s-class",
@@ -12666,7 +14120,14 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "unmatched",
+        "matched_ids": [],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "mercedes_benz:e-class sedan",
@@ -12733,7 +14194,14 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "unmatched",
+        "matched_ids": [],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "mercedes_benz:eqs",
@@ -12800,7 +14268,14 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "unmatched",
+        "matched_ids": [],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "mercedes_benz:mercedes-maybach eqs suv",
@@ -12867,7 +14342,14 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "unmatched",
+        "matched_ids": [],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "mercedes_benz:gla",
@@ -12934,7 +14416,16 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "matched",
+        "matched_ids": [
+          "Q11338233"
+        ],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "mercedes_benz:glc",
@@ -13001,7 +14492,14 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "unmatched",
+        "matched_ids": [],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "mercedes_benz:gle",
@@ -13068,7 +14566,14 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "unmatched",
+        "matched_ids": [],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "mercedes_benz:gls",
@@ -13135,7 +14640,14 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "unmatched",
+        "matched_ids": [],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "mercedes_benz:mercedes-maybach gls",
@@ -13202,7 +14714,14 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "unmatched",
+        "matched_ids": [],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "mercedes_benz:g-class",
@@ -13269,7 +14788,14 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "unmatched",
+        "matched_ids": [],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "mercedes_benz:glc coupé",
@@ -13336,7 +14862,14 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "unmatched",
+        "matched_ids": [],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "mercedes_benz:gle coupé",
@@ -13403,7 +14936,14 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "unmatched",
+        "matched_ids": [],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "mercedes_benz:cle cabriolet",
@@ -13470,7 +15010,14 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "unmatched",
+        "matched_ids": [],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "mercedes_benz:mercedes-maybach sl monogram series",
@@ -13537,7 +15084,14 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "unmatched",
+        "matched_ids": [],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "mercedes_benz:v-class",
@@ -13604,7 +15158,16 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "matched",
+        "matched_ids": [
+          "Q1756653"
+        ],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "mercedes_benz:a-class hatchback",
@@ -13671,7 +15234,14 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "unmatched",
+        "matched_ids": [],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "mercedes_benz:cle coupé",
@@ -13738,7 +15308,14 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "unmatched",
+        "matched_ids": [],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "mercedes_benz:mercedes-amg gt coupé",
@@ -13805,7 +15382,14 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "unmatched",
+        "matched_ids": [],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "mercedes_benz:glc electric",
@@ -13872,7 +15456,14 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "unmatched",
+        "matched_ids": [],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "mercedes_benz:eqs suv",
@@ -13939,7 +15530,14 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "unmatched",
+        "matched_ids": [],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "nissan:tekton",
@@ -14006,7 +15604,16 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "matched",
+        "matched_ids": [
+          "Q136450180"
+        ],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "nissan:gravite",
@@ -14073,7 +15680,14 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "unmatched",
+        "matched_ids": [],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "nissan:magnite",
@@ -14140,7 +15754,16 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "matched",
+        "matched_ids": [
+          "Q97501874"
+        ],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "porsche:911",
@@ -14207,7 +15830,17 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "ambiguous",
+        "matched_ids": [
+          "Q219357",
+          "Q1075802"
+        ],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "porsche:taycan",
@@ -14274,7 +15907,16 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "matched",
+        "matched_ids": [
+          "Q56307011"
+        ],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "porsche:panamera",
@@ -14341,7 +15983,16 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "matched",
+        "matched_ids": [
+          "Q501349"
+        ],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "porsche:macan",
@@ -14408,7 +16059,16 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "matched",
+        "matched_ids": [
+          "Q2753440"
+        ],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "porsche:cayenne",
@@ -14475,7 +16135,16 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "matched",
+        "matched_ids": [
+          "Q337148"
+        ],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "renault:duster",
@@ -14542,7 +16211,16 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "matched",
+        "matched_ids": [
+          "Q950506"
+        ],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "renault:triber",
@@ -14609,7 +16287,16 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "matched",
+        "matched_ids": [
+          "Q65125527"
+        ],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "renault:kiger",
@@ -14676,7 +16363,16 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "matched",
+        "matched_ids": [
+          "Q99934822"
+        ],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "renault:kwid",
@@ -14743,7 +16439,16 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "matched",
+        "matched_ids": [
+          "Q19960305"
+        ],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "rolls_royce:ghost",
@@ -14810,7 +16515,17 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "ambiguous",
+        "matched_ids": [
+          "Q1510648",
+          "Q97926280"
+        ],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "rolls_royce:phantom",
@@ -14877,7 +16592,16 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "matched",
+        "matched_ids": [
+          "Q33657874"
+        ],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "rolls_royce:cullinan",
@@ -14944,7 +16668,16 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "matched",
+        "matched_ids": [
+          "Q30972583"
+        ],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "rolls_royce:spectre",
@@ -15011,7 +16744,16 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "matched",
+        "matched_ids": [
+          "Q112567175"
+        ],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "skoda:kylaq",
@@ -15078,7 +16820,16 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "matched",
+        "matched_ids": [
+          "Q130223132"
+        ],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "skoda:slavia",
@@ -15145,7 +16896,16 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "matched",
+        "matched_ids": [
+          "Q109315466"
+        ],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "skoda:kushaq",
@@ -15212,7 +16972,16 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "matched",
+        "matched_ids": [
+          "Q105044283"
+        ],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "skoda:kodiaq",
@@ -15279,7 +17048,16 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "matched",
+        "matched_ids": [
+          "Q11832265"
+        ],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "skoda:octavia rs",
@@ -15346,7 +17124,16 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "matched",
+        "matched_ids": [
+          "Q16689282"
+        ],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "skoda:superb",
@@ -15413,7 +17200,17 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "ambiguous",
+        "matched_ids": [
+          "Q392083",
+          "Q392060"
+        ],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "volkswagen:taigun",
@@ -15480,7 +17277,16 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "matched",
+        "matched_ids": [
+          "Q7940334"
+        ],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "volkswagen:tayron",
@@ -15547,7 +17353,16 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "matched",
+        "matched_ids": [
+          "Q56402354"
+        ],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "volkswagen:virtus",
@@ -15614,7 +17429,16 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "matched",
+        "matched_ids": [
+          "Q43706733"
+        ],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "volkswagen:golf gti",
@@ -15681,7 +17505,16 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "matched",
+        "matched_ids": [
+          "Q12072920"
+        ],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "volvo_cars:xc90",
@@ -15748,7 +17581,14 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "unmatched",
+        "matched_ids": [],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "volvo_cars:xc60",
@@ -15815,7 +17655,14 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "unmatched",
+        "matched_ids": [],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "volvo_cars:ec40",
@@ -15882,7 +17729,14 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "unmatched",
+        "matched_ids": [],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "volvo_cars:ex30",
@@ -15949,7 +17803,14 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "unmatched",
+        "matched_ids": [],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "volvo_cars:ex90",
@@ -16016,7 +17877,14 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "unmatched",
+        "matched_ids": [],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "isuzu:mu-x",
@@ -16083,7 +17951,16 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "matched",
+        "matched_ids": [
+          "Q18559560"
+        ],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "mg:hector tomahawk ev",
@@ -16150,7 +18027,14 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "unmatched",
+        "matched_ids": [],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "mg:hector tomahawk phev",
@@ -16217,7 +18101,14 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "unmatched",
+        "matched_ids": [],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "mg:majestor",
@@ -16284,7 +18175,14 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "unmatched",
+        "matched_ids": [],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "mg:cyberster",
@@ -16351,7 +18249,14 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "unmatched",
+        "matched_ids": [],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "mg:m9",
@@ -16418,7 +18323,14 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "unmatched",
+        "matched_ids": [],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "toyota:urban cruiser ebella",
@@ -16485,7 +18397,14 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "unmatched",
+        "matched_ids": [],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "mahindra:xuv 3xo ev",
@@ -16552,7 +18471,14 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "unmatched",
+        "matched_ids": [],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "mahindra:xev 9s",
@@ -16619,7 +18545,14 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "unmatched",
+        "matched_ids": [],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "lotus:eletre",
@@ -16686,7 +18619,14 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "unmatched",
+        "matched_ids": [],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "lotus:emeya",
@@ -16753,7 +18693,14 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "unmatched",
+        "matched_ids": [],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     },
     {
       "id": "lotus:emira",
@@ -16820,7 +18767,27 @@
           "value": null
         }
       },
-      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory"
+      "quarantine_reason": "Independent identity, fact and publication rights verification not established; original observations retained in research inventory",
+      "wikidata_research": {
+        "status": "unmatched",
+        "matched_ids": [],
+        "scope": "global identity reference only",
+        "india_availability": "not_available",
+        "publication_status": "quarantined"
+      }
     }
-  ]
+  ],
+  "wikidata_research_source": {
+    "run_id": 46361863460,
+    "artifact_id": 15351186940,
+    "artifact_sha256": "c56d6e4d5a7fa1317a60b96732b3d122ec3afe6147fcd96be5cefb2c4e6d4524",
+    "file": "validated-results.json",
+    "license": "CC0 structured identity data",
+    "counts": {
+      "matched": 79,
+      "ambiguous": 10,
+      "unmatched": 162
+    },
+    "alternative_source_policy": "research/india/stage3-alternative-sources-2026-11-30.json"
+  }
 }
