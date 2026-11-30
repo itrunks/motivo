@@ -1,0 +1,22 @@
+name: Alternative dataset research
+on:
+  workflow_dispatch:
+  push:
+    branches: [stage8-catalogue-local]
+    paths:
+      - 'scripts/research_alternative_datasets.py'
+      - '.github/workflows/alternative-research.yml'
+permissions:
+  contents: read
+jobs:
+  research:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/research_alternative_datasets.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: alternative-research-report
+          path: research-output/alternative-research-report.json
+          if-no-files-found: error
