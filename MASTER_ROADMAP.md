@@ -343,3 +343,7 @@ Optional fields unavailable after bounded review are `not_available`, never `not
 
 ## Stage 2 disposition closure (2026-11-30)
 251/251 registered model dispositions closed with gaps. This is administrative closure, not factual certification. Kia/Toyota/MG prior records await independent verification. Ferrari Amalfi Spider identity and India availability not established: exclude from publication. Tata/Mahindra bounded identity sources registered; retail availability and variant details unresolved. Stage 3 must quarantine unsupported facts, verify publication eligibility and source rights. Production Firebase import remains prohibited pending mandatory gates. Final CI pending.
+
+
+## Stage 3 dry-run checkpoint (2026-11-30)
+251 unique normalized inventory identities; all quarantined pending independent identity/fact verification and publication rights. Optional fields null/not_available; original research observations retained. Dry-run only, zero publishable records, no Firebase writes. Stage 2 lineage CI passed; Stage 3 validator CI pending. Next: verify provenance and rights, promote only eligible records, validate import contract.
