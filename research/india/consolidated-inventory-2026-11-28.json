@@ -920,9 +920,9 @@
         "notes": "OEM selector exposes petrol/diesel/CNG filters; captured prices are partial and do not map every grade to a transmission. Do not cross-join powertrain/gearbox combinations; confirm current dealer/configurator matrix."
       },
       "evidence_review_status": "historical_attempt_documented_not_independently_verified",
-      "stage2_status": "review_required",
-      "stage2_evidence_path": "research/india/stage2-mahindra-bounded-2026-11-28.json",
-      "stage2_verification": "prior_claims_unsubstantiated_require_review"
+      "stage2_status": "completed_with_gaps",
+      "stage2_evidence_path": "research/india/stage2-mahindra-bounded-2026-11-30.json",
+      "stage2_verification": "bounded_oem_identity_evidence"
     },
     {
       "brand_id": "mahindra",
@@ -946,9 +946,9 @@
         "notes": "OEM SUV range gives model-level band ₹10.32L–₹18.99L; selector snapshot only exposes one card. Keep the two price observations separate and obtain full current variant matrix."
       },
       "evidence_review_status": "historical_attempt_documented_not_independently_verified",
-      "stage2_status": "review_required",
-      "stage2_evidence_path": "research/india/stage2-mahindra-bounded-2026-11-28.json",
-      "stage2_verification": "prior_claims_unsubstantiated_require_review"
+      "stage2_status": "completed_with_gaps",
+      "stage2_evidence_path": "research/india/stage2-mahindra-bounded-2026-11-30.json",
+      "stage2_verification": "bounded_oem_identity_evidence"
     },
     {
       "brand_id": "mahindra",
@@ -972,9 +972,9 @@
         "notes": "Only populated OEM matrix combinations are saleable evidence; blank cells are not interpolated. Confirm city/effective date and seating derivatives."
       },
       "evidence_review_status": "historical_attempt_documented_not_independently_verified",
-      "stage2_status": "review_required",
-      "stage2_evidence_path": "research/india/stage2-mahindra-bounded-2026-11-28.json",
-      "stage2_verification": "prior_claims_unsubstantiated_require_review"
+      "stage2_status": "completed_with_gaps",
+      "stage2_evidence_path": "research/india/stage2-mahindra-bounded-2026-11-30.json",
+      "stage2_verification": "bounded_oem_identity_evidence"
     },
     {
       "brand_id": "mahindra",
@@ -998,9 +998,9 @@
         "notes": "The current 2026 OEM brochure resolves the 27 exact grade/fuel/transmission/seating/drive combinations. Current selector cards expose 12 grade/fuel prices but do not expose per-derivative gearbox/seating prices. January launch prices were introductory for first 40,000 deliveries and are not used as current prices. Keep current selector prices separate from the exact derivative matrix."
       },
       "evidence_review_status": "historical_attempt_documented_not_independently_verified",
-      "stage2_status": "review_required",
-      "stage2_evidence_path": "research/india/stage2-mahindra-bounded-2026-11-28.json",
-      "stage2_verification": "prior_claims_unsubstantiated_require_review"
+      "stage2_status": "completed_with_gaps",
+      "stage2_evidence_path": "research/india/stage2-mahindra-bounded-2026-11-30.json",
+      "stage2_verification": "bounded_oem_identity_evidence"
     },
     {
       "brand_id": "mahindra",
@@ -1024,9 +1024,9 @@
         "notes": "Diesel 4WD limited to selected diesel grades per OEM guide. Keep interior codes/edition derivatives separate from trim names; full price and orderability require configurator/dealer confirmation."
       },
       "evidence_review_status": "historical_attempt_documented_not_independently_verified",
-      "stage2_status": "review_required",
-      "stage2_evidence_path": "research/india/stage2-mahindra-bounded-2026-11-28.json",
-      "stage2_verification": "prior_claims_unsubstantiated_require_review"
+      "stage2_status": "completed_with_gaps",
+      "stage2_evidence_path": "research/india/stage2-mahindra-bounded-2026-11-30.json",
+      "stage2_verification": "bounded_oem_identity_evidence"
     },
     {
       "brand_id": "mahindra",
@@ -1050,9 +1050,9 @@
         "notes": "Live selector/detail-page price conflict resolved on 2026-11-07. Effective date and city scope are not exposed; source reuse rights remain pending."
       },
       "evidence_review_status": "historical_attempt_documented_not_independently_verified",
-      "stage2_status": "review_required",
-      "stage2_evidence_path": "research/india/stage2-mahindra-bounded-2026-11-28.json",
-      "stage2_verification": "prior_claims_unsubstantiated_require_review"
+      "stage2_status": "completed_with_gaps",
+      "stage2_evidence_path": "research/india/stage2-mahindra-bounded-2026-11-30.json",
+      "stage2_verification": "bounded_oem_identity_evidence"
     },
     {
       "brand_id": "mahindra",
@@ -1076,9 +1076,9 @@
         "notes": "Five current diesel grades confirmed. No effective date is published; current selector amounts are snapshots and prior captures are retained separately. Source rights remain pending."
       },
       "evidence_review_status": "historical_attempt_documented_not_independently_verified",
-      "stage2_status": "review_required",
-      "stage2_evidence_path": "research/india/stage2-mahindra-bounded-2026-11-28.json",
-      "stage2_verification": "prior_claims_unsubstantiated_require_review"
+      "stage2_status": "completed_with_gaps",
+      "stage2_evidence_path": "research/india/stage2-mahindra-bounded-2026-11-30.json",
+      "stage2_verification": "bounded_oem_identity_evidence"
     },
     {
       "brand_id": "mahindra",
@@ -1102,9 +1102,9 @@
         "notes": "Four diesel cards captured. Verify city, effective date and orderability."
       },
       "evidence_review_status": "historical_attempt_documented_not_independently_verified",
-      "stage2_status": "review_required",
-      "stage2_evidence_path": "research/india/stage2-mahindra-bounded-2026-11-28.json",
-      "stage2_verification": "prior_claims_unsubstantiated_require_review"
+      "stage2_status": "completed_with_gaps",
+      "stage2_evidence_path": "research/india/stage2-mahindra-bounded-2026-11-30.json",
+      "stage2_verification": "bounded_oem_identity_evidence"
     },
     {
       "brand_id": "mahindra",
@@ -1128,9 +1128,9 @@
         "notes": "Current live booking selector renders one card: EL PRO ST 39.4KW 7.2KW at ₹17,49,000. Official brochure confirms 7.2 kW wallbox included and 110 kW/150 PS, 310 Nm, FWD, automatic, 456 km MIDC. Preserve OEM suffix ST. Booking flow is present, but online booking is only an indication of intent until dealer accepts in writing; no price effective date."
       },
       "evidence_review_status": "historical_attempt_documented_not_independently_verified",
-      "stage2_status": "review_required",
-      "stage2_evidence_path": "research/india/stage2-mahindra-bounded-2026-11-28.json",
-      "stage2_verification": "prior_claims_unsubstantiated_require_review"
+      "stage2_status": "completed_with_gaps",
+      "stage2_evidence_path": "research/india/stage2-mahindra-bounded-2026-11-30.json",
+      "stage2_verification": "bounded_oem_identity_evidence"
     },
     {
       "brand_id": "mahindra",
@@ -1154,9 +1154,9 @@
         "notes": "Latest captured OEM table is specifically SPORTEQ and includes limited editions. Do not treat all special editions as standard trims. Keep BaaS upfront amount and per-km battery rental separate from full-battery ex-showroom prices."
       },
       "evidence_review_status": "historical_attempt_documented_not_independently_verified",
-      "stage2_status": "review_required",
-      "stage2_evidence_path": "research/india/stage2-mahindra-bounded-2026-11-28.json",
-      "stage2_verification": "prior_claims_unsubstantiated_require_review"
+      "stage2_status": "completed_with_gaps",
+      "stage2_evidence_path": "research/india/stage2-mahindra-bounded-2026-11-30.json",
+      "stage2_verification": "bounded_oem_identity_evidence"
     },
     {
       "brand_id": "mahindra",
@@ -1180,9 +1180,9 @@
         "notes": "Current FAQ confirms full-battery prices for all five grade labels and Cineluxe; Pack Two price is not mapped to 59 vs 79 kWh, so do not duplicate it. Current BaaS FAQ confirms four grade/battery vehicle-upfront amounts; these are dual-loan chassis prices, not full prices. No price effective date; source rights pending."
       },
       "evidence_review_status": "historical_attempt_documented_not_independently_verified",
-      "stage2_status": "review_required",
-      "stage2_evidence_path": "research/india/stage2-mahindra-bounded-2026-11-28.json",
-      "stage2_verification": "prior_claims_unsubstantiated_require_review"
+      "stage2_status": "completed_with_gaps",
+      "stage2_evidence_path": "research/india/stage2-mahindra-bounded-2026-11-30.json",
+      "stage2_verification": "bounded_oem_identity_evidence"
     },
     {
       "brand_id": "kia",
@@ -1206,9 +1206,9 @@
         "notes": "Official 2026 brochure lists trim/powertrain applicability; variant comparison page has missing prices for HTK and HTX. Do not infer them. Confirm exact fuel/transmission combination and price basis per trim before import."
       },
       "evidence_review_status": "historical_attempt_documented_not_independently_verified",
-      "stage2_status": "review_required",
-      "stage2_evidence_path": "research/india/stage2-kia-bounded-2026-11-28.json",
-      "stage2_verification": "prior_claims_unsubstantiated_require_review"
+      "stage2_status": "completed_with_gaps",
+      "stage2_evidence_path": "research/india/stage2-kia-bounded-2026-11-30.json",
+      "stage2_verification": "bounded_catalogue_record_pending_independent_fact_verification"
     },
     {
       "brand_id": "kia",
@@ -1232,9 +1232,9 @@
         "notes": "Official Kia India comparison page displays seven trim prices and feature applicability. Engine/transmission combinations shown include 1.0 T-GDi 6MT/7DCT and 1.5 CRDi VGT 6MT/6AT. Need confirm price basis/effective date and map exact powertrain availability to each trim from the comparison matrix before import."
       },
       "evidence_review_status": "historical_attempt_documented_not_independently_verified",
-      "stage2_status": "review_required",
-      "stage2_evidence_path": "research/india/stage2-kia-bounded-2026-11-28.json",
-      "stage2_verification": "prior_claims_unsubstantiated_require_review"
+      "stage2_status": "completed_with_gaps",
+      "stage2_evidence_path": "research/india/stage2-kia-bounded-2026-11-30.json",
+      "stage2_verification": "bounded_catalogue_record_pending_independent_fact_verification"
     },
     {
       "brand_id": "kia",
@@ -1258,9 +1258,9 @@
         "notes": "All 12 trim prices are displayed on the official comparison page. Verify current powertrain/transmission applicability, exact city/ex-showroom price basis and effective date before import; no price should be generalized across engine/gearbox combinations."
       },
       "evidence_review_status": "historical_attempt_documented_not_independently_verified",
-      "stage2_status": "review_required",
-      "stage2_evidence_path": "research/india/stage2-kia-bounded-2026-11-28.json",
-      "stage2_verification": "prior_claims_unsubstantiated_require_review"
+      "stage2_status": "completed_with_gaps",
+      "stage2_evidence_path": "research/india/stage2-kia-bounded-2026-11-30.json",
+      "stage2_verification": "bounded_catalogue_record_pending_independent_fact_verification"
     },
     {
       "brand_id": "kia",
@@ -1284,9 +1284,9 @@
         "notes": "Official India showroom currently renders two configurations: Premium (O) petrol and Premium (O) CNG, both manual. Do not add older Prestige/Luxury trims from legacy model years. A third-party listing reports a diesel MT configuration, but it is not corroborated by the current captured official showroom content and remains excluded pending dealer confirmation."
       },
       "evidence_review_status": "historical_attempt_documented_not_independently_verified",
-      "stage2_status": "review_required",
-      "stage2_evidence_path": "research/india/stage2-kia-bounded-2026-11-28.json",
-      "stage2_verification": "prior_claims_unsubstantiated_require_review"
+      "stage2_status": "completed_with_gaps",
+      "stage2_evidence_path": "research/india/stage2-kia-bounded-2026-11-30.json",
+      "stage2_verification": "bounded_catalogue_record_pending_independent_fact_verification"
     },
     {
       "brand_id": "kia",
@@ -1310,9 +1310,9 @@
         "notes": "Current comparison page rechecked 2026-11-07: 11 named grades and 11 starting MSRP observations remain unchanged. A 12th column after HTE(EX) still has a blank header, only ₹ in price and 7DCT included; no mapping to the showroom GT-Line/X-Line styling selector is established. Keep the unnamed column quarantined. 28 exact named-grade powertrain/seating combinations remain normalized."
       },
       "evidence_review_status": "historical_attempt_documented_not_independently_verified",
-      "stage2_status": "review_required",
-      "stage2_evidence_path": "research/india/stage2-kia-bounded-2026-11-28.json",
-      "stage2_verification": "prior_claims_unsubstantiated_require_review"
+      "stage2_status": "completed_with_gaps",
+      "stage2_evidence_path": "research/india/stage2-kia-bounded-2026-11-30.json",
+      "stage2_verification": "bounded_catalogue_record_pending_independent_fact_verification"
     },
     {
       "brand_id": "kia",
@@ -1336,9 +1336,9 @@
         "notes": "Official spec page confirms 2.2L diesel, 8AT, 2WD, 7-seat layout and features. Price placeholder is clearly non-price data; do not ingest. Dealer confirmation required for current booking status, trim naming and price."
       },
       "evidence_review_status": "historical_attempt_documented_not_independently_verified",
-      "stage2_status": "review_required",
-      "stage2_evidence_path": "research/india/stage2-kia-bounded-2026-11-28.json",
-      "stage2_verification": "prior_claims_unsubstantiated_require_review"
+      "stage2_status": "completed_with_gaps",
+      "stage2_evidence_path": "research/india/stage2-kia-bounded-2026-11-30.json",
+      "stage2_verification": "bounded_catalogue_record_pending_independent_fact_verification"
     },
     {
       "brand_id": "kia",
@@ -1362,9 +1362,9 @@
         "notes": "Official page separately identifies 42kWh and 51.4kWh ER batteries and 6/7-seat availability by trim. Verify whether displayed values are ex-showroom, price effective date, and seating variant price equality before import. Keep BaaS chassis/battery payment basis separate."
       },
       "evidence_review_status": "historical_attempt_documented_not_independently_verified",
-      "stage2_status": "review_required",
-      "stage2_evidence_path": "research/india/stage2-kia-bounded-2026-11-28.json",
-      "stage2_verification": "prior_claims_unsubstantiated_require_review"
+      "stage2_status": "completed_with_gaps",
+      "stage2_evidence_path": "research/india/stage2-kia-bounded-2026-11-30.json",
+      "stage2_verification": "bounded_catalogue_record_pending_independent_fact_verification"
     },
     {
       "brand_id": "kia",
@@ -1388,9 +1388,9 @@
         "notes": "Official comparison page maps 77.4 kWh RWD to GT-Line and 77.4 kWh AWD to GT-Line AWD. Displayed amount must be retained as MSRP until its India tax/price basis and effective date are verified; AWD price is missing."
       },
       "evidence_review_status": "historical_attempt_documented_not_independently_verified",
-      "stage2_status": "review_required",
-      "stage2_evidence_path": "research/india/stage2-kia-bounded-2026-11-28.json",
-      "stage2_verification": "prior_claims_unsubstantiated_require_review"
+      "stage2_status": "completed_with_gaps",
+      "stage2_evidence_path": "research/india/stage2-kia-bounded-2026-11-30.json",
+      "stage2_verification": "bounded_catalogue_record_pending_independent_fact_verification"
     },
     {
       "brand_id": "kia",
@@ -1414,9 +1414,9 @@
         "notes": "Official showroom explicitly carries the disclaimer 'Overseas model'. Although it displays one GT-Line AWD trim and a global EV9 feature set, this is not evidence of a current India retail configuration or price. Keep out of the approved India variant queue until local launch/orderability is verified."
       },
       "evidence_review_status": "historical_attempt_documented_not_independently_verified",
-      "stage2_status": "review_required",
-      "stage2_evidence_path": "research/india/stage2-kia-bounded-2026-11-28.json",
-      "stage2_verification": "prior_claims_unsubstantiated_require_review"
+      "stage2_status": "completed_with_gaps",
+      "stage2_evidence_path": "research/india/stage2-kia-bounded-2026-11-30.json",
+      "stage2_verification": "bounded_catalogue_record_pending_independent_fact_verification"
     },
     {
       "brand_id": "toyota",
@@ -1440,9 +1440,9 @@
         "notes": "11 combinations are mapped from current OEM technical Variant Type table; two V(O) feature-matrix combinations remain internally inconsistent. Current price list requires dealer selection; keep ₹6.99L as model-level starting price only. Do not import secondary-only variant prices."
       },
       "evidence_review_status": "historical_attempt_documented_not_independently_verified",
-      "stage2_status": "review_required",
-      "stage2_evidence_path": "research/india/stage2-toyota-bounded-2026-11-28.json",
-      "stage2_verification": "prior_claims_unsubstantiated_require_review"
+      "stage2_status": "completed_with_gaps",
+      "stage2_evidence_path": "research/india/stage2-toyota-bounded-2026-11-30.json",
+      "stage2_verification": "bounded_catalogue_record_pending_independent_fact_verification"
     },
     {
       "brand_id": "toyota",
@@ -1466,9 +1466,9 @@
         "notes": "Official Toyota launch release lists engine families and launch-grade combinations. It is historical and cannot substantiate current trim naming, availability or prices; obtain current official configurator/price list before using."
       },
       "evidence_review_status": "historical_attempt_documented_not_independently_verified",
-      "stage2_status": "review_required",
-      "stage2_evidence_path": "research/india/stage2-toyota-bounded-2026-11-28.json",
-      "stage2_verification": "prior_claims_unsubstantiated_require_review"
+      "stage2_status": "completed_with_gaps",
+      "stage2_evidence_path": "research/india/stage2-toyota-bounded-2026-11-30.json",
+      "stage2_verification": "bounded_catalogue_record_pending_independent_fact_verification"
     },
     {
       "brand_id": "toyota",
@@ -1492,9 +1492,9 @@
         "notes": "Official Toyota brochure lists petrol S/G/V with MT/AT and CNG S MT; 1.5L engine and 7-seat configuration. Brochure is an older snapshot, so verify current grade availability, exact CNG naming and price basis/effective date against the live Toyota price list or dealer before import."
       },
       "evidence_review_status": "historical_attempt_documented_not_independently_verified",
-      "stage2_status": "review_required",
-      "stage2_evidence_path": "research/india/stage2-toyota-bounded-2026-11-28.json",
-      "stage2_verification": "prior_claims_unsubstantiated_require_review"
+      "stage2_status": "completed_with_gaps",
+      "stage2_evidence_path": "research/india/stage2-toyota-bounded-2026-11-30.json",
+      "stage2_verification": "bounded_catalogue_record_pending_independent_fact_verification"
     },
     {
       "brand_id": "toyota",
@@ -1518,9 +1518,9 @@
         "notes": "Official page confirms E-CNG S/G with 1.5L petrol+CNG and 5MT; also separates Neodrive and Hybrid powertrain families. Exact grade names, engine/gearbox mapping and price matrix require full official configurator capture."
       },
       "evidence_review_status": "historical_attempt_documented_not_independently_verified",
-      "stage2_status": "review_required",
-      "stage2_evidence_path": "research/india/stage2-toyota-bounded-2026-11-28.json",
-      "stage2_verification": "prior_claims_unsubstantiated_require_review"
+      "stage2_status": "completed_with_gaps",
+      "stage2_evidence_path": "research/india/stage2-toyota-bounded-2026-11-30.json",
+      "stage2_verification": "bounded_catalogue_record_pending_independent_fact_verification"
     },
     {
       "brand_id": "toyota",
@@ -1544,9 +1544,9 @@
         "notes": "Official Toyota specification page confirms 2.4L diesel, 5-speed manual and grades G/GX/VX/ZX with seating availability. Official 2026-11-05 press release introduces Crysta LIMO as a fleet/commercial-only identity; exclude LIMO from retail passenger variants. Price evidence for GX Fleet is not automatically applicable to retail GX grade."
       },
       "evidence_review_status": "historical_attempt_documented_not_independently_verified",
-      "stage2_status": "review_required",
-      "stage2_evidence_path": "research/india/stage2-toyota-bounded-2026-11-28.json",
-      "stage2_verification": "prior_claims_unsubstantiated_require_review"
+      "stage2_status": "completed_with_gaps",
+      "stage2_evidence_path": "research/india/stage2-toyota-bounded-2026-11-30.json",
+      "stage2_verification": "bounded_catalogue_record_pending_independent_fact_verification"
     },
     {
       "brand_id": "toyota",
@@ -1570,9 +1570,9 @@
         "notes": "Official TKM page confirms petrol/hybrid grade split and seating: G-SLF/GX/VX 7/8 seats; ZX/ZX(O) 7 seats. Capture exact trim-to-powertrain and seat combinations from live configurator; do not rely on third-party variant prices."
       },
       "evidence_review_status": "historical_attempt_documented_not_independently_verified",
-      "stage2_status": "review_required",
-      "stage2_evidence_path": "research/india/stage2-toyota-bounded-2026-11-28.json",
-      "stage2_verification": "prior_claims_unsubstantiated_require_review"
+      "stage2_status": "completed_with_gaps",
+      "stage2_evidence_path": "research/india/stage2-toyota-bounded-2026-11-30.json",
+      "stage2_verification": "bounded_catalogue_record_pending_independent_fact_verification"
     },
     {
       "brand_id": "toyota",
@@ -1596,9 +1596,9 @@
         "notes": "Official page confirms 2.8L diesel, 4WD, 6MT with iMT on STD MT/High MT and 6AT on High AT. Capture seating/body/grade availability and current price from official configurator before import."
       },
       "evidence_review_status": "historical_attempt_documented_not_independently_verified",
-      "stage2_status": "review_required",
-      "stage2_evidence_path": "research/india/stage2-toyota-bounded-2026-11-28.json",
-      "stage2_verification": "prior_claims_unsubstantiated_require_review"
+      "stage2_status": "completed_with_gaps",
+      "stage2_evidence_path": "research/india/stage2-toyota-bounded-2026-11-30.json",
+      "stage2_verification": "bounded_catalogue_record_pending_independent_fact_verification"
     },
     {
       "brand_id": "toyota",
@@ -1628,9 +1628,9 @@
         "reason": "HTTP 403"
       },
       "evidence_review_status": "historical_attempt_documented_not_independently_verified",
-      "stage2_status": "review_required",
-      "stage2_evidence_path": "research/india/stage2-toyota-bounded-2026-11-28.json",
-      "stage2_verification": "prior_claims_unsubstantiated_require_review"
+      "stage2_status": "completed_with_gaps",
+      "stage2_evidence_path": "research/india/stage2-toyota-bounded-2026-11-30.json",
+      "stage2_verification": "bounded_catalogue_record_pending_independent_fact_verification"
     },
     {
       "brand_id": "toyota",
@@ -1654,9 +1654,9 @@
         "notes": "Current showroom resolves exact current drive/transmission combinations but does not expose retail grade names or current prices. Three current configs are 4x4 MT, 4x2 AT and 4x4 AT; 2025 NeoDrive 48V is historical. Current showroom calculator says price unavailable; dealer grade-wise price matrix required."
       },
       "evidence_review_status": "historical_attempt_documented_not_independently_verified",
-      "stage2_status": "review_required",
-      "stage2_evidence_path": "research/india/stage2-toyota-bounded-2026-11-28.json",
-      "stage2_verification": "prior_claims_unsubstantiated_require_review"
+      "stage2_status": "completed_with_gaps",
+      "stage2_evidence_path": "research/india/stage2-toyota-bounded-2026-11-30.json",
+      "stage2_verification": "bounded_catalogue_record_pending_independent_fact_verification"
     },
     {
       "brand_id": "toyota",
@@ -1680,9 +1680,9 @@
         "notes": "Official specification confirms 2.5L petrol-hybrid system, e-CVT and 5-seat layout. Exact retail grade label, price effective date and variant identity are not exposed; retain as model-level only."
       },
       "evidence_review_status": "historical_attempt_documented_not_independently_verified",
-      "stage2_status": "review_required",
-      "stage2_evidence_path": "research/india/stage2-toyota-bounded-2026-11-28.json",
-      "stage2_verification": "prior_claims_unsubstantiated_require_review"
+      "stage2_status": "completed_with_gaps",
+      "stage2_evidence_path": "research/india/stage2-toyota-bounded-2026-11-30.json",
+      "stage2_verification": "bounded_catalogue_record_pending_independent_fact_verification"
     },
     {
       "brand_id": "toyota",
@@ -1706,9 +1706,9 @@
         "notes": "Official Toyota brochure explicitly states two grades, Hi and VIP-Executive Lounge, with 2.5L hybrid/CVT and 7-seat configuration. VIP-specific equipment is identified in the brochure. Brochure is an older snapshot; confirm current India grade naming, orderability and grade prices with the live price list/dealer."
       },
       "evidence_review_status": "historical_attempt_documented_not_independently_verified",
-      "stage2_status": "review_required",
-      "stage2_evidence_path": "research/india/stage2-toyota-bounded-2026-11-28.json",
-      "stage2_verification": "prior_claims_unsubstantiated_require_review"
+      "stage2_status": "completed_with_gaps",
+      "stage2_evidence_path": "research/india/stage2-toyota-bounded-2026-11-30.json",
+      "stage2_verification": "bounded_catalogue_record_pending_independent_fact_verification"
     },
     {
       "brand_id": "toyota",
@@ -1732,9 +1732,9 @@
         "notes": "Official Toyota booking release confirms two India grades and their 2025 introductory ex-showroom prices. Retain as dated historical observations only; current price/orderability must be reconfirmed. Official brochure also maps the same grade/powertrain split. Imported CBU."
       },
       "evidence_review_status": "historical_attempt_documented_not_independently_verified",
-      "stage2_status": "review_required",
-      "stage2_evidence_path": "research/india/stage2-toyota-bounded-2026-11-28.json",
-      "stage2_verification": "prior_claims_unsubstantiated_require_review"
+      "stage2_status": "completed_with_gaps",
+      "stage2_evidence_path": "research/india/stage2-toyota-bounded-2026-11-30.json",
+      "stage2_verification": "bounded_catalogue_record_pending_independent_fact_verification"
     },
     {
       "brand_id": "mg",
@@ -1758,9 +1758,9 @@
         "notes": "Official page identifies five trims and prices. Keep full-battery ex-showroom prices separate from BaaS upfront amount plus ₹3.30/km battery rental. Verify city/effective-date basis and source reuse before import."
       },
       "evidence_review_status": "historical_attempt_documented_not_independently_verified",
-      "stage2_status": "review_required",
-      "stage2_evidence_path": "research/india/stage2-mg-bounded-2026-11-28.json",
-      "stage2_verification": "prior_claims_unsubstantiated_require_review"
+      "stage2_status": "completed_with_gaps",
+      "stage2_evidence_path": "research/india/stage2-mg-bounded-2026-11-30.json",
+      "stage2_verification": "bounded_catalogue_record_pending_independent_fact_verification"
     },
     {
       "brand_id": "mg",
@@ -1784,9 +1784,9 @@
         "notes": "Official page lists five trim/battery combinations. Preserve 38 kWh and 52.9 kWh variants separately. BaaS price plus per-km rental is a distinct price basis. Indulge Edition appears as an edition/appearance package; do not add it as a separate mechanical variant without confirmation."
       },
       "evidence_review_status": "historical_attempt_documented_not_independently_verified",
-      "stage2_status": "review_required",
-      "stage2_evidence_path": "research/india/stage2-mg-bounded-2026-11-28.json",
-      "stage2_verification": "prior_claims_unsubstantiated_require_review"
+      "stage2_status": "completed_with_gaps",
+      "stage2_evidence_path": "research/india/stage2-mg-bounded-2026-11-30.json",
+      "stage2_verification": "bounded_catalogue_record_pending_independent_fact_verification"
     },
     {
       "brand_id": "mg",
@@ -1810,9 +1810,9 @@
         "notes": "Official page lists four core trims and 50.3 kWh battery. Exclusive Plus Ivory and Essence Ivory are presented as interior-theme variants at the same price as corresponding core trim; do not count them as separate mechanical variants. Keep BaaS separate from full-battery price."
       },
       "evidence_review_status": "historical_attempt_documented_not_independently_verified",
-      "stage2_status": "review_required",
-      "stage2_evidence_path": "research/india/stage2-mg-bounded-2026-11-28.json",
-      "stage2_verification": "prior_claims_unsubstantiated_require_review"
+      "stage2_status": "completed_with_gaps",
+      "stage2_evidence_path": "research/india/stage2-mg-bounded-2026-11-30.json",
+      "stage2_verification": "bounded_catalogue_record_pending_independent_fact_verification"
     },
     {
       "brand_id": "mg",
@@ -1836,9 +1836,9 @@
         "notes": "Current official page exposes petrol trim/transmission/seating configurations and variant-card prices. Do not infer diesel availability from historical launch statements; no current diesel variant card was captured. Price cards need city/effective-date confirmation and exact source reuse review."
       },
       "evidence_review_status": "historical_attempt_documented_not_independently_verified",
-      "stage2_status": "review_required",
-      "stage2_evidence_path": "research/india/stage2-mg-bounded-2026-11-28.json",
-      "stage2_verification": "prior_claims_unsubstantiated_require_review"
+      "stage2_status": "completed_with_gaps",
+      "stage2_evidence_path": "research/india/stage2-mg-bounded-2026-11-30.json",
+      "stage2_verification": "bounded_catalogue_record_pending_independent_fact_verification"
     },
     {
       "brand_id": "mg",
@@ -1862,9 +1862,9 @@
         "notes": "Official product page lists trim names, manual/CVT labels and starting prices. Confirm 1.5L VTi-Tech mapping, price effective date/city scope and whether displayed amounts apply to all colour/interior combinations before import."
       },
       "evidence_review_status": "historical_attempt_documented_not_independently_verified",
-      "stage2_status": "review_required",
-      "stage2_evidence_path": "research/india/stage2-mg-bounded-2026-11-28.json",
-      "stage2_verification": "prior_claims_unsubstantiated_require_review"
+      "stage2_status": "completed_with_gaps",
+      "stage2_evidence_path": "research/india/stage2-mg-bounded-2026-11-30.json",
+      "stage2_verification": "bounded_catalogue_record_pending_independent_fact_verification"
     },
     {
       "brand_id": "tata",
@@ -1888,9 +1888,9 @@
         "notes": "The official catalogue links this model, but its product page returned HTTP 403 to the research fetch. Do not infer ICE trim/powertrain structure from Sierra.ev. Retry official configurator or dealer source."
       },
       "evidence_review_status": "historical_attempt_documented_not_independently_verified",
-      "stage2_status": "review_required",
-      "stage2_evidence_path": "research/india/stage2-tata-bounded-2026-11-28.json",
-      "stage2_verification": "prior_claims_unsubstantiated_require_review"
+      "stage2_status": "completed_with_gaps",
+      "stage2_evidence_path": "research/india/stage2-tata-bounded-2026-11-30.json",
+      "stage2_verification": "bounded_oem_identity_evidence"
     },
     {
       "brand_id": "tata",
@@ -1914,9 +1914,9 @@
         "notes": "Preserve battery, ACFC charger pack and AWD/QWD distinctions only where explicitly named. Verify complete live price matrix and drive mapping before import."
       },
       "evidence_review_status": "historical_attempt_documented_not_independently_verified",
-      "stage2_status": "review_required",
-      "stage2_evidence_path": "research/india/stage2-tata-bounded-2026-11-28.json",
-      "stage2_verification": "prior_claims_unsubstantiated_require_review"
+      "stage2_status": "completed_with_gaps",
+      "stage2_evidence_path": "research/india/stage2-tata-bounded-2026-11-30.json",
+      "stage2_verification": "bounded_oem_identity_evidence"
     },
     {
       "brand_id": "tata",
@@ -1940,9 +1940,9 @@
         "notes": "Official catalogue confirms the model listing, but product detail page returned HTTP 403. Do not reuse Harrier.ev trims or infer ICE grade/powertrain mapping."
       },
       "evidence_review_status": "historical_attempt_documented_not_independently_verified",
-      "stage2_status": "review_required",
-      "stage2_evidence_path": "research/india/stage2-tata-bounded-2026-11-28.json",
-      "stage2_verification": "prior_claims_unsubstantiated_require_review"
+      "stage2_status": "completed_with_gaps",
+      "stage2_evidence_path": "research/india/stage2-tata-bounded-2026-11-30.json",
+      "stage2_verification": "bounded_oem_identity_evidence"
     },
     {
       "brand_id": "tata",
@@ -1966,9 +1966,9 @@
         "notes": "Official page identifies 65/75 kWh, QWD dual-motor, ACFC wallbox and Stealth edition. Do not cross all combinations; only explicitly named cards are observed. Verify exact live prices and edition applicability."
       },
       "evidence_review_status": "historical_attempt_documented_not_independently_verified",
-      "stage2_status": "review_required",
-      "stage2_evidence_path": "research/india/stage2-tata-bounded-2026-11-28.json",
-      "stage2_verification": "prior_claims_unsubstantiated_require_review"
+      "stage2_status": "completed_with_gaps",
+      "stage2_evidence_path": "research/india/stage2-tata-bounded-2026-11-30.json",
+      "stage2_verification": "bounded_oem_identity_evidence"
     },
     {
       "brand_id": "tata",
@@ -1992,9 +1992,9 @@
         "notes": "Official catalogue confirms New Safari listing, but product detail page returned HTTP 403. Current trim and powertrain matrix requires official configurator/dealer evidence."
       },
       "evidence_review_status": "historical_attempt_documented_not_independently_verified",
-      "stage2_status": "review_required",
-      "stage2_evidence_path": "research/india/stage2-tata-bounded-2026-11-28.json",
-      "stage2_verification": "prior_claims_unsubstantiated_require_review"
+      "stage2_status": "completed_with_gaps",
+      "stage2_evidence_path": "research/india/stage2-tata-bounded-2026-11-30.json",
+      "stage2_verification": "bounded_oem_identity_evidence"
     },
     {
       "brand_id": "tata",
@@ -2018,9 +2018,9 @@
         "notes": "Official catalogue confirms Nexon listing and describes multiple powertrain combinations, but exact current ICE variants could not be retrieved. Do not infer grade/fuel/transmission combinations."
       },
       "evidence_review_status": "historical_attempt_documented_not_independently_verified",
-      "stage2_status": "review_required",
-      "stage2_evidence_path": "research/india/stage2-tata-bounded-2026-11-28.json",
-      "stage2_verification": "prior_claims_unsubstantiated_require_review"
+      "stage2_status": "completed_with_gaps",
+      "stage2_evidence_path": "research/india/stage2-tata-bounded-2026-11-30.json",
+      "stage2_verification": "bounded_oem_identity_evidence"
     },
     {
       "brand_id": "tata",
@@ -2044,9 +2044,9 @@
         "notes": "Official page identifies current 30 kWh MR and 45 kWh LR families. Do not copy legacy 40.5 kWh or Prime/Max battery data from support archives into current variants. Confirm complete current trim matrix and individual prices."
       },
       "evidence_review_status": "historical_attempt_documented_not_independently_verified",
-      "stage2_status": "review_required",
-      "stage2_evidence_path": "research/india/stage2-tata-bounded-2026-11-28.json",
-      "stage2_verification": "prior_claims_unsubstantiated_require_review"
+      "stage2_status": "completed_with_gaps",
+      "stage2_evidence_path": "research/india/stage2-tata-bounded-2026-11-30.json",
+      "stage2_verification": "bounded_oem_identity_evidence"
     },
     {
       "brand_id": "tata",
@@ -2070,9 +2070,9 @@
         "notes": "Official catalogue confirms New Punch listing, but product detail page returned HTTP 403. Current 2026 facelift trim and powertrain matrix requires official configurator/dealer evidence."
       },
       "evidence_review_status": "historical_attempt_documented_not_independently_verified",
-      "stage2_status": "review_required",
-      "stage2_evidence_path": "research/india/stage2-tata-bounded-2026-11-28.json",
-      "stage2_verification": "prior_claims_unsubstantiated_require_review"
+      "stage2_status": "completed_with_gaps",
+      "stage2_evidence_path": "research/india/stage2-tata-bounded-2026-11-30.json",
+      "stage2_verification": "bounded_oem_identity_evidence"
     },
     {
       "brand_id": "tata",
@@ -2096,9 +2096,9 @@
         "notes": "Official page identifies 30/40 kWh battery configurations. Confirm complete current trim matrix and individual prices before import."
       },
       "evidence_review_status": "historical_attempt_documented_not_independently_verified",
-      "stage2_status": "review_required",
-      "stage2_evidence_path": "research/india/stage2-tata-bounded-2026-11-28.json",
-      "stage2_verification": "prior_claims_unsubstantiated_require_review"
+      "stage2_status": "completed_with_gaps",
+      "stage2_evidence_path": "research/india/stage2-tata-bounded-2026-11-30.json",
+      "stage2_verification": "bounded_oem_identity_evidence"
     },
     {
       "brand_id": "tata",
@@ -2122,9 +2122,9 @@
         "notes": "Official catalogue confirms Altroz listing, but product detail page returned HTTP 403. Do not infer current petrol/diesel/CNG trim combinations from older brochures."
       },
       "evidence_review_status": "historical_attempt_documented_not_independently_verified",
-      "stage2_status": "review_required",
-      "stage2_evidence_path": "research/india/stage2-tata-bounded-2026-11-28.json",
-      "stage2_verification": "prior_claims_unsubstantiated_require_review"
+      "stage2_status": "completed_with_gaps",
+      "stage2_evidence_path": "research/india/stage2-tata-bounded-2026-11-30.json",
+      "stage2_verification": "bounded_oem_identity_evidence"
     },
     {
       "brand_id": "tata",
@@ -2148,9 +2148,9 @@
         "notes": "Official 2026 price page confirms trim labels and two CNG prices, but many dynamic price cells are blank. Secondary reporting contains more complete launch pricing but is not accepted as final price evidence."
       },
       "evidence_review_status": "historical_attempt_documented_not_independently_verified",
-      "stage2_status": "review_required",
-      "stage2_evidence_path": "research/india/stage2-tata-bounded-2026-11-28.json",
-      "stage2_verification": "prior_claims_unsubstantiated_require_review"
+      "stage2_status": "completed_with_gaps",
+      "stage2_evidence_path": "research/india/stage2-tata-bounded-2026-11-30.json",
+      "stage2_verification": "bounded_oem_identity_evidence"
     },
     {
       "brand_id": "tata",
@@ -2174,9 +2174,9 @@
         "notes": "Official pages identify four current grade/battery combinations. Keep 19.2 kWh and 24 kWh distinct. Verify full current matrix and price effective date."
       },
       "evidence_review_status": "historical_attempt_documented_not_independently_verified",
-      "stage2_status": "review_required",
-      "stage2_evidence_path": "research/india/stage2-tata-bounded-2026-11-28.json",
-      "stage2_verification": "prior_claims_unsubstantiated_require_review"
+      "stage2_status": "completed_with_gaps",
+      "stage2_evidence_path": "research/india/stage2-tata-bounded-2026-11-30.json",
+      "stage2_verification": "bounded_oem_identity_evidence"
     },
     {
       "brand_id": "tata",
@@ -2200,9 +2200,9 @@
         "notes": "Official catalogue confirms Curvv listing, but product detail page returned HTTP 403. Do not reuse Curvv.ev trim labels or infer petrol/diesel/gearbox combinations."
       },
       "evidence_review_status": "historical_attempt_documented_not_independently_verified",
-      "stage2_status": "review_required",
-      "stage2_evidence_path": "research/india/stage2-tata-bounded-2026-11-28.json",
-      "stage2_verification": "prior_claims_unsubstantiated_require_review"
+      "stage2_status": "completed_with_gaps",
+      "stage2_evidence_path": "research/india/stage2-tata-bounded-2026-11-30.json",
+      "stage2_verification": "bounded_oem_identity_evidence"
     },
     {
       "brand_id": "tata",
@@ -2226,9 +2226,9 @@
         "notes": "Preserve #DARK as edition suffix. Older 45 kWh series appears in historical material; do not merge with current Series X without configurator confirmation."
       },
       "evidence_review_status": "historical_attempt_documented_not_independently_verified",
-      "stage2_status": "review_required",
-      "stage2_evidence_path": "research/india/stage2-tata-bounded-2026-11-28.json",
-      "stage2_verification": "prior_claims_unsubstantiated_require_review"
+      "stage2_status": "completed_with_gaps",
+      "stage2_evidence_path": "research/india/stage2-tata-bounded-2026-11-30.json",
+      "stage2_verification": "bounded_oem_identity_evidence"
     },
     {
       "brand_id": "tata",
@@ -2252,9 +2252,9 @@
         "notes": "Tigor remains in the prior candidate inventory, but the current official Tata Cars model navigation does not list it. Confirm whether the retail model is discontinued/removed or available through dealer-only stock before treating it as a current passenger retail model."
       },
       "evidence_review_status": "historical_attempt_documented_not_independently_verified",
-      "stage2_status": "review_required",
-      "stage2_evidence_path": "research/india/stage2-tata-bounded-2026-11-28.json",
-      "stage2_verification": "prior_claims_unsubstantiated_require_review"
+      "stage2_status": "completed_with_gaps",
+      "stage2_evidence_path": "research/india/stage2-tata-bounded-2026-11-30.json",
+      "stage2_verification": "bounded_oem_identity_evidence"
     },
     {
       "brand_id": "tata",
@@ -2278,9 +2278,9 @@
         "notes": "Official page is live but captured variant content includes legacy XE/XT/XZ+ nomenclature. Tata support archive also contains XpresT/fleet battery families; do not mix commercial products with current private retail variants. Dealer confirmation required."
       },
       "evidence_review_status": "historical_attempt_documented_not_independently_verified",
-      "stage2_status": "review_required",
-      "stage2_evidence_path": "research/india/stage2-tata-bounded-2026-11-28.json",
-      "stage2_verification": "prior_claims_unsubstantiated_require_review"
+      "stage2_status": "completed_with_gaps",
+      "stage2_evidence_path": "research/india/stage2-tata-bounded-2026-11-30.json",
+      "stage2_verification": "bounded_oem_identity_evidence"
     },
     {
       "brand_id": "mini",
@@ -4670,9 +4670,9 @@
         "notes": "Global Spider product identity confirmed. India launch/orderability is not independently confirmed in the official India source capture; confirm dealer allocation, booking status and price. Do not assume Amalfi coupe price applies to Spider."
       },
       "evidence_review_status": "historical_attempt_documented_not_independently_verified",
-      "stage2_status": "pending",
-      "stage2_evidence_path": "research/india/stage2-ferrari-bounded-2026-11-28.json",
-      "stage2_verification": "exact_identity_unverified"
+      "stage2_status": "completed_with_gaps",
+      "stage2_evidence_path": "research/india/stage2-ferrari-residual-bounded-2026-11-30.json",
+      "stage2_verification": "identity_unverified_exclude_from_publication"
     },
     {
       "brand_id": "ferrari",
@@ -6360,9 +6360,9 @@
         "notes": "Official 2026-08-26 launch release publishes the full EV variant-wise ex-showroom table and seating mapping. Preserve 5S/7S as separate configurations. Keep limited-booking BaaS separate from full vehicle price; verify current availability and price effective date."
       },
       "evidence_review_status": "historical_attempt_documented_not_independently_verified",
-      "stage2_status": "review_required",
-      "stage2_evidence_path": "research/india/stage2-mg-bounded-2026-11-28.json",
-      "stage2_verification": "prior_claims_unsubstantiated_require_review"
+      "stage2_status": "completed_with_gaps",
+      "stage2_evidence_path": "research/india/stage2-mg-bounded-2026-11-30.json",
+      "stage2_verification": "bounded_catalogue_record_pending_independent_fact_verification"
     },
     {
       "brand_id": "mg",
@@ -6386,9 +6386,9 @@
         "notes": "Official 2026-08-26 launch release publishes two PHEV price rows; both are 7-seat configurations. Keep PHEV and EV variants separate. BaaS is not the full vehicle price. Verify current availability and price effective date."
       },
       "evidence_review_status": "historical_attempt_documented_not_independently_verified",
-      "stage2_status": "review_required",
-      "stage2_evidence_path": "research/india/stage2-mg-bounded-2026-11-28.json",
-      "stage2_verification": "prior_claims_unsubstantiated_require_review"
+      "stage2_status": "completed_with_gaps",
+      "stage2_evidence_path": "research/india/stage2-mg-bounded-2026-11-30.json",
+      "stage2_verification": "bounded_catalogue_record_pending_independent_fact_verification"
     },
     {
       "brand_id": "mg",
@@ -6412,9 +6412,9 @@
         "notes": "Official current page lists Savvy 4X2 6-seat, Savvy 4X2 7-seat and Savvy 4X4 7-seat, but exposes only a starting price. The May launch release is historical pricing; November 2026 secondary reporting is a discrepancy lead only. Obtain a dated official dealer/configurator price list for all three variants and reconcile effective date before import."
       },
       "evidence_review_status": "historical_attempt_documented_not_independently_verified",
-      "stage2_status": "review_required",
-      "stage2_evidence_path": "research/india/stage2-mg-bounded-2026-11-28.json",
-      "stage2_verification": "prior_claims_unsubstantiated_require_review"
+      "stage2_status": "completed_with_gaps",
+      "stage2_evidence_path": "research/india/stage2-mg-bounded-2026-11-30.json",
+      "stage2_verification": "bounded_catalogue_record_pending_independent_fact_verification"
     },
     {
       "brand_id": "mg",
@@ -6438,9 +6438,9 @@
         "notes": "MG SELECT official page confirms India retail listing and base ex-showroom amount but does not expose an exact grade label or variant matrix. Couture Edition is a limited 50-unit special edition; keep separate from the standard product price. Confirm current orderability and source reuse."
       },
       "evidence_review_status": "historical_attempt_documented_not_independently_verified",
-      "stage2_status": "review_required",
-      "stage2_evidence_path": "research/india/stage2-mg-bounded-2026-11-28.json",
-      "stage2_verification": "prior_claims_unsubstantiated_require_review"
+      "stage2_status": "completed_with_gaps",
+      "stage2_evidence_path": "research/india/stage2-mg-bounded-2026-11-30.json",
+      "stage2_verification": "bounded_catalogue_record_pending_independent_fact_verification"
     },
     {
       "brand_id": "mg",
@@ -6464,9 +6464,9 @@
         "notes": "MG SELECT official page confirms India retail listing and base ex-showroom amount but does not expose an exact grade label or variant matrix. Do not copy third-party Presidential Limo naming into the official variant field without OEM confirmation. Couture Edition is a limited 50-unit special edition; keep separate from standard price."
       },
       "evidence_review_status": "historical_attempt_documented_not_independently_verified",
-      "stage2_status": "review_required",
-      "stage2_evidence_path": "research/india/stage2-mg-bounded-2026-11-28.json",
-      "stage2_verification": "prior_claims_unsubstantiated_require_review"
+      "stage2_status": "completed_with_gaps",
+      "stage2_evidence_path": "research/india/stage2-mg-bounded-2026-11-30.json",
+      "stage2_verification": "bounded_catalogue_record_pending_independent_fact_verification"
     },
     {
       "brand_id": "toyota",
@@ -6490,9 +6490,9 @@
         "notes": "Toyota launch release identifies E1 (49 kWh) and E2/E3 (61 kWh) battery-grade groupings; the later official price release prices E3 at ₹23.60 lakh. Do not apply the E3 price to E1/E2. Confirm whether E2 is separately retail-orderable and capture current city-independent price list/effective date before import."
       },
       "evidence_review_status": "historical_attempt_documented_not_independently_verified",
-      "stage2_status": "review_required",
-      "stage2_evidence_path": "research/india/stage2-toyota-bounded-2026-11-28.json",
-      "stage2_verification": "prior_claims_unsubstantiated_require_review"
+      "stage2_status": "completed_with_gaps",
+      "stage2_evidence_path": "research/india/stage2-toyota-bounded-2026-11-30.json",
+      "stage2_verification": "bounded_catalogue_record_pending_independent_fact_verification"
     },
     {
       "brand_id": "mahindra",
@@ -6516,9 +6516,9 @@
         "notes": "Two exact variant structures captured. Current model-level range corroborates the dated launch price endpoints but does not independently map endpoints to grades or establish a new effective date. Dealer locator presence confirms dealer-network listing, not booking acceptance. Optional 7.2kW charger is ₹50,000 extra per launch release. Current grade-wise price and dealer orderability remain pending."
       },
       "evidence_review_status": "historical_attempt_documented_not_independently_verified",
-      "stage2_status": "review_required",
-      "stage2_evidence_path": "research/india/stage2-mahindra-bounded-2026-11-28.json",
-      "stage2_verification": "prior_claims_unsubstantiated_require_review"
+      "stage2_status": "completed_with_gaps",
+      "stage2_evidence_path": "research/india/stage2-mahindra-bounded-2026-11-30.json",
+      "stage2_verification": "bounded_oem_identity_evidence"
     },
     {
       "brand_id": "mahindra",
@@ -6542,9 +6542,9 @@
         "notes": "Current FAQ resolves full prices and 6/7-seat availability. BaaS table is grade/battery-level and does not split by seating; do not assign BaaS prices to individual seat derivatives. No price effective date shown; source rights remain pending."
       },
       "evidence_review_status": "historical_attempt_documented_not_independently_verified",
-      "stage2_status": "review_required",
-      "stage2_evidence_path": "research/india/stage2-mahindra-bounded-2026-11-28.json",
-      "stage2_verification": "prior_claims_unsubstantiated_require_review"
+      "stage2_status": "completed_with_gaps",
+      "stage2_evidence_path": "research/india/stage2-mahindra-bounded-2026-11-30.json",
+      "stage2_verification": "bounded_oem_identity_evidence"
     },
     {
       "brand_id": "lotus",
@@ -17781,6 +17781,6 @@
     "inventory_closed_with_gaps": 251
   },
   "stage1_status": "completed_with_gaps",
-  "stage2_status": "in_progress",
-  "stage2_active_brand": "Tata Motors"
+  "stage2_status": "completed_with_gaps",
+  "stage2_active_brand": null
 }
