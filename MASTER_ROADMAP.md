@@ -509,3 +509,7 @@ Isolated Auto+ metadata retry and structural validation workflow added. ARAI/NAB
 ### Auto+ metadata and safety applicability
 
 CI 46409464533 passed; downloaded artifact 15372364358 SHA256 verified. Metadata and pinned tree retrieved; Apache-2.0 declared, sample blob identified, file contents and field provenance not verified. Bharat NCAP factual score reuse remains on hold separately from branding; unsent CIRT draft and fail-closed synthetic applicability validator added, CI pending. Zero production imports.
+
+### Pinned sample and offline safety gates
+
+Safety CI 46410890837 failed on explicit null URL; fixed type-safe URL validation, date and duplicate applicability checks. Offline normalized validator now rejects safety rows without explicit variant applicability and approval. Pinned Auto+ README and JSONL checksum/schema inspection workflow added; results pending. Benchmark data not approved; no production writes or emails.
