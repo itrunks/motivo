@@ -1,0 +1,759 @@
+{
+  "retrieval_scope": "India OEM catalogue indexed excerpts retrieved 2026-11-30; model identity only",
+  "models": [
+    {
+      "brand": "Toyota",
+      "model": "Glanza",
+      "source_url": "https://www.toyotabharat.com/",
+      "checked_at": "2026-11-30",
+      "status": "bounded_indexed_oem_review",
+      "publication_review": "pending",
+      "observations": {
+        "listed_in_india_oem_catalogue": true
+      },
+      "gaps": [
+        {
+          "field": "exact_variant_matrix",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue identity review"
+        },
+        {
+          "field": "variant_feature_applicability",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue identity review"
+        },
+        {
+          "field": "current_variant_prices",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue identity review"
+        },
+        {
+          "field": "NVH",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue identity review"
+        },
+        {
+          "field": "suspension_tuning",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue identity review"
+        },
+        {
+          "field": "real_world_efficiency",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue identity review"
+        },
+        {
+          "field": "ownership_cost",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue identity review"
+        },
+        {
+          "field": "OEM_accessories",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue identity review"
+        },
+        {
+          "field": "warranty",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue identity review"
+        }
+      ]
+    },
+    {
+      "brand": "Toyota",
+      "model": "Urban Cruiser Taisor",
+      "source_url": "https://www.toyotabharat.com/",
+      "checked_at": "2026-11-30",
+      "status": "bounded_indexed_oem_review",
+      "publication_review": "pending",
+      "observations": {
+        "listed_in_india_oem_catalogue": true
+      },
+      "gaps": [
+        {
+          "field": "exact_variant_matrix",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue identity review"
+        },
+        {
+          "field": "variant_feature_applicability",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue identity review"
+        },
+        {
+          "field": "current_variant_prices",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue identity review"
+        },
+        {
+          "field": "NVH",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue identity review"
+        },
+        {
+          "field": "suspension_tuning",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue identity review"
+        },
+        {
+          "field": "real_world_efficiency",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue identity review"
+        },
+        {
+          "field": "ownership_cost",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue identity review"
+        },
+        {
+          "field": "OEM_accessories",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue identity review"
+        },
+        {
+          "field": "warranty",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue identity review"
+        }
+      ]
+    },
+    {
+      "brand": "Toyota",
+      "model": "Rumion",
+      "source_url": "https://www.toyotabharat.com/",
+      "checked_at": "2026-11-30",
+      "status": "bounded_indexed_oem_review",
+      "publication_review": "pending",
+      "observations": {
+        "listed_in_india_oem_catalogue": true
+      },
+      "gaps": [
+        {
+          "field": "exact_variant_matrix",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue identity review"
+        },
+        {
+          "field": "variant_feature_applicability",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue identity review"
+        },
+        {
+          "field": "current_variant_prices",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue identity review"
+        },
+        {
+          "field": "NVH",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue identity review"
+        },
+        {
+          "field": "suspension_tuning",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue identity review"
+        },
+        {
+          "field": "real_world_efficiency",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue identity review"
+        },
+        {
+          "field": "ownership_cost",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue identity review"
+        },
+        {
+          "field": "OEM_accessories",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue identity review"
+        },
+        {
+          "field": "warranty",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue identity review"
+        }
+      ]
+    },
+    {
+      "brand": "Toyota",
+      "model": "Urban Cruiser Hyryder",
+      "source_url": "https://www.toyotabharat.com/",
+      "checked_at": "2026-11-30",
+      "status": "bounded_indexed_oem_review",
+      "publication_review": "pending",
+      "observations": {
+        "listed_in_india_oem_catalogue": true
+      },
+      "gaps": [
+        {
+          "field": "exact_variant_matrix",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue identity review"
+        },
+        {
+          "field": "variant_feature_applicability",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue identity review"
+        },
+        {
+          "field": "current_variant_prices",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue identity review"
+        },
+        {
+          "field": "NVH",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue identity review"
+        },
+        {
+          "field": "suspension_tuning",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue identity review"
+        },
+        {
+          "field": "real_world_efficiency",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue identity review"
+        },
+        {
+          "field": "ownership_cost",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue identity review"
+        },
+        {
+          "field": "OEM_accessories",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue identity review"
+        },
+        {
+          "field": "warranty",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue identity review"
+        }
+      ]
+    },
+    {
+      "brand": "Toyota",
+      "model": "Innova Crysta",
+      "source_url": "https://www.toyotabharat.com/",
+      "checked_at": "2026-11-30",
+      "status": "bounded_indexed_oem_review",
+      "publication_review": "pending",
+      "observations": {
+        "listed_in_india_oem_catalogue": true
+      },
+      "gaps": [
+        {
+          "field": "exact_variant_matrix",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue identity review"
+        },
+        {
+          "field": "variant_feature_applicability",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue identity review"
+        },
+        {
+          "field": "current_variant_prices",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue identity review"
+        },
+        {
+          "field": "NVH",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue identity review"
+        },
+        {
+          "field": "suspension_tuning",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue identity review"
+        },
+        {
+          "field": "real_world_efficiency",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue identity review"
+        },
+        {
+          "field": "ownership_cost",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue identity review"
+        },
+        {
+          "field": "OEM_accessories",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue identity review"
+        },
+        {
+          "field": "warranty",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue identity review"
+        }
+      ]
+    },
+    {
+      "brand": "Toyota",
+      "model": "Innova Hycross",
+      "source_url": "https://www.toyotabharat.com/",
+      "checked_at": "2026-11-30",
+      "status": "bounded_indexed_oem_review",
+      "publication_review": "pending",
+      "observations": {
+        "listed_in_india_oem_catalogue": true
+      },
+      "gaps": [
+        {
+          "field": "exact_variant_matrix",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue identity review"
+        },
+        {
+          "field": "variant_feature_applicability",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue identity review"
+        },
+        {
+          "field": "current_variant_prices",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue identity review"
+        },
+        {
+          "field": "NVH",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue identity review"
+        },
+        {
+          "field": "suspension_tuning",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue identity review"
+        },
+        {
+          "field": "real_world_efficiency",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue identity review"
+        },
+        {
+          "field": "ownership_cost",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue identity review"
+        },
+        {
+          "field": "OEM_accessories",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue identity review"
+        },
+        {
+          "field": "warranty",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue identity review"
+        }
+      ]
+    },
+    {
+      "brand": "Toyota",
+      "model": "Hilux",
+      "source_url": "https://www.toyotabharat.com/",
+      "checked_at": "2026-11-30",
+      "status": "bounded_indexed_oem_review",
+      "publication_review": "pending",
+      "observations": {
+        "listed_in_india_oem_catalogue": true
+      },
+      "gaps": [
+        {
+          "field": "exact_variant_matrix",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue identity review"
+        },
+        {
+          "field": "variant_feature_applicability",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue identity review"
+        },
+        {
+          "field": "current_variant_prices",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue identity review"
+        },
+        {
+          "field": "NVH",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue identity review"
+        },
+        {
+          "field": "suspension_tuning",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue identity review"
+        },
+        {
+          "field": "real_world_efficiency",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue identity review"
+        },
+        {
+          "field": "ownership_cost",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue identity review"
+        },
+        {
+          "field": "OEM_accessories",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue identity review"
+        },
+        {
+          "field": "warranty",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue identity review"
+        }
+      ]
+    },
+    {
+      "brand": "Toyota",
+      "model": "Fortuner",
+      "source_url": "https://www.toyotabharat.com/",
+      "checked_at": "2026-11-30",
+      "status": "bounded_indexed_oem_review",
+      "publication_review": "pending",
+      "observations": {
+        "listed_in_india_oem_catalogue": true
+      },
+      "gaps": [
+        {
+          "field": "exact_variant_matrix",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue identity review"
+        },
+        {
+          "field": "variant_feature_applicability",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue identity review"
+        },
+        {
+          "field": "current_variant_prices",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue identity review"
+        },
+        {
+          "field": "NVH",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue identity review"
+        },
+        {
+          "field": "suspension_tuning",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue identity review"
+        },
+        {
+          "field": "real_world_efficiency",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue identity review"
+        },
+        {
+          "field": "ownership_cost",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue identity review"
+        },
+        {
+          "field": "OEM_accessories",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue identity review"
+        },
+        {
+          "field": "warranty",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue identity review"
+        }
+      ]
+    },
+    {
+      "brand": "Toyota",
+      "model": "Legender",
+      "source_url": "https://www.toyotabharat.com/",
+      "checked_at": "2026-11-30",
+      "status": "bounded_indexed_oem_review",
+      "publication_review": "pending",
+      "observations": {
+        "listed_in_india_oem_catalogue": true
+      },
+      "gaps": [
+        {
+          "field": "exact_variant_matrix",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue identity review"
+        },
+        {
+          "field": "variant_feature_applicability",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue identity review"
+        },
+        {
+          "field": "current_variant_prices",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue identity review"
+        },
+        {
+          "field": "NVH",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue identity review"
+        },
+        {
+          "field": "suspension_tuning",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue identity review"
+        },
+        {
+          "field": "real_world_efficiency",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue identity review"
+        },
+        {
+          "field": "ownership_cost",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue identity review"
+        },
+        {
+          "field": "OEM_accessories",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue identity review"
+        },
+        {
+          "field": "warranty",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue identity review"
+        }
+      ]
+    },
+    {
+      "brand": "Toyota",
+      "model": "Camry",
+      "source_url": "https://www.toyotabharat.com/",
+      "checked_at": "2026-11-30",
+      "status": "bounded_indexed_oem_review",
+      "publication_review": "pending",
+      "observations": {
+        "listed_in_india_oem_catalogue": true
+      },
+      "gaps": [
+        {
+          "field": "exact_variant_matrix",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue identity review"
+        },
+        {
+          "field": "variant_feature_applicability",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue identity review"
+        },
+        {
+          "field": "current_variant_prices",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue identity review"
+        },
+        {
+          "field": "NVH",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue identity review"
+        },
+        {
+          "field": "suspension_tuning",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue identity review"
+        },
+        {
+          "field": "real_world_efficiency",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue identity review"
+        },
+        {
+          "field": "ownership_cost",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue identity review"
+        },
+        {
+          "field": "OEM_accessories",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue identity review"
+        },
+        {
+          "field": "warranty",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue identity review"
+        }
+      ]
+    },
+    {
+      "brand": "Toyota",
+      "model": "Vellfire",
+      "source_url": "https://www.toyotabharat.com/",
+      "checked_at": "2026-11-30",
+      "status": "bounded_indexed_oem_review",
+      "publication_review": "pending",
+      "observations": {
+        "listed_in_india_oem_catalogue": true
+      },
+      "gaps": [
+        {
+          "field": "exact_variant_matrix",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue identity review"
+        },
+        {
+          "field": "variant_feature_applicability",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue identity review"
+        },
+        {
+          "field": "current_variant_prices",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue identity review"
+        },
+        {
+          "field": "NVH",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue identity review"
+        },
+        {
+          "field": "suspension_tuning",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue identity review"
+        },
+        {
+          "field": "real_world_efficiency",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue identity review"
+        },
+        {
+          "field": "ownership_cost",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue identity review"
+        },
+        {
+          "field": "OEM_accessories",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue identity review"
+        },
+        {
+          "field": "warranty",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue identity review"
+        }
+      ]
+    },
+    {
+      "brand": "Toyota",
+      "model": "Land Cruiser 300",
+      "source_url": "https://www.toyotabharat.com/",
+      "checked_at": "2026-11-30",
+      "status": "bounded_indexed_oem_review",
+      "publication_review": "pending",
+      "observations": {
+        "listed_in_india_oem_catalogue": true
+      },
+      "gaps": [
+        {
+          "field": "exact_variant_matrix",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue identity review"
+        },
+        {
+          "field": "variant_feature_applicability",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue identity review"
+        },
+        {
+          "field": "current_variant_prices",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue identity review"
+        },
+        {
+          "field": "NVH",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue identity review"
+        },
+        {
+          "field": "suspension_tuning",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue identity review"
+        },
+        {
+          "field": "real_world_efficiency",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue identity review"
+        },
+        {
+          "field": "ownership_cost",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue identity review"
+        },
+        {
+          "field": "OEM_accessories",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue identity review"
+        },
+        {
+          "field": "warranty",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue identity review"
+        }
+      ]
+    },
+    {
+      "brand": "Toyota",
+      "model": "Urban Cruiser Ebella",
+      "source_url": "https://www.toyotabharat.com/",
+      "checked_at": "2026-11-30",
+      "status": "bounded_indexed_oem_review",
+      "publication_review": "pending",
+      "observations": {
+        "listed_in_india_oem_catalogue": true
+      },
+      "gaps": [
+        {
+          "field": "exact_variant_matrix",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue identity review"
+        },
+        {
+          "field": "variant_feature_applicability",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue identity review"
+        },
+        {
+          "field": "current_variant_prices",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue identity review"
+        },
+        {
+          "field": "NVH",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue identity review"
+        },
+        {
+          "field": "suspension_tuning",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue identity review"
+        },
+        {
+          "field": "real_world_efficiency",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue identity review"
+        },
+        {
+          "field": "ownership_cost",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue identity review"
+        },
+        {
+          "field": "OEM_accessories",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue identity review"
+        },
+        {
+          "field": "warranty",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue identity review"
+        }
+      ]
+    }
+  ]
+}
