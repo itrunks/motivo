@@ -489,3 +489,7 @@ Alias CI 46407680280 passed. Actual pinned upstream retrieval and exhaustive reg
 ### Extended name candidate research
 
 Regeneration CI 46408212805 passed including checksum step. All 112 remaining rows scanned against pinned CC BY VehiclesDB with explicit manufacturer-name hypotheses; {"analyzed":112,"newCandidates":8,"remaining":104,"exact":131,"allCandidates":16}. No alias equivalence or India variants approved. New independent source retrieval and independent validation pending. No production changes.
+
+### India variant source priority
+
+Extended candidate reproducibility validator and CI added; execution pending. New discovery: MotorKhoj, Auto+ sample, Apex DB; India applicability or explicit redistribution rights remain unresolved. TCO remains on hold. Zero eligible records retrieved, zero approved. Stop further global-only identity expansion in favor of India variant rights and provenance. No production changes.
