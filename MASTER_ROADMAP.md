@@ -383,3 +383,7 @@ Prior checkpoint 283ec7d passed TypeScript, Stage 2 lineage and Stage 3 dry-run 
 ### Stage 4 browser validation gate
 
 Added isolated Chromium smoke workflow on stage4-website with Expo export, local HTTP server, mobile (390px) and desktop (1280px) checks, search and feature control interaction, empty catalogue and comparison state, page-error assertions and screenshots. No deployment. Latest feature CI lineage and dry run passed; TypeScript and browser smoke results must be verified before Stage 4 closure. Populated comparison rendering remains unverified because no eligible records exist. Stage 5 transition and main merge remain gated.
+
+### Verified CI checkpoint
+
+Stage 4 Chromium mobile/desktop smoke passed (46400321882); screenshots retrieved. Stage 5 TypeScript passed but browser switch ARIA assertion failed (46400336003); native checked-state fix pending verification. Stage 6 normalized validation, planner and emulator passed (46400442054). Stage 7 acceptance preparation may proceed locally; production and legal gates remain open. No OEM checks or deployment.
