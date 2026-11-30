@@ -1,0 +1,44 @@
+{
+  "sources": [
+    {
+      "id": "autoplus",
+      "url": "https://huggingface.co/api/datasets/kireetialugunulla/India-Auto-Spec-Taxonomy-Sample",
+      "status": "metadata inaccessible in web retrieval",
+      "decision": "hold provenance"
+    },
+    {
+      "id": "bee",
+      "url": "https://beeindia.gov.in/show_content.php?level=2&lid=71&ls_id=346",
+      "scope": "fuel economy regulations, not variant records",
+      "decision": "context only"
+    },
+    {
+      "id": "bee_cafe",
+      "url": "https://saathee.beeindia.gov.in/cafe/",
+      "scope": "aggregate fuel consumption and emissions",
+      "decision": "context only"
+    },
+    {
+      "id": "fame",
+      "url": "https://www.heavyindustries.gov.in/sites/default/files/2024-04/subsidies_for_production_of_electric_vehicles.pdf",
+      "scope": "category eligibility thresholds, not measured model specs",
+      "decision": "context only"
+    },
+    {
+      "id": "vahan",
+      "url": "https://analytics.parivahan.gov.in/analytics/vahanpublicreport",
+      "scope": "registration filters, not variant specifications",
+      "decision": "hold authorization"
+    },
+    {
+      "id": "ogd",
+      "url": "https://data.gov.in/catalogs/",
+      "licenceReference": "https://data.gov.in/Godl",
+      "scope": "resource-specific licensing required; registration catalogue observed",
+      "decision": "no eligible variant resource established"
+    }
+  ],
+  "eligibleRecordsRetrieved": 0,
+  "productionApproved": 0,
+  "productionWrites": 0
+}
