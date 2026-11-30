@@ -501,3 +501,7 @@ Extended candidates CI 46408894216 passed. Auto+ public five-row sample declares
 ### Government variant source review
 
 Auto+ public metadata web retrieval inaccessible. BEE and FAME regulatory context, VAHAN registration filters and OGD catalogue reviewed; no eligible model-level specifications retrieved. Source review JSON, unsent permission drafts and structural validator added. Validator execution pending. Zero approved records or production writes.
+
+### Certification research
+
+Isolated Auto+ metadata retry and structural validation workflow added. ARAI/NAB certification services reviewed; public bulk variant records and reuse grant not established. Bharat NCAP actual rating lists and model fact sheets identified; all-rights-reserved disclaimer and visual identity guidelines require separate factual reuse review. PM E-DRIVE categories do not cover general private passenger EVs. Zero eligible records imported. Permission drafts unsent; CI result pending.
