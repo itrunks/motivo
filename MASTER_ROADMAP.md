@@ -391,3 +391,7 @@ Draft privacy, terms, source attribution and monetization notices; session-only 
 ### Persistent consent checkpoint
 
 Versioned browser-local consent storage, fail-closed decoding, revocation and storage failure feedback implemented. Draft privacy notice updated; persistence and malformed-storage tests added. Prior Stage 5 CI passed (46399300599). New CI and browser validation pending. Operator identity, legal review, backend rights requests and provider approval remain launch gates. No deployment.
+
+### Stage 5 browser consent and Stage 6 preparation
+
+Added reload/revocation browser assertions and legal launch gate document. Stage 6 architecture proposal documents versioned approved snapshots, deny-by-default rules, inactive import and rollback. No provisioning, deployment or production writes. Stage 4 locator-fix TypeScript and lineage/dry-run CI passed; browser screenshots and latest Stage 5 CI remain pending.
