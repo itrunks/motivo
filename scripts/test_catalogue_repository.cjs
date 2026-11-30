@@ -1,7 +1,7 @@
 const assert=require('node:assert/strict');
 const {initializeTestEnvironment}=require('@firebase/rules-unit-testing');
 const {doc,setDoc,getDoc}=require('firebase/firestore');
-const {loadCatalogue,retryRead}=require('../.local-test/data/catalogueRepository.js');
+const {loadCatalogue,retryRead,validateVehicle}=require('../.local-test/data/catalogueRepository.js');
 const {checksum,rollbackLocal}=require('./snapshot_local.cjs');
 const fs=require('node:fs');
 (async()=>{
@@ -13,7 +13,10 @@ const fs=require('node:fs');
  const env=await initializeTestEnvironment({projectId:'demo-motivo-local',firestore:{host:'127.0.0.1',port:8080,rules:fs.readFileSync('firestore.local.rules','utf8')}});
  try{
  await env.clearFirestore();
- const row={id:'qa-only',brand:'Synthetic',name:'Fixture',variant:'Test',dataStatus:'approved',priorityScores:{},priceLakhs:null};
+ const row={id:'qa-only',brand:'Synthetic',name:'Fixture',variant:'Test',dataStatus:'approved',priorityScores:{},priceLakhs:null,priceLabel:null,claimedMileage:null,realWorldMileage:null,engine:null,bodyStyle:null,fuel:null,transmission:null};
+ assert.throws(()=>validateVehicle({...row,fuel:'invalid'},row.id));
+ assert.throws(()=>validateVehicle({...row,priorityScores:{Safety:101}},row.id));
+ assert.throws(()=>validateVehicle({...row,features:{ABS:'yes'}},row.id));
  const old={...row,name:'Previous'};
  const reader=env.unauthenticatedContext().firestore();
  assert.deepEqual(await loadCatalogue(reader),[]);
