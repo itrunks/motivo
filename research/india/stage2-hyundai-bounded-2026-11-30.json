@@ -1,0 +1,1025 @@
+{
+  "retrieval_scope": "India OEM catalogue indexed extract retrieved 2026-11-30; model-level not variant-level",
+  "models": [
+    {
+      "brand": "Hyundai",
+      "model": "Verna",
+      "source_url": "https://www.hyundai.com/in/en/find-a-car",
+      "checked_at": "2026-11-30",
+      "status": "bounded_indexed_oem_review",
+      "publication_review": "pending",
+      "observations": {
+        "listed": true,
+        "ex_showroom_lakh_range": [
+          10.99,
+          18.41
+        ],
+        "fuel_types": [
+          "petrol"
+        ],
+        "transmissions": [
+          "MT",
+          "DCT",
+          "IVT"
+        ],
+        "seats": [
+          5
+        ]
+      },
+      "gaps": [
+        {
+          "field": "exact_variant_matrix",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue review"
+        },
+        {
+          "field": "variant_feature_applicability",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue review"
+        },
+        {
+          "field": "current_variant_prices",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue review"
+        },
+        {
+          "field": "NVH",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue review"
+        },
+        {
+          "field": "suspension_tuning",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue review"
+        },
+        {
+          "field": "real_world_efficiency",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue review"
+        },
+        {
+          "field": "ownership_cost",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue review"
+        },
+        {
+          "field": "OEM_accessories",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue review"
+        },
+        {
+          "field": "warranty",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue review"
+        }
+      ]
+    },
+    {
+      "brand": "Hyundai",
+      "model": "Aura",
+      "source_url": "https://www.hyundai.com/in/en/find-a-car",
+      "checked_at": "2026-11-30",
+      "status": "bounded_indexed_oem_review",
+      "publication_review": "pending",
+      "observations": {
+        "listed": true,
+        "ex_showroom_lakh_range": [
+          5.99,
+          8.59
+        ],
+        "fuel_types": [
+          "petrol",
+          "CNG"
+        ],
+        "transmissions": [
+          "MT",
+          "AT"
+        ],
+        "seats": [
+          5
+        ]
+      },
+      "gaps": [
+        {
+          "field": "exact_variant_matrix",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue review"
+        },
+        {
+          "field": "variant_feature_applicability",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue review"
+        },
+        {
+          "field": "current_variant_prices",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue review"
+        },
+        {
+          "field": "NVH",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue review"
+        },
+        {
+          "field": "suspension_tuning",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue review"
+        },
+        {
+          "field": "real_world_efficiency",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue review"
+        },
+        {
+          "field": "ownership_cost",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue review"
+        },
+        {
+          "field": "OEM_accessories",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue review"
+        },
+        {
+          "field": "warranty",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue review"
+        }
+      ]
+    },
+    {
+      "brand": "Hyundai",
+      "model": "Venue",
+      "source_url": "https://www.hyundai.com/in/en/find-a-car",
+      "checked_at": "2026-11-30",
+      "status": "bounded_indexed_oem_review",
+      "publication_review": "pending",
+      "observations": {
+        "listed": true,
+        "ex_showroom_lakh_range": [
+          7.99,
+          15.82
+        ],
+        "fuel_types": [
+          "petrol",
+          "diesel"
+        ],
+        "transmissions": [
+          "MT",
+          "AT",
+          "DCT"
+        ],
+        "seats": [
+          5
+        ]
+      },
+      "gaps": [
+        {
+          "field": "exact_variant_matrix",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue review"
+        },
+        {
+          "field": "variant_feature_applicability",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue review"
+        },
+        {
+          "field": "current_variant_prices",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue review"
+        },
+        {
+          "field": "NVH",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue review"
+        },
+        {
+          "field": "suspension_tuning",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue review"
+        },
+        {
+          "field": "real_world_efficiency",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue review"
+        },
+        {
+          "field": "ownership_cost",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue review"
+        },
+        {
+          "field": "OEM_accessories",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue review"
+        },
+        {
+          "field": "warranty",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue review"
+        }
+      ]
+    },
+    {
+      "brand": "Hyundai",
+      "model": "Venue N Line",
+      "source_url": "https://www.hyundai.com/in/en/find-a-car",
+      "checked_at": "2026-11-30",
+      "status": "bounded_indexed_oem_review",
+      "publication_review": "pending",
+      "observations": {
+        "listed": true,
+        "ex_showroom_lakh_range": [
+          10.66,
+          15.66
+        ],
+        "fuel_types": [
+          "petrol"
+        ],
+        "transmissions": [
+          "MT",
+          "DCT"
+        ],
+        "seats": [
+          5
+        ]
+      },
+      "gaps": [
+        {
+          "field": "exact_variant_matrix",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue review"
+        },
+        {
+          "field": "variant_feature_applicability",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue review"
+        },
+        {
+          "field": "current_variant_prices",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue review"
+        },
+        {
+          "field": "NVH",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue review"
+        },
+        {
+          "field": "suspension_tuning",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue review"
+        },
+        {
+          "field": "real_world_efficiency",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue review"
+        },
+        {
+          "field": "ownership_cost",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue review"
+        },
+        {
+          "field": "OEM_accessories",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue review"
+        },
+        {
+          "field": "warranty",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue review"
+        }
+      ]
+    },
+    {
+      "brand": "Hyundai",
+      "model": "Creta",
+      "source_url": "https://www.hyundai.com/in/en/find-a-car",
+      "checked_at": "2026-11-30",
+      "status": "bounded_indexed_oem_review",
+      "publication_review": "pending",
+      "observations": {
+        "listed": true,
+        "ex_showroom_lakh_range": [
+          10.9,
+          20.11
+        ],
+        "fuel_types": [
+          "petrol",
+          "diesel"
+        ],
+        "transmissions": [
+          "MT",
+          "AT",
+          "IVT",
+          "DCT"
+        ],
+        "seats": [
+          5
+        ]
+      },
+      "gaps": [
+        {
+          "field": "exact_variant_matrix",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue review"
+        },
+        {
+          "field": "variant_feature_applicability",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue review"
+        },
+        {
+          "field": "current_variant_prices",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue review"
+        },
+        {
+          "field": "NVH",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue review"
+        },
+        {
+          "field": "suspension_tuning",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue review"
+        },
+        {
+          "field": "real_world_efficiency",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue review"
+        },
+        {
+          "field": "ownership_cost",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue review"
+        },
+        {
+          "field": "OEM_accessories",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue review"
+        },
+        {
+          "field": "warranty",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue review"
+        }
+      ]
+    },
+    {
+      "brand": "Hyundai",
+      "model": "Creta N Line",
+      "source_url": "https://www.hyundai.com/in/en/find-a-car",
+      "checked_at": "2026-11-30",
+      "status": "bounded_indexed_oem_review",
+      "publication_review": "pending",
+      "observations": {
+        "listed": true,
+        "ex_showroom_lakh_range": [
+          19.03,
+          20.09
+        ],
+        "fuel_types": [
+          "petrol"
+        ],
+        "transmissions": [
+          "MT",
+          "DCT"
+        ],
+        "seats": [
+          5
+        ]
+      },
+      "gaps": [
+        {
+          "field": "exact_variant_matrix",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue review"
+        },
+        {
+          "field": "variant_feature_applicability",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue review"
+        },
+        {
+          "field": "current_variant_prices",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue review"
+        },
+        {
+          "field": "NVH",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue review"
+        },
+        {
+          "field": "suspension_tuning",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue review"
+        },
+        {
+          "field": "real_world_efficiency",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue review"
+        },
+        {
+          "field": "ownership_cost",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue review"
+        },
+        {
+          "field": "OEM_accessories",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue review"
+        },
+        {
+          "field": "warranty",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue review"
+        }
+      ]
+    },
+    {
+      "brand": "Hyundai",
+      "model": "Exter",
+      "source_url": "https://www.hyundai.com/in/en/find-a-car",
+      "checked_at": "2026-11-30",
+      "status": "bounded_indexed_oem_review",
+      "publication_review": "pending",
+      "observations": {
+        "listed": true,
+        "ex_showroom_lakh_range": [
+          5.8,
+          9.41
+        ],
+        "fuel_types": [
+          "petrol",
+          "CNG"
+        ],
+        "transmissions": [
+          "MT",
+          "AT"
+        ],
+        "seats": [
+          5
+        ]
+      },
+      "gaps": [
+        {
+          "field": "exact_variant_matrix",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue review"
+        },
+        {
+          "field": "variant_feature_applicability",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue review"
+        },
+        {
+          "field": "current_variant_prices",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue review"
+        },
+        {
+          "field": "NVH",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue review"
+        },
+        {
+          "field": "suspension_tuning",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue review"
+        },
+        {
+          "field": "real_world_efficiency",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue review"
+        },
+        {
+          "field": "ownership_cost",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue review"
+        },
+        {
+          "field": "OEM_accessories",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue review"
+        },
+        {
+          "field": "warranty",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue review"
+        }
+      ]
+    },
+    {
+      "brand": "Hyundai",
+      "model": "Alcazar",
+      "source_url": "https://www.hyundai.com/in/en/find-a-car",
+      "checked_at": "2026-11-30",
+      "status": "bounded_indexed_oem_review",
+      "publication_review": "pending",
+      "observations": {
+        "listed": true,
+        "ex_showroom_lakh_range": [
+          14.5,
+          21.24
+        ],
+        "fuel_types": [
+          "petrol",
+          "diesel"
+        ],
+        "transmissions": [
+          "MT",
+          "AT",
+          "DCT"
+        ],
+        "seats": [
+          6,
+          7
+        ]
+      },
+      "gaps": [
+        {
+          "field": "exact_variant_matrix",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue review"
+        },
+        {
+          "field": "variant_feature_applicability",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue review"
+        },
+        {
+          "field": "current_variant_prices",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue review"
+        },
+        {
+          "field": "NVH",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue review"
+        },
+        {
+          "field": "suspension_tuning",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue review"
+        },
+        {
+          "field": "real_world_efficiency",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue review"
+        },
+        {
+          "field": "ownership_cost",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue review"
+        },
+        {
+          "field": "OEM_accessories",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue review"
+        },
+        {
+          "field": "warranty",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue review"
+        }
+      ]
+    },
+    {
+      "brand": "Hyundai",
+      "model": "Grand i10 NIOS",
+      "source_url": "https://www.hyundai.com/in/en/find-a-car",
+      "checked_at": "2026-11-30",
+      "status": "bounded_indexed_oem_review",
+      "publication_review": "pending",
+      "observations": {
+        "listed": true,
+        "ex_showroom_lakh_range": [
+          5.59,
+          8.04
+        ],
+        "fuel_types": [
+          "petrol",
+          "CNG"
+        ],
+        "transmissions": [
+          "MT",
+          "AT"
+        ],
+        "seats": [
+          5
+        ]
+      },
+      "gaps": [
+        {
+          "field": "exact_variant_matrix",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue review"
+        },
+        {
+          "field": "variant_feature_applicability",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue review"
+        },
+        {
+          "field": "current_variant_prices",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue review"
+        },
+        {
+          "field": "NVH",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue review"
+        },
+        {
+          "field": "suspension_tuning",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue review"
+        },
+        {
+          "field": "real_world_efficiency",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue review"
+        },
+        {
+          "field": "ownership_cost",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue review"
+        },
+        {
+          "field": "OEM_accessories",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue review"
+        },
+        {
+          "field": "warranty",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue review"
+        }
+      ]
+    },
+    {
+      "brand": "Hyundai",
+      "model": "i20",
+      "source_url": "https://www.hyundai.com/in/en/find-a-car",
+      "checked_at": "2026-11-30",
+      "status": "bounded_indexed_oem_review",
+      "publication_review": "pending",
+      "observations": {
+        "listed": true,
+        "ex_showroom_lakh_range": [
+          5.99,
+          10.63
+        ],
+        "fuel_types": [
+          "petrol"
+        ],
+        "transmissions": [
+          "MT",
+          "IVT"
+        ],
+        "seats": [
+          5
+        ]
+      },
+      "gaps": [
+        {
+          "field": "exact_variant_matrix",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue review"
+        },
+        {
+          "field": "variant_feature_applicability",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue review"
+        },
+        {
+          "field": "current_variant_prices",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue review"
+        },
+        {
+          "field": "NVH",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue review"
+        },
+        {
+          "field": "suspension_tuning",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue review"
+        },
+        {
+          "field": "real_world_efficiency",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue review"
+        },
+        {
+          "field": "ownership_cost",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue review"
+        },
+        {
+          "field": "OEM_accessories",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue review"
+        },
+        {
+          "field": "warranty",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue review"
+        }
+      ]
+    },
+    {
+      "brand": "Hyundai",
+      "model": "i20 N Line",
+      "source_url": "https://www.hyundai.com/in/en/find-a-car",
+      "checked_at": "2026-11-30",
+      "status": "bounded_indexed_oem_review",
+      "publication_review": "pending",
+      "observations": {
+        "listed": true,
+        "ex_showroom_lakh_range": [
+          9.27,
+          11.73
+        ],
+        "fuel_types": [
+          "petrol"
+        ],
+        "transmissions": [
+          "MT",
+          "DCT"
+        ],
+        "seats": [
+          5
+        ]
+      },
+      "gaps": [
+        {
+          "field": "exact_variant_matrix",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue review"
+        },
+        {
+          "field": "variant_feature_applicability",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue review"
+        },
+        {
+          "field": "current_variant_prices",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue review"
+        },
+        {
+          "field": "NVH",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue review"
+        },
+        {
+          "field": "suspension_tuning",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue review"
+        },
+        {
+          "field": "real_world_efficiency",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue review"
+        },
+        {
+          "field": "ownership_cost",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue review"
+        },
+        {
+          "field": "OEM_accessories",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue review"
+        },
+        {
+          "field": "warranty",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue review"
+        }
+      ]
+    },
+    {
+      "brand": "Hyundai",
+      "model": "IONIQ 5",
+      "source_url": "https://www.hyundai.com/in/en/find-a-car",
+      "checked_at": "2026-11-30",
+      "status": "bounded_indexed_oem_review",
+      "publication_review": "pending",
+      "observations": {
+        "listed": true,
+        "ex_showroom_lakh_range": null,
+        "fuel_types": [
+          "electric"
+        ],
+        "transmissions": [
+          "AT"
+        ],
+        "seats": [
+          5
+        ]
+      },
+      "gaps": [
+        {
+          "field": "exact_variant_matrix",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue review"
+        },
+        {
+          "field": "variant_feature_applicability",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue review"
+        },
+        {
+          "field": "current_variant_prices",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue review"
+        },
+        {
+          "field": "NVH",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue review"
+        },
+        {
+          "field": "suspension_tuning",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue review"
+        },
+        {
+          "field": "real_world_efficiency",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue review"
+        },
+        {
+          "field": "ownership_cost",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue review"
+        },
+        {
+          "field": "OEM_accessories",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue review"
+        },
+        {
+          "field": "warranty",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue review"
+        },
+        {
+          "field": "catalogue_price",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue review"
+        }
+      ]
+    },
+    {
+      "brand": "Hyundai",
+      "model": "Creta Electric",
+      "source_url": "https://www.hyundai.com/in/en/find-a-car",
+      "checked_at": "2026-11-30",
+      "status": "bounded_indexed_oem_review",
+      "publication_review": "pending",
+      "observations": {
+        "listed": true,
+        "ex_showroom_lakh_range": [
+          18.02,
+          24.7
+        ],
+        "fuel_types": [
+          "electric"
+        ],
+        "transmissions": [
+          "AT"
+        ],
+        "seats": [
+          5
+        ]
+      },
+      "gaps": [
+        {
+          "field": "exact_variant_matrix",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue review"
+        },
+        {
+          "field": "variant_feature_applicability",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue review"
+        },
+        {
+          "field": "current_variant_prices",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue review"
+        },
+        {
+          "field": "NVH",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue review"
+        },
+        {
+          "field": "suspension_tuning",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue review"
+        },
+        {
+          "field": "real_world_efficiency",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue review"
+        },
+        {
+          "field": "ownership_cost",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue review"
+        },
+        {
+          "field": "OEM_accessories",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue review"
+        },
+        {
+          "field": "warranty",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue review"
+        }
+      ]
+    },
+    {
+      "brand": "Hyundai",
+      "model": "BAYON",
+      "source_url": "https://www.hyundai.com/in/en/find-a-car",
+      "checked_at": "2026-11-30",
+      "status": "bounded_indexed_oem_review",
+      "publication_review": "pending",
+      "observations": {
+        "listed": true,
+        "ex_showroom_lakh_range": [
+          9.99,
+          18.14
+        ],
+        "fuel_types": [
+          "petrol"
+        ],
+        "transmissions": [
+          "MT",
+          "IVT"
+        ],
+        "seats": [
+          5
+        ]
+      },
+      "gaps": [
+        {
+          "field": "exact_variant_matrix",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue review"
+        },
+        {
+          "field": "variant_feature_applicability",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue review"
+        },
+        {
+          "field": "current_variant_prices",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue review"
+        },
+        {
+          "field": "NVH",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue review"
+        },
+        {
+          "field": "suspension_tuning",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue review"
+        },
+        {
+          "field": "real_world_efficiency",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue review"
+        },
+        {
+          "field": "ownership_cost",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue review"
+        },
+        {
+          "field": "OEM_accessories",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue review"
+        },
+        {
+          "field": "warranty",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue review"
+        }
+      ]
+    }
+  ]
+}
