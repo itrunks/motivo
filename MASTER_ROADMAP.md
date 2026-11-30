@@ -469,3 +469,7 @@ Run 46405612717 passed; artifact 15371084291 inspected. TCO public metadata and 
 ### Independent database identity integration
 
 Pinned VehiclesDB v2026.11.16 actual JSON retrieved (16442 models); exact car identity matching across 251 inventory rows: {"unmatched":142,"matched":109}. CC BY attribution retained; India specifications and availability null, all quarantined. Vehicle Makes & Models README confirms Autoevolution upstream and ODbL; India coverage and rights unresolved. Separate research source registry created; production unchanged. Offline CI validation not yet run.
+
+### Combined identity mapping
+
+251 inventory rows reconciled: 57 both, 22 Wikidata only, 52 VehiclesDB only, 120 neither; 131 unique matches. Cross-source entity equivalence not independently verified. Collision report: {"wikidata":[],"vehiclesdb":[]}. India fields null, all quarantined. Reproducible offline validator and CI added; execution pending. No production changes.
