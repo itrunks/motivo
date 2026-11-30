@@ -347,3 +347,7 @@ Optional fields unavailable after bounded review are `not_available`, never `not
 
 ## Stage 3 dry-run checkpoint (2026-11-30)
 251 unique normalized inventory identities; all quarantined pending independent identity/fact verification and publication rights. Optional fields null/not_available; original research observations retained. Dry-run only, zero publishable records, no Firebase writes. Stage 2 lineage CI passed; Stage 3 validator CI pending. Next: verify provenance and rights, promote only eligible records, validate import contract.
+
+
+## Stage 3 eligibility checkpoint
+Stage 2 and Stage 3 CI passed at 90943a6. Reviewed repository registries: 53 Stage 2 entries and 23 central entries, zero approved factual-publication sources. No independent OEM fact verification established in this checkpoint; 251 quarantined, zero promoted. Existing catalogue schema and Firestore API reviewed; offline import plan contains zero documents across six catalogue collections. New import contract CI pending. No Firebase writes. Source factual-use approval and verified identity remain mandatory before promotion.
