@@ -449,3 +449,7 @@ At code commit 872ba377, live browser run 46403819357 and publisher run 46403819
 ### Production catalogue preparation
 
 Existing inventory reconciled: 35 brands, 251 models, 535 candidates; Wikidata 79 matched, 10 ambiguous, 162 unmatched; 3263 unknown fields retained as null. All 251 models quarantined. Separate empty normalized production candidate and preparation report created; offline validation CI added, result pending. No source rights promoted, no OEM checks or deployment. Production NO GO.
+
+### Alternative dataset discovery
+
+CI 46404651622 failed on missing CSV approval value; null-safe fix pushed, rerun pending. GODL India licence and dataset-specific terms reviewed; registration aggregates and third-party datasets identified but no eligible variant records retrieved. See alternative-dataset-discovery-2026-11-30.json. Candidate remains empty, no OEM audits or production writes.
