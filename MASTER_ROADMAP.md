@@ -477,3 +477,7 @@ Pinned VehiclesDB v2026.11.16 actual JSON retrieved (16442 models); exact car id
 ### Normalization candidate checkpoint
 
 Combined CI 46406674494 passed. All 120 unmatched rows analyzed against pinned VehiclesDB; candidate counts {"unmatched":112,"candidate":8}. Alias hypothesis is not verified equivalence; no promotion, exact coverage remains 131/251. Candidate report stored; independent candidate CI pending. No production changes.
+
+### Manufacturer relationship evidence and normalization CI
+
+Wikidata Q963718 (CC0 structured facts) and independent CCI/PIB 2019-11-26 corroborate Maruti Suzuki subsidiary relationship. This supports candidate discovery, not identity or variant equivalence. Registry and deterministic validator added; 120 rows / 8 candidates / 112 unmatched expected, exact coverage 131/251 unchanged. CI pending; validator checks stored candidates, not exhaustive regeneration from upstream. No production changes.
