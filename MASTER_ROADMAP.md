@@ -465,3 +465,7 @@ Read-only CI added for free public TCO dataset metadata/file listing and OGD cat
 ### Verified alternative metadata execution
 
 Run 46405612717 passed; artifact 15371084291 inspected. TCO public metadata and eight car Parquet file entries retrieved, revision c52432a; declared CC-BY-4.0, upstream rights hold remains. OGD returned HTTP 503; bounded retry added, rerun pending. No raw records or new mappings, all 251 models quarantined, 3263 null fields retained. Production NO GO.
+
+### Independent database identity integration
+
+Pinned VehiclesDB v2026.11.16 actual JSON retrieved (16442 models); exact car identity matching across 251 inventory rows: {"unmatched":142,"matched":109}. CC BY attribution retained; India specifications and availability null, all quarantined. Vehicle Makes & Models README confirms Autoevolution upstream and ODbL; India coverage and rights unresolved. Separate research source registry created; production unchanged. Offline CI validation not yet run.
