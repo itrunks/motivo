@@ -1,7 +1,7 @@
 name: Stage 4 browser smoke
 on:
   push:
-    branches: [stage4-website]
+    branches: [stage4-website, stage5-privacy]
   workflow_dispatch:
 permissions:
   contents: read
