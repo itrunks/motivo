@@ -395,3 +395,7 @@ Versioned browser-local consent storage, fail-closed decoding, revocation and st
 ### Stage 5 browser consent and Stage 6 preparation
 
 Added reload/revocation browser assertions and legal launch gate document. Stage 6 architecture proposal documents versioned approved snapshots, deny-by-default rules, inactive import and rollback. No provisioning, deployment or production writes. Stage 4 locator-fix TypeScript and lineage/dry-run CI passed; browser screenshots and latest Stage 5 CI remain pending.
+
+### Stage 6 local implementation checkpoint
+
+Separate stage6-firebase-local branch: proposed rules and demo-project emulator configuration (production rules unchanged), anonymous/authenticated boundary tests, offline import and rollback planner and unit tests, local-only CI. Planner cannot activate or write production. Full normalized schema and source approval verification remain gates; no production eligible records. Stage 4/5 browser QA remains open. No OEM checks or deployment.
