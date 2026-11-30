@@ -421,3 +421,7 @@ Verified follow-up: populated cross-browser baseline run 46401170819 passed; art
 ### Verified enhanced local QA — 2026-11-30
 
 Run 46401495323 completed successfully, including populated cross-browser tests, accessible control/focus and offline interaction assertions. Artifact 15370335872 retrieved; ZIP verified to contain six PNGs (Chromium, Firefox, WebKit at 390 and 1280 px). Implemented local smoke suite passes. Full accessibility conformance, live API failure handling, approved production data, legal/operator approval, actual snapshot integrity and atomic rollback, infrastructure approval and owner acceptance remain open. NO GO for production. No OEM checks, production writes, main merge or deployment.
+
+### Local catalogue integration checkpoint
+
+Injected read-only Firestore repository, bounded timeout/retry, active pointer consistency check, canonical snapshot checksum and emulator-only transactional rollback pointer implemented. Demo emulator tests cover empty/populated reads, transient and permanent errors, timeout, checksum rejection and stale rollback. CI pending. UI wiring and full schema validation remain open; rollback assumes immutable target snapshot. No production writes or deployment.
