@@ -497,3 +497,7 @@ Extended candidate reproducibility validator and CI added; execution pending. Ne
 ### India variant licence review
 
 Extended candidates CI 46408894216 passed. Auto+ public five-row sample declares Apache-2.0, but field source URLs absent from viewer and file tree inaccessible in this review. MotorKhoj privacy policy does not grant catalogue redistribution; source register retrieval failed. Apex licence expressly restricts customer-facing embedding and redistribution absent enterprise unlock; India-specific coverage not established. Research registry records review URLs and holds. Zero eligible records retrieved or approved; no production changes.
+
+### Government variant source review
+
+Auto+ public metadata web retrieval inaccessible. BEE and FAME regulatory context, VAHAN registration filters and OGD catalogue reviewed; no eligible model-level specifications retrieved. Source review JSON, unsent permission drafts and structural validator added. Validator execution pending. Zero approved records or production writes.
