@@ -387,3 +387,7 @@ Added isolated Chromium smoke workflow on stage4-website with Expo export, local
 ## Stage 5 parallel development checkpoint
 
 Draft privacy, terms, source attribution and monetization notices; session-only opt-in controls and reset; deny-by-default provider gate; CI assertions added on stage5-privacy. Stage 4 browser QA remains open. Operator identity, legal review, persistent consent, actual provider integration and backend deletion remain launch gates. No deployment or OEM checks.
+
+### Persistent consent checkpoint
+
+Versioned browser-local consent storage, fail-closed decoding, revocation and storage failure feedback implemented. Draft privacy notice updated; persistence and malformed-storage tests added. Prior Stage 5 CI passed (46399300599). New CI and browser validation pending. Operator identity, legal review, backend rights requests and provider approval remain launch gates. No deployment.
