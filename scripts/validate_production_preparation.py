@@ -16,7 +16,7 @@ assert all(r['publication_status']=='quarantined' for r in dry['records'])
 assert all(f['value'] is None and f['status']=='not_available' for r in dry['records'] for f in r['fields'].values())
 assert sum(len(r['fields']) for r in dry['records'])==report['unknownFields']
 with (root/'data/source-registry.csv').open(encoding='utf-8-sig') as f:
- approved=[r for r in csv.DictReader(f) if r.get('factual_use_review','').strip().lower()=='approved']
+ approved=[r for r in csv.DictReader(f) if (r.get('factual_use_review') or '').strip().lower()=='approved']
 assert not approved, 'Source approvals changed: explicit review required'
 d=json.loads(candidate.read_text())
 assert all(not d[k] for k in ('brands','models','variants','specifications','prices','safetyRatings'))
