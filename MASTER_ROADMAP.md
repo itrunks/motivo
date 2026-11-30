@@ -473,3 +473,7 @@ Pinned VehiclesDB v2026.11.16 actual JSON retrieved (16442 models); exact car id
 ### Combined identity mapping
 
 251 inventory rows reconciled: 57 both, 22 Wikidata only, 52 VehiclesDB only, 120 neither; 131 unique matches. Cross-source entity equivalence not independently verified. Collision report: {"wikidata":[],"vehiclesdb":[]}. India fields null, all quarantined. Reproducible offline validator and CI added; execution pending. No production changes.
+
+### Normalization candidate checkpoint
+
+Combined CI 46406674494 passed. All 120 unmatched rows analyzed against pinned VehiclesDB; candidate counts {"unmatched":112,"candidate":8}. Alias hypothesis is not verified equivalence; no promotion, exact coverage remains 131/251. Candidate report stored; independent candidate CI pending. No production changes.
