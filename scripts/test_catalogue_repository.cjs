@@ -3,6 +3,7 @@ const {initializeTestEnvironment}=require('@firebase/rules-unit-testing');
 const {doc,setDoc,getDoc}=require('firebase/firestore');
 const {loadCatalogue,retryRead,validateVehicle}=require('../.local-test/data/catalogueRepository.js');
 const {checksum,rollbackLocal}=require('./snapshot_local.cjs');
+const {publishLocal}=require('./publisher_local.cjs');
 const fs=require('node:fs');
 (async()=>{
  let attempts=0;
@@ -18,6 +19,7 @@ const fs=require('node:fs');
  assert.throws(()=>validateVehicle({...row,priorityScores:{Safety:101}},row.id));
  assert.throws(()=>validateVehicle({...row,features:{ABS:'yes'}},row.id));
  const old={...row,name:'Previous'};
+ await env.withSecurityRulesDisabled(async c=>{const db=c.firestore();await publishLocal(db,'sealed-test',[row]);await assert.rejects(publishLocal(db,'sealed-test',[old]),/already exists/);assert.deepEqual((await getDoc(doc(db,'catalogueVersions/sealed-test/vehicles/qa-only'))).data(),row);});
  const reader=env.unauthenticatedContext().firestore();
  assert.deepEqual(await loadCatalogue(reader),[]);
  await env.withSecurityRulesDisabled(async c=>{
