@@ -1,0 +1,2018 @@
+{
+  "records": [
+    {
+      "brand": "Maruti Suzuki",
+      "model": "Alto K10",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "Maruti Suzuki",
+      "model": "Celerio",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "Maruti Suzuki",
+      "model": "Eeco",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "Maruti Suzuki",
+      "model": "Ertiga",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "Maruti Suzuki",
+      "model": "S-Presso",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "Maruti Suzuki",
+      "model": "Swift",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "Maruti Suzuki",
+      "model": "Victoris",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "Maruti Suzuki",
+      "model": "Wagon R",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "Maruti Suzuki",
+      "model": "Dzire",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "Maruti Suzuki",
+      "model": "Brezza",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "Maruti Suzuki",
+      "model": "Baleno",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "Maruti Suzuki",
+      "model": "Grand Vitara",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "Maruti Suzuki",
+      "model": "Fronx",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "Maruti Suzuki",
+      "model": "Jimny",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "Maruti Suzuki",
+      "model": "XL6",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "Maruti Suzuki",
+      "model": "Invicto",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "Maruti Suzuki",
+      "model": "eVitara",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "Hyundai",
+      "model": "Verna",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "Hyundai",
+      "model": "Aura",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "Hyundai",
+      "model": "Venue",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "Hyundai",
+      "model": "Venue N Line",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "Hyundai",
+      "model": "Creta",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "Hyundai",
+      "model": "Creta N Line",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "Hyundai",
+      "model": "Exter",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "Hyundai",
+      "model": "Alcazar",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "Hyundai",
+      "model": "Grand i10 NIOS",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "Hyundai",
+      "model": "i20",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "Hyundai",
+      "model": "i20 N Line",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "Hyundai",
+      "model": "IONIQ 5",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "Hyundai",
+      "model": "Creta Electric",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "Hyundai",
+      "model": "BAYON",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "Mahindra",
+      "model": "XUV 3XO",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "Mahindra",
+      "model": "Thar",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "Mahindra",
+      "model": "Scorpio-N",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "Mahindra",
+      "model": "XUV 7XO",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "Mahindra",
+      "model": "Thar ROXX",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "Mahindra",
+      "model": "Scorpio Classic",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "Mahindra",
+      "model": "Bolero Neo",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "Mahindra",
+      "model": "Bolero",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "Mahindra",
+      "model": "XUV400",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "Mahindra",
+      "model": "BE 6",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "Mahindra",
+      "model": "XEV 9e",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "Kia",
+      "model": "Sonet",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "Kia",
+      "model": "Syros",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "Kia",
+      "model": "Seltos",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "Kia",
+      "model": "Carens",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "Kia",
+      "model": "Carens Clavis",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "Kia",
+      "model": "Carnival",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "Kia",
+      "model": "Carens Clavis EV",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "Kia",
+      "model": "EV6",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "Kia",
+      "model": "EV9",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "Toyota",
+      "model": "Glanza",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "Toyota",
+      "model": "Urban Cruiser Taisor",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "Toyota",
+      "model": "Rumion",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "Toyota",
+      "model": "Urban Cruiser Hyryder",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "Toyota",
+      "model": "Innova Crysta",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "Toyota",
+      "model": "Innova Hycross",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "Toyota",
+      "model": "Hilux",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "Toyota",
+      "model": "Fortuner",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "Toyota",
+      "model": "Legender",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "Toyota",
+      "model": "Camry",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "Toyota",
+      "model": "Vellfire",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "Toyota",
+      "model": "Land Cruiser 300",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "MG Motor",
+      "model": "Comet EV",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "MG Motor",
+      "model": "Windsor EV",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "MG Motor",
+      "model": "ZS EV",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "MG Motor",
+      "model": "Hector",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "MG Motor",
+      "model": "Astor",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "Tata Motors",
+      "model": "Sierra",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "Tata Motors",
+      "model": "Sierra.ev",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "Tata Motors",
+      "model": "Harrier",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "Tata Motors",
+      "model": "Harrier.ev",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "Tata Motors",
+      "model": "Safari",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "Tata Motors",
+      "model": "Nexon",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "Tata Motors",
+      "model": "Nexon.ev",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "Tata Motors",
+      "model": "Punch",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "Tata Motors",
+      "model": "Punch.ev",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "Tata Motors",
+      "model": "Altroz",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "Tata Motors",
+      "model": "Tiago",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "Tata Motors",
+      "model": "Tiago.ev",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "Tata Motors",
+      "model": "Curvv",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "Tata Motors",
+      "model": "Curvv.ev",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "Tata Motors",
+      "model": "Tigor",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "Tata Motors",
+      "model": "Tigor.ev",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "MINI",
+      "model": "Cooper",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "MINI",
+      "model": "Cooper Convertible",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "MINI",
+      "model": "Countryman C",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "MINI",
+      "model": "Countryman Electric",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "MINI",
+      "model": "John Cooper Works Countryman ALL4",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "Force Motors",
+      "model": "Gurkha",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "Tesla",
+      "model": "Model Y",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "VinFast",
+      "model": "VF 6",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "VinFast",
+      "model": "VF 7",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "VinFast",
+      "model": "VF MPV 7",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "Audi",
+      "model": "Q3",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "Audi",
+      "model": "Q5",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "Audi",
+      "model": "Q7",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "Audi",
+      "model": "Q8",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "Audi",
+      "model": "A4",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "Audi",
+      "model": "A6",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "Audi",
+      "model": "Q3 Sportback",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "Audi",
+      "model": "SQ8",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "Audi",
+      "model": "RS Q8 Performance",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "BMW",
+      "model": "2 Series Gran Coupe",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "BMW",
+      "model": "3 Series Long Wheelbase",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "BMW",
+      "model": "5 Series Long Wheelbase",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "BMW",
+      "model": "7 Series",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "BMW",
+      "model": "M340i",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "BMW",
+      "model": "X1",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "BMW",
+      "model": "X1 Long Wheelbase",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "BMW",
+      "model": "X3",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "BMW",
+      "model": "X5",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "BMW",
+      "model": "X6 M60i",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "BMW",
+      "model": "X7",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "BMW",
+      "model": "i4",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "BMW",
+      "model": "i5",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "BMW",
+      "model": "i5 Long Wheelbase",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "BMW",
+      "model": "i7",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "BMW",
+      "model": "iX",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "BMW",
+      "model": "iX1 Long Wheelbase",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "BMW",
+      "model": "M2",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "BMW",
+      "model": "M4 Competition",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "BMW",
+      "model": "M5",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "BMW",
+      "model": "M440i Convertible",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "BMW",
+      "model": "XM",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "BYD",
+      "model": "ATTO 3",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "BYD",
+      "model": "eMAX 7",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "BYD",
+      "model": "SEAL",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "BYD",
+      "model": "SEALION 7",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "Citroën",
+      "model": "AircrossX",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "Citroën",
+      "model": "ë-C3X",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "Citroën",
+      "model": "C5 Aircross",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "Citroën",
+      "model": "C3X",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "Citroën",
+      "model": "BasaltX",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "Honda",
+      "model": "New City",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "Honda",
+      "model": "New Amaze",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "Honda",
+      "model": "Amaze - 2nd Gen",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "Honda",
+      "model": "All New ZR-V",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "Honda",
+      "model": "New Elevate",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "Jeep",
+      "model": "Compass",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "Jeep",
+      "model": "Meridian",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "Jeep",
+      "model": "Wrangler",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "Jeep",
+      "model": "Grand Cherokee",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "Lamborghini",
+      "model": "Urus SE",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "Lamborghini",
+      "model": "Temerario",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "Lamborghini",
+      "model": "Revuelto",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "Land Rover",
+      "model": "Range Rover",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "Land Rover",
+      "model": "Range Rover Sport",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "Land Rover",
+      "model": "Range Rover Velar",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "Land Rover",
+      "model": "Range Rover Evoque",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "Land Rover",
+      "model": "Defender",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "Land Rover",
+      "model": "Discovery",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "Land Rover",
+      "model": "Discovery Sport",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "Lexus",
+      "model": "ES",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "Lexus",
+      "model": "NX",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "Lexus",
+      "model": "RX",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "Lexus",
+      "model": "LX",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "Lexus",
+      "model": "LM",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "Maserati",
+      "model": "Grecale",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "Maserati",
+      "model": "Grecale Folgore",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "Maserati",
+      "model": "GranTurismo",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "Maserati",
+      "model": "GranCabrio",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "Maserati",
+      "model": "MCPURA",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "Maserati",
+      "model": "MCPURA Cielo",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "Maserati",
+      "model": "GT2 Stradale",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "Aston Martin",
+      "model": "Vantage",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "Aston Martin",
+      "model": "DB12",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "Aston Martin",
+      "model": "DBX",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "Aston Martin",
+      "model": "Vanquish",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "Bentley",
+      "model": "Bentayga",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "Bentley",
+      "model": "Bentayga Extended Wheelbase",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "Bentley",
+      "model": "Continental GT",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "Bentley",
+      "model": "Continental GT Convertible",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "Bentley",
+      "model": "Flying Spur",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "Ferrari",
+      "model": "Amalfi",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "Ferrari",
+      "model": "Amalfi Spider",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "Ferrari",
+      "model": "296 GTB",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "Ferrari",
+      "model": "849 Testarossa",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "Ferrari",
+      "model": "12Cilindri Coupe",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "Ferrari",
+      "model": "12Cilindri Spider",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "Ferrari",
+      "model": "Purosangue",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "McLaren",
+      "model": "Artura",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "McLaren",
+      "model": "GTS",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "McLaren",
+      "model": "750S",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "Mercedes-Benz",
+      "model": "CLA",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "Mercedes-Benz",
+      "model": "C-Class",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "Mercedes-Benz",
+      "model": "E-Class Sedan Long",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "Mercedes-Benz",
+      "model": "S-Class",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "Mercedes-Benz",
+      "model": "Mercedes-Maybach S-Class",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "Mercedes-Benz",
+      "model": "E-Class Sedan",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "Mercedes-Benz",
+      "model": "EQS",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "Mercedes-Benz",
+      "model": "Mercedes-Maybach EQS SUV",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "Mercedes-Benz",
+      "model": "GLA",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "Mercedes-Benz",
+      "model": "GLC",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "Mercedes-Benz",
+      "model": "GLE",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "Mercedes-Benz",
+      "model": "GLS",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "Mercedes-Benz",
+      "model": "Mercedes-Maybach GLS",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "Mercedes-Benz",
+      "model": "G-Class",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "Mercedes-Benz",
+      "model": "GLC Coupé",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "Mercedes-Benz",
+      "model": "GLE Coupé",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "Mercedes-Benz",
+      "model": "CLE Cabriolet",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "Mercedes-Benz",
+      "model": "Mercedes-Maybach SL Monogram Series",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "Mercedes-Benz",
+      "model": "V-Class",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "Mercedes-Benz",
+      "model": "A-Class Hatchback",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "Mercedes-Benz",
+      "model": "CLE Coupé",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "Mercedes-Benz",
+      "model": "Mercedes-AMG GT Coupé",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "Mercedes-Benz",
+      "model": "GLC Electric",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "Mercedes-Benz",
+      "model": "EQS SUV",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "Nissan",
+      "model": "Tekton",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "Nissan",
+      "model": "Gravite",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "Nissan",
+      "model": "Magnite",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "Porsche",
+      "model": "911",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "Porsche",
+      "model": "Taycan",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "Porsche",
+      "model": "Panamera",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "Porsche",
+      "model": "Macan",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "Porsche",
+      "model": "Cayenne",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "Renault",
+      "model": "Duster",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "Renault",
+      "model": "Triber",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "Renault",
+      "model": "Kiger",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "Renault",
+      "model": "Kwid",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "Rolls-Royce",
+      "model": "Ghost",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "Rolls-Royce",
+      "model": "Phantom",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "Rolls-Royce",
+      "model": "Cullinan",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "Rolls-Royce",
+      "model": "Spectre",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "Škoda",
+      "model": "Kylaq",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "Škoda",
+      "model": "Slavia",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "Škoda",
+      "model": "Kushaq",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "Škoda",
+      "model": "Kodiaq",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "Škoda",
+      "model": "Octavia RS",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "Škoda",
+      "model": "Superb",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "Volkswagen",
+      "model": "Taigun",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "Volkswagen",
+      "model": "Tayron",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "Volkswagen",
+      "model": "Virtus",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "Volkswagen",
+      "model": "Golf GTI",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "Volvo Cars",
+      "model": "XC90",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "Volvo Cars",
+      "model": "XC60",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "Volvo Cars",
+      "model": "EC40",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "Volvo Cars",
+      "model": "EX30",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "Volvo Cars",
+      "model": "EX90",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "Isuzu",
+      "model": "mu-X",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "MG Motor",
+      "model": "Hector Tomahawk EV",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "MG Motor",
+      "model": "Hector Tomahawk PHEV",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "MG Motor",
+      "model": "Majestor",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "MG Motor",
+      "model": "Cyberster",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "MG Motor",
+      "model": "M9",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "Toyota",
+      "model": "Urban Cruiser Ebella",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "Mahindra",
+      "model": "XUV 3XO EV",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "Mahindra",
+      "model": "XEV 9S",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "Lotus",
+      "model": "Eletre",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "Lotus",
+      "model": "Emeya",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    },
+    {
+      "brand": "Lotus",
+      "model": "Emira",
+      "status": "not_processed",
+      "reason": "Execution environment DNS lookup for Wikidata failed; no entity response",
+      "india_availability": "not_available",
+      "publication_status": "quarantined"
+    }
+  ],
+  "matched": 0,
+  "processed": 0,
+  "ogd": {
+    "url": "https://data.gov.in/catalogs/",
+    "finding": "Vehicle Statistics Report 2026 lists office/month/category registrations, not model-level product specifications; no suitable model dataset established"
+  }
+}
