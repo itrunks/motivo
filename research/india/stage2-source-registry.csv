@@ -47,3 +47,8 @@ source_id,publisher,source_url,market_scope,commercial_reuse_allowed,redistribut
 "stage2_kia_current_catalogue","Kia","https://www.kia.com/in/home.html","India indexed","pending","pending","pending","2026-11-30"
 "stage2_toyota_current_catalogue","Toyota","https://www.toyotabharat.com/","India indexed","pending","pending","pending","2026-11-30"
 "stage2_mg_current_catalogue","MG Motor","https://www.mgmotor.co.in/","India indexed","pending","pending","pending","2026-11-30"
+"stage2_final_tata_ice","Tata Motors","https://dealer-locator.cars.tatamotors.com/tata-motors-cars-showroom-kaveri-garage-piratiyur-car-dealer-piratiyur-tiruchirappalli-77044/Home","India","pending","pending","pending","2026-11-30"
+"stage2_final_tata_ev","Tata Motors","https://ev.tatamotors.com/product-compare.html","India","pending","pending","pending","2026-11-30"
+"stage2_final_mahindra_suv","Mahindra","https://auto.mahindra.com/suv","India","pending","pending","pending","2026-11-30"
+"stage2_final_mahindra_electric","Mahindra","https://www.mahindra.com/news-room/press-release/en/mahindra-xev-9s-becomes-indias-safest-7-seater-suv-first-7-seater-ev-to-achieve-a-5-star-bharat-ncap-rating","India","pending","pending","pending","2026-11-30"
+"stage2_final_ferrari-residual_ferrari","Ferrari","https://www.ferrari.com/en-IN","India candidate","pending","pending","retrieval_unconfirmed","2026-11-30"
