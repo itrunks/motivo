@@ -429,3 +429,7 @@ Injected read-only Firestore repository, bounded timeout/retry, active pointer c
 ### Local UI integration checkpoint
 
 Baseline repository/emulator CI 46402619447 passed. Opt-in loopback web loader and loading/error/retry states added; strict vehicle field validation and sealed rollback manifest checks added. Browser regression and emulator CI pending. Browser regression uses isolated static fixtures, not live emulator UI; dedicated browser/emulator integration still needed. Sealed manifest is not enforcement against privileged writers. No production deployment.
+
+### Browser emulator checkpoint
+
+CI 46403046987 and 46403047153 passed; static regression artifact 15371131924 retrieved. Local refresh and real browser/emulator tests for empty, populated, invalid pointer, retry and rollback refresh added; CI pending. Server immutability architecture documented, not deployed. Loading-state timing assertion remains pending. No OEM checks or production writes.
