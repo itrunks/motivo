@@ -8,6 +8,7 @@ async function rollbackLocal(db,expected,target){
  const rows=(await getDocs(collection(db,'catalogueVersions',target.version,'vehicles'))).docs.map(d=>{const r=d.data();if(r.id!==d.id||r.dataStatus!=='approved')throw Error('Invalid snapshot row');return r;});
  if(!rows.length||rows.length!==target.count||checksum(rows)!==target.checksum)throw Error('Snapshot integrity mismatch');
  const pointer=doc(db,'publicConfig/catalogue');
- await runTransaction(db,async tx=>{const current=(await tx.get(pointer)).data();if(current?.activeVersion!==expected.version||current?.revision!==expected.revision)throw Error('Stale active pointer');tx.set(pointer,{activeVersion:target.version,revision:expected.revision+1,count:target.count,checksum:target.checksum});});
+ const manifest=doc(db,'catalogueVersions',target.version);
+ await runTransaction(db,async tx=>{const current=(await tx.get(pointer)).data();const sealed=(await tx.get(manifest)).data();if(sealed?.sealed!==true||sealed.checksum!==target.checksum||sealed.count!==target.count)throw Error('Unsealed or changed snapshot manifest');if(current?.activeVersion!==expected.version||current?.revision!==expected.revision)throw Error('Stale active pointer');tx.set(pointer,{activeVersion:target.version,revision:expected.revision+1,count:target.count,checksum:target.checksum});});
 }
 module.exports={checksum,rollbackLocal};
