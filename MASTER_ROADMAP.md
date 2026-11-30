@@ -11,7 +11,7 @@ Owner direction (2026-11-28): full India passenger-car catalogue before public l
 | 1 | Current OEM brand/model/exact variant inventory reconciled | Deferred (owner scope change) |
 | 2 | All audits resolved; unknown fields explicitly documented | Deferred (no further OEM checks) |
 | 3 | Source approvals, normalized production catalogue, validation | In progress |
-| 4 | Website search, filters, recommendations, comparison and local QA | Pending |
+| 4 | Website search, filters, recommendations, comparison and local QA | Ready for development only; publication gated |
 | 5 | Ads code disabled by default, privacy, terms, consent, hosting eligibility | Pending |
 | 6 | Firebase import, API, rules, backup and rollback | On hold |
 | 7 | End-to-end QA and owner acceptance; zero release blockers | Pending |
@@ -367,3 +367,7 @@ All four CI workflows passed at ce0b33d. Wikidata structured data CC0 verified; 
 
 ## Wikidata ingestion checkpoint
 Bounded cached Action API adapter implemented. Live execution environment DNS resolution failed; zero new matched identities, 251 queued, no availability inferred. OGD catalogue search found aggregate vehicle registration reports, not suitable model-level evidence. Adapter execution and tests pending. No Firebase writes.
+
+## Stage 3 research integration checkpoint — 2026-11-30
+
+Workflow run 46361863460, artifact 15351186940: 251 normalized research identities, 79 matched, 10 ambiguous, 162 unmatched. Integrated global Wikidata identity references in dry-run catalogue (commit 54376614e2b8e0867508eb1304a1d8051dc3729c). All 251 remain quarantined; zero production approvals or writes. Existing alternative-source policy permits Wikidata structured identity references only; other sources remain restricted or unverified. No further OEM checks. Stage 4 development may proceed against safe local data contracts and unknown-value states, without public promotion. Stage 3 production gate remains open.
