@@ -1,0 +1,4491 @@
+{
+  "counts": {
+    "neither": 120,
+    "wikidataOnly": 22,
+    "vehiclesdbOnly": 52,
+    "both": 57,
+    "ambiguousWikidata": 10
+  },
+  "uniqueMatched": 131,
+  "collisions": {
+    "wikidata": [],
+    "vehiclesdb": []
+  },
+  "rows": [
+    {
+      "id": "maruti_suzuki:alto k10",
+      "brand": "Maruti Suzuki",
+      "model": "Alto K10",
+      "group": "neither",
+      "wikidataStatus": "unmatched",
+      "wikidataIds": [],
+      "vehiclesdbStatus": "unmatched",
+      "vehiclesdbMatches": [],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "maruti_suzuki:celerio",
+      "brand": "Maruti Suzuki",
+      "model": "Celerio",
+      "group": "neither",
+      "wikidataStatus": "unmatched",
+      "wikidataIds": [],
+      "vehiclesdbStatus": "unmatched",
+      "vehiclesdbMatches": [],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "maruti_suzuki:eeco",
+      "brand": "Maruti Suzuki",
+      "model": "Eeco",
+      "group": "neither",
+      "wikidataStatus": "unmatched",
+      "wikidataIds": [],
+      "vehiclesdbStatus": "unmatched",
+      "vehiclesdbMatches": [],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "maruti_suzuki:ertiga",
+      "brand": "Maruti Suzuki",
+      "model": "Ertiga",
+      "group": "neither",
+      "wikidataStatus": "unmatched",
+      "wikidataIds": [],
+      "vehiclesdbStatus": "unmatched",
+      "vehiclesdbMatches": [],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "maruti_suzuki:s-presso",
+      "brand": "Maruti Suzuki",
+      "model": "S-Presso",
+      "group": "neither",
+      "wikidataStatus": "unmatched",
+      "wikidataIds": [],
+      "vehiclesdbStatus": "unmatched",
+      "vehiclesdbMatches": [],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "maruti_suzuki:swift",
+      "brand": "Maruti Suzuki",
+      "model": "Swift",
+      "group": "neither",
+      "wikidataStatus": "unmatched",
+      "wikidataIds": [],
+      "vehiclesdbStatus": "unmatched",
+      "vehiclesdbMatches": [],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "maruti_suzuki:victoris",
+      "brand": "Maruti Suzuki",
+      "model": "Victoris",
+      "group": "neither",
+      "wikidataStatus": "unmatched",
+      "wikidataIds": [],
+      "vehiclesdbStatus": "unmatched",
+      "vehiclesdbMatches": [],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "maruti_suzuki:wagon r",
+      "brand": "Maruti Suzuki",
+      "model": "Wagon R",
+      "group": "wikidataOnly",
+      "wikidataStatus": "matched",
+      "wikidataIds": [
+        "Q87705301"
+      ],
+      "vehiclesdbStatus": "unmatched",
+      "vehiclesdbMatches": [],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "maruti_suzuki:dzire",
+      "brand": "Maruti Suzuki",
+      "model": "Dzire",
+      "group": "wikidataOnly",
+      "wikidataStatus": "matched",
+      "wikidataIds": [
+        "Q30640335"
+      ],
+      "vehiclesdbStatus": "unmatched",
+      "vehiclesdbMatches": [],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "maruti_suzuki:brezza",
+      "brand": "Maruti Suzuki",
+      "model": "Brezza",
+      "group": "neither",
+      "wikidataStatus": "unmatched",
+      "wikidataIds": [],
+      "vehiclesdbStatus": "unmatched",
+      "vehiclesdbMatches": [],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "maruti_suzuki:baleno",
+      "brand": "Maruti Suzuki",
+      "model": "Baleno",
+      "group": "neither",
+      "wikidataStatus": "unmatched",
+      "wikidataIds": [],
+      "vehiclesdbStatus": "unmatched",
+      "vehiclesdbMatches": [],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "maruti_suzuki:grand vitara",
+      "brand": "Maruti Suzuki",
+      "model": "Grand Vitara",
+      "group": "neither",
+      "wikidataStatus": "unmatched",
+      "wikidataIds": [],
+      "vehiclesdbStatus": "unmatched",
+      "vehiclesdbMatches": [],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "maruti_suzuki:fronx",
+      "brand": "Maruti Suzuki",
+      "model": "Fronx",
+      "group": "neither",
+      "wikidataStatus": "unmatched",
+      "wikidataIds": [],
+      "vehiclesdbStatus": "unmatched",
+      "vehiclesdbMatches": [],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "maruti_suzuki:jimny",
+      "brand": "Maruti Suzuki",
+      "model": "Jimny",
+      "group": "neither",
+      "wikidataStatus": "unmatched",
+      "wikidataIds": [],
+      "vehiclesdbStatus": "unmatched",
+      "vehiclesdbMatches": [],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "maruti_suzuki:xl6",
+      "brand": "Maruti Suzuki",
+      "model": "XL6",
+      "group": "neither",
+      "wikidataStatus": "unmatched",
+      "wikidataIds": [],
+      "vehiclesdbStatus": "unmatched",
+      "vehiclesdbMatches": [],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "maruti_suzuki:invicto",
+      "brand": "Maruti Suzuki",
+      "model": "Invicto",
+      "group": "neither",
+      "wikidataStatus": "unmatched",
+      "wikidataIds": [],
+      "vehiclesdbStatus": "unmatched",
+      "vehiclesdbMatches": [],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "maruti_suzuki:evitara",
+      "brand": "Maruti Suzuki",
+      "model": "eVitara",
+      "group": "neither",
+      "wikidataStatus": "unmatched",
+      "wikidataIds": [],
+      "vehiclesdbStatus": "unmatched",
+      "vehiclesdbMatches": [],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "hyundai:verna",
+      "brand": "Hyundai",
+      "model": "Verna",
+      "group": "neither",
+      "wikidataStatus": "unmatched",
+      "wikidataIds": [],
+      "vehiclesdbStatus": "unmatched",
+      "vehiclesdbMatches": [],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "hyundai:aura",
+      "brand": "Hyundai",
+      "model": "Aura",
+      "group": "neither",
+      "wikidataStatus": "unmatched",
+      "wikidataIds": [],
+      "vehiclesdbStatus": "unmatched",
+      "vehiclesdbMatches": [],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "hyundai:venue",
+      "brand": "Hyundai",
+      "model": "Venue",
+      "group": "vehiclesdbOnly",
+      "wikidataStatus": "unmatched",
+      "wikidataIds": [],
+      "vehiclesdbStatus": "matched",
+      "vehiclesdbMatches": [
+        {
+          "makeId": "hyundai",
+          "modelId": "venue",
+          "make": "Hyundai",
+          "model": "Venue"
+        }
+      ],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "hyundai:venue n line",
+      "brand": "Hyundai",
+      "model": "Venue N Line",
+      "group": "neither",
+      "wikidataStatus": "unmatched",
+      "wikidataIds": [],
+      "vehiclesdbStatus": "unmatched",
+      "vehiclesdbMatches": [],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "hyundai:creta",
+      "brand": "Hyundai",
+      "model": "Creta",
+      "group": "vehiclesdbOnly",
+      "wikidataStatus": "unmatched",
+      "wikidataIds": [],
+      "vehiclesdbStatus": "matched",
+      "vehiclesdbMatches": [
+        {
+          "makeId": "hyundai",
+          "modelId": "creta",
+          "make": "Hyundai",
+          "model": "Creta"
+        }
+      ],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "hyundai:creta n line",
+      "brand": "Hyundai",
+      "model": "Creta N Line",
+      "group": "neither",
+      "wikidataStatus": "unmatched",
+      "wikidataIds": [],
+      "vehiclesdbStatus": "unmatched",
+      "vehiclesdbMatches": [],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "hyundai:exter",
+      "brand": "Hyundai",
+      "model": "Exter",
+      "group": "neither",
+      "wikidataStatus": "unmatched",
+      "wikidataIds": [],
+      "vehiclesdbStatus": "unmatched",
+      "vehiclesdbMatches": [],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "hyundai:alcazar",
+      "brand": "Hyundai",
+      "model": "Alcazar",
+      "group": "neither",
+      "wikidataStatus": "unmatched",
+      "wikidataIds": [],
+      "vehiclesdbStatus": "unmatched",
+      "vehiclesdbMatches": [],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "hyundai:grand i10 nios",
+      "brand": "Hyundai",
+      "model": "Grand i10 NIOS",
+      "group": "neither",
+      "wikidataStatus": "unmatched",
+      "wikidataIds": [],
+      "vehiclesdbStatus": "unmatched",
+      "vehiclesdbMatches": [],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "hyundai:i20",
+      "brand": "Hyundai",
+      "model": "i20",
+      "group": "vehiclesdbOnly",
+      "wikidataStatus": "unmatched",
+      "wikidataIds": [],
+      "vehiclesdbStatus": "matched",
+      "vehiclesdbMatches": [
+        {
+          "makeId": "hyundai",
+          "modelId": "i20",
+          "make": "Hyundai",
+          "model": "i20"
+        }
+      ],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "hyundai:i20 n line",
+      "brand": "Hyundai",
+      "model": "i20 N Line",
+      "group": "neither",
+      "wikidataStatus": "unmatched",
+      "wikidataIds": [],
+      "vehiclesdbStatus": "unmatched",
+      "vehiclesdbMatches": [],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "hyundai:ioniq 5",
+      "brand": "Hyundai",
+      "model": "IONIQ 5",
+      "group": "vehiclesdbOnly",
+      "wikidataStatus": "unmatched",
+      "wikidataIds": [],
+      "vehiclesdbStatus": "matched",
+      "vehiclesdbMatches": [
+        {
+          "makeId": "hyundai",
+          "modelId": "ioniq-5",
+          "make": "Hyundai",
+          "model": "Ioniq 5"
+        }
+      ],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "hyundai:creta electric",
+      "brand": "Hyundai",
+      "model": "Creta Electric",
+      "group": "neither",
+      "wikidataStatus": "unmatched",
+      "wikidataIds": [],
+      "vehiclesdbStatus": "unmatched",
+      "vehiclesdbMatches": [],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "hyundai:bayon",
+      "brand": "Hyundai",
+      "model": "BAYON",
+      "group": "vehiclesdbOnly",
+      "wikidataStatus": "unmatched",
+      "wikidataIds": [],
+      "vehiclesdbStatus": "matched",
+      "vehiclesdbMatches": [
+        {
+          "makeId": "hyundai",
+          "modelId": "bayon",
+          "make": "Hyundai",
+          "model": "Bayon"
+        }
+      ],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "mahindra:xuv 3xo",
+      "brand": "Mahindra",
+      "model": "XUV 3XO",
+      "group": "neither",
+      "wikidataStatus": "unmatched",
+      "wikidataIds": [],
+      "vehiclesdbStatus": "unmatched",
+      "vehiclesdbMatches": [],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "mahindra:thar",
+      "brand": "Mahindra",
+      "model": "Thar",
+      "group": "wikidataOnly",
+      "wikidataStatus": "matched",
+      "wikidataIds": [
+        "Q962700"
+      ],
+      "vehiclesdbStatus": "unmatched",
+      "vehiclesdbMatches": [],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "mahindra:scorpio-n",
+      "brand": "Mahindra",
+      "model": "Scorpio-N",
+      "group": "vehiclesdbOnly",
+      "wikidataStatus": "unmatched",
+      "wikidataIds": [],
+      "vehiclesdbStatus": "matched",
+      "vehiclesdbMatches": [
+        {
+          "makeId": "mahindra",
+          "modelId": "scorpio-n",
+          "make": "Mahindra",
+          "model": "Scorpio-N"
+        }
+      ],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "mahindra:xuv 7xo",
+      "brand": "Mahindra",
+      "model": "XUV 7XO",
+      "group": "neither",
+      "wikidataStatus": "unmatched",
+      "wikidataIds": [],
+      "vehiclesdbStatus": "unmatched",
+      "vehiclesdbMatches": [],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "mahindra:thar roxx",
+      "brand": "Mahindra",
+      "model": "Thar ROXX",
+      "group": "neither",
+      "wikidataStatus": "unmatched",
+      "wikidataIds": [],
+      "vehiclesdbStatus": "unmatched",
+      "vehiclesdbMatches": [],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "mahindra:scorpio classic",
+      "brand": "Mahindra",
+      "model": "Scorpio Classic",
+      "group": "neither",
+      "wikidataStatus": "unmatched",
+      "wikidataIds": [],
+      "vehiclesdbStatus": "unmatched",
+      "vehiclesdbMatches": [],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "mahindra:bolero neo",
+      "brand": "Mahindra",
+      "model": "Bolero Neo",
+      "group": "neither",
+      "wikidataStatus": "unmatched",
+      "wikidataIds": [],
+      "vehiclesdbStatus": "unmatched",
+      "vehiclesdbMatches": [],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "mahindra:bolero",
+      "brand": "Mahindra",
+      "model": "Bolero",
+      "group": "wikidataOnly",
+      "wikidataStatus": "matched",
+      "wikidataIds": [
+        "Q17050002"
+      ],
+      "vehiclesdbStatus": "unmatched",
+      "vehiclesdbMatches": [],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "mahindra:xuv400",
+      "brand": "Mahindra",
+      "model": "XUV400",
+      "group": "neither",
+      "wikidataStatus": "unmatched",
+      "wikidataIds": [],
+      "vehiclesdbStatus": "unmatched",
+      "vehiclesdbMatches": [],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "mahindra:be 6",
+      "brand": "Mahindra",
+      "model": "BE 6",
+      "group": "wikidataOnly",
+      "wikidataStatus": "matched",
+      "wikidataIds": [
+        "Q134780679"
+      ],
+      "vehiclesdbStatus": "unmatched",
+      "vehiclesdbMatches": [],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "mahindra:xev 9e",
+      "brand": "Mahindra",
+      "model": "XEV 9e",
+      "group": "neither",
+      "wikidataStatus": "unmatched",
+      "wikidataIds": [],
+      "vehiclesdbStatus": "unmatched",
+      "vehiclesdbMatches": [],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "kia:sonet",
+      "brand": "Kia",
+      "model": "Sonet",
+      "group": "wikidataOnly",
+      "wikidataStatus": "matched",
+      "wikidataIds": [
+        "Q97613890"
+      ],
+      "vehiclesdbStatus": "unmatched",
+      "vehiclesdbMatches": [],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "kia:syros",
+      "brand": "Kia",
+      "model": "Syros",
+      "group": "wikidataOnly",
+      "wikidataStatus": "matched",
+      "wikidataIds": [
+        "Q131469827"
+      ],
+      "vehiclesdbStatus": "unmatched",
+      "vehiclesdbMatches": [],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "kia:seltos",
+      "brand": "Kia",
+      "model": "Seltos",
+      "group": "both",
+      "wikidataStatus": "matched",
+      "wikidataIds": [
+        "Q65044174"
+      ],
+      "vehiclesdbStatus": "matched",
+      "vehiclesdbMatches": [
+        {
+          "makeId": "kia",
+          "modelId": "seltos",
+          "make": "Kia",
+          "model": "Seltos"
+        }
+      ],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "kia:carens",
+      "brand": "Kia",
+      "model": "Carens",
+      "group": "both",
+      "wikidataStatus": "matched",
+      "wikidataIds": [
+        "Q488191"
+      ],
+      "vehiclesdbStatus": "matched",
+      "vehiclesdbMatches": [
+        {
+          "makeId": "kia",
+          "modelId": "carens",
+          "make": "Kia",
+          "model": "Carens"
+        }
+      ],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "kia:carens clavis",
+      "brand": "Kia",
+      "model": "Carens Clavis",
+      "group": "neither",
+      "wikidataStatus": "unmatched",
+      "wikidataIds": [],
+      "vehiclesdbStatus": "unmatched",
+      "vehiclesdbMatches": [],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "kia:carnival",
+      "brand": "Kia",
+      "model": "Carnival",
+      "group": "both",
+      "wikidataStatus": "matched",
+      "wikidataIds": [
+        "Q488173"
+      ],
+      "vehiclesdbStatus": "matched",
+      "vehiclesdbMatches": [
+        {
+          "makeId": "kia",
+          "modelId": "carnival",
+          "make": "Kia",
+          "model": "Carnival"
+        }
+      ],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "kia:carens clavis ev",
+      "brand": "Kia",
+      "model": "Carens Clavis EV",
+      "group": "neither",
+      "wikidataStatus": "unmatched",
+      "wikidataIds": [],
+      "vehiclesdbStatus": "unmatched",
+      "vehiclesdbMatches": [],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "kia:ev6",
+      "brand": "Kia",
+      "model": "EV6",
+      "group": "both",
+      "wikidataStatus": "matched",
+      "wikidataIds": [
+        "Q105975708"
+      ],
+      "vehiclesdbStatus": "matched",
+      "vehiclesdbMatches": [
+        {
+          "makeId": "kia",
+          "modelId": "ev6",
+          "make": "Kia",
+          "model": "EV6"
+        }
+      ],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "kia:ev9",
+      "brand": "Kia",
+      "model": "EV9",
+      "group": "both",
+      "wikidataStatus": "matched",
+      "wikidataIds": [
+        "Q110114350"
+      ],
+      "vehiclesdbStatus": "matched",
+      "vehiclesdbMatches": [
+        {
+          "makeId": "kia",
+          "modelId": "ev9",
+          "make": "Kia",
+          "model": "EV9"
+        }
+      ],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "toyota:glanza",
+      "brand": "Toyota",
+      "model": "Glanza",
+      "group": "both",
+      "wikidataStatus": "matched",
+      "wikidataIds": [
+        "Q1355779"
+      ],
+      "vehiclesdbStatus": "matched",
+      "vehiclesdbMatches": [
+        {
+          "makeId": "toyota",
+          "modelId": "glanza",
+          "make": "Toyota",
+          "model": "Glanza"
+        }
+      ],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "toyota:urban cruiser taisor",
+      "brand": "Toyota",
+      "model": "Urban Cruiser Taisor",
+      "group": "neither",
+      "wikidataStatus": "unmatched",
+      "wikidataIds": [],
+      "vehiclesdbStatus": "unmatched",
+      "vehiclesdbMatches": [],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "toyota:rumion",
+      "brand": "Toyota",
+      "model": "Rumion",
+      "group": "vehiclesdbOnly",
+      "wikidataStatus": "unmatched",
+      "wikidataIds": [],
+      "vehiclesdbStatus": "matched",
+      "vehiclesdbMatches": [
+        {
+          "makeId": "toyota",
+          "modelId": "rumion",
+          "make": "Toyota",
+          "model": "Rumion"
+        }
+      ],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "toyota:urban cruiser hyryder",
+      "brand": "Toyota",
+      "model": "Urban Cruiser Hyryder",
+      "group": "neither",
+      "wikidataStatus": "unmatched",
+      "wikidataIds": [],
+      "vehiclesdbStatus": "unmatched",
+      "vehiclesdbMatches": [],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "toyota:innova crysta",
+      "brand": "Toyota",
+      "model": "Innova Crysta",
+      "group": "neither",
+      "wikidataStatus": "unmatched",
+      "wikidataIds": [],
+      "vehiclesdbStatus": "unmatched",
+      "vehiclesdbMatches": [],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "toyota:innova hycross",
+      "brand": "Toyota",
+      "model": "Innova Hycross",
+      "group": "neither",
+      "wikidataStatus": "unmatched",
+      "wikidataIds": [],
+      "vehiclesdbStatus": "unmatched",
+      "vehiclesdbMatches": [],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "toyota:hilux",
+      "brand": "Toyota",
+      "model": "Hilux",
+      "group": "both",
+      "wikidataStatus": "matched",
+      "wikidataIds": [
+        "Q848607"
+      ],
+      "vehiclesdbStatus": "matched",
+      "vehiclesdbMatches": [
+        {
+          "makeId": "toyota",
+          "modelId": "hilux",
+          "make": "Toyota",
+          "model": "Hilux"
+        }
+      ],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "toyota:fortuner",
+      "brand": "Toyota",
+      "model": "Fortuner",
+      "group": "both",
+      "wikidataStatus": "matched",
+      "wikidataIds": [
+        "Q1424419"
+      ],
+      "vehiclesdbStatus": "matched",
+      "vehiclesdbMatches": [
+        {
+          "makeId": "toyota",
+          "modelId": "fortuner",
+          "make": "Toyota",
+          "model": "Fortuner"
+        }
+      ],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "toyota:legender",
+      "brand": "Toyota",
+      "model": "Legender",
+      "group": "neither",
+      "wikidataStatus": "unmatched",
+      "wikidataIds": [],
+      "vehiclesdbStatus": "unmatched",
+      "vehiclesdbMatches": [],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "toyota:camry",
+      "brand": "Toyota",
+      "model": "Camry",
+      "group": "vehiclesdbOnly",
+      "wikidataStatus": "ambiguous",
+      "wikidataIds": [
+        "Q500035",
+        "Q727218",
+        "Q1157541",
+        "Q2067325"
+      ],
+      "vehiclesdbStatus": "matched",
+      "vehiclesdbMatches": [
+        {
+          "makeId": "toyota",
+          "modelId": "camry",
+          "make": "Toyota",
+          "model": "Camry"
+        }
+      ],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "toyota:vellfire",
+      "brand": "Toyota",
+      "model": "Vellfire",
+      "group": "vehiclesdbOnly",
+      "wikidataStatus": "ambiguous",
+      "wikidataIds": [
+        "Q385463",
+        "Q65147581",
+        "Q1582046",
+        "Q112111632"
+      ],
+      "vehiclesdbStatus": "matched",
+      "vehiclesdbMatches": [
+        {
+          "makeId": "toyota",
+          "modelId": "vellfire",
+          "make": "Toyota",
+          "model": "Vellfire"
+        }
+      ],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "toyota:land cruiser 300",
+      "brand": "Toyota",
+      "model": "Land Cruiser 300",
+      "group": "wikidataOnly",
+      "wikidataStatus": "matched",
+      "wikidataIds": [
+        "Q110899824"
+      ],
+      "vehiclesdbStatus": "unmatched",
+      "vehiclesdbMatches": [],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "mg:comet ev",
+      "brand": "MG Motor",
+      "model": "Comet EV",
+      "group": "neither",
+      "wikidataStatus": "unmatched",
+      "wikidataIds": [],
+      "vehiclesdbStatus": "unmatched",
+      "vehiclesdbMatches": [],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "mg:windsor ev",
+      "brand": "MG Motor",
+      "model": "Windsor EV",
+      "group": "neither",
+      "wikidataStatus": "unmatched",
+      "wikidataIds": [],
+      "vehiclesdbStatus": "unmatched",
+      "vehiclesdbMatches": [],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "mg:zs ev",
+      "brand": "MG Motor",
+      "model": "ZS EV",
+      "group": "neither",
+      "wikidataStatus": "unmatched",
+      "wikidataIds": [],
+      "vehiclesdbStatus": "unmatched",
+      "vehiclesdbMatches": [],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "mg:hector",
+      "brand": "MG Motor",
+      "model": "Hector",
+      "group": "neither",
+      "wikidataStatus": "unmatched",
+      "wikidataIds": [],
+      "vehiclesdbStatus": "unmatched",
+      "vehiclesdbMatches": [],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "mg:astor",
+      "brand": "MG Motor",
+      "model": "Astor",
+      "group": "neither",
+      "wikidataStatus": "unmatched",
+      "wikidataIds": [],
+      "vehiclesdbStatus": "unmatched",
+      "vehiclesdbMatches": [],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "tata:sierra",
+      "brand": "Tata Motors",
+      "model": "Sierra",
+      "group": "neither",
+      "wikidataStatus": "unmatched",
+      "wikidataIds": [],
+      "vehiclesdbStatus": "unmatched",
+      "vehiclesdbMatches": [],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "tata:sierra.ev",
+      "brand": "Tata Motors",
+      "model": "Sierra.ev",
+      "group": "neither",
+      "wikidataStatus": "unmatched",
+      "wikidataIds": [],
+      "vehiclesdbStatus": "unmatched",
+      "vehiclesdbMatches": [],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "tata:harrier",
+      "brand": "Tata Motors",
+      "model": "Harrier",
+      "group": "neither",
+      "wikidataStatus": "unmatched",
+      "wikidataIds": [],
+      "vehiclesdbStatus": "unmatched",
+      "vehiclesdbMatches": [],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "tata:harrier.ev",
+      "brand": "Tata Motors",
+      "model": "Harrier.ev",
+      "group": "neither",
+      "wikidataStatus": "unmatched",
+      "wikidataIds": [],
+      "vehiclesdbStatus": "unmatched",
+      "vehiclesdbMatches": [],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "tata:safari",
+      "brand": "Tata Motors",
+      "model": "Safari",
+      "group": "neither",
+      "wikidataStatus": "unmatched",
+      "wikidataIds": [],
+      "vehiclesdbStatus": "unmatched",
+      "vehiclesdbMatches": [],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "tata:nexon",
+      "brand": "Tata Motors",
+      "model": "Nexon",
+      "group": "neither",
+      "wikidataStatus": "unmatched",
+      "wikidataIds": [],
+      "vehiclesdbStatus": "unmatched",
+      "vehiclesdbMatches": [],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "tata:nexon.ev",
+      "brand": "Tata Motors",
+      "model": "Nexon.ev",
+      "group": "neither",
+      "wikidataStatus": "unmatched",
+      "wikidataIds": [],
+      "vehiclesdbStatus": "unmatched",
+      "vehiclesdbMatches": [],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "tata:punch",
+      "brand": "Tata Motors",
+      "model": "Punch",
+      "group": "neither",
+      "wikidataStatus": "unmatched",
+      "wikidataIds": [],
+      "vehiclesdbStatus": "unmatched",
+      "vehiclesdbMatches": [],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "tata:punch.ev",
+      "brand": "Tata Motors",
+      "model": "Punch.ev",
+      "group": "neither",
+      "wikidataStatus": "unmatched",
+      "wikidataIds": [],
+      "vehiclesdbStatus": "unmatched",
+      "vehiclesdbMatches": [],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "tata:altroz",
+      "brand": "Tata Motors",
+      "model": "Altroz",
+      "group": "neither",
+      "wikidataStatus": "unmatched",
+      "wikidataIds": [],
+      "vehiclesdbStatus": "unmatched",
+      "vehiclesdbMatches": [],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "tata:tiago",
+      "brand": "Tata Motors",
+      "model": "Tiago",
+      "group": "neither",
+      "wikidataStatus": "unmatched",
+      "wikidataIds": [],
+      "vehiclesdbStatus": "unmatched",
+      "vehiclesdbMatches": [],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "tata:tiago.ev",
+      "brand": "Tata Motors",
+      "model": "Tiago.ev",
+      "group": "neither",
+      "wikidataStatus": "unmatched",
+      "wikidataIds": [],
+      "vehiclesdbStatus": "unmatched",
+      "vehiclesdbMatches": [],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "tata:curvv",
+      "brand": "Tata Motors",
+      "model": "Curvv",
+      "group": "neither",
+      "wikidataStatus": "unmatched",
+      "wikidataIds": [],
+      "vehiclesdbStatus": "unmatched",
+      "vehiclesdbMatches": [],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "tata:curvv.ev",
+      "brand": "Tata Motors",
+      "model": "Curvv.ev",
+      "group": "neither",
+      "wikidataStatus": "unmatched",
+      "wikidataIds": [],
+      "vehiclesdbStatus": "unmatched",
+      "vehiclesdbMatches": [],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "tata:tigor",
+      "brand": "Tata Motors",
+      "model": "Tigor",
+      "group": "neither",
+      "wikidataStatus": "unmatched",
+      "wikidataIds": [],
+      "vehiclesdbStatus": "unmatched",
+      "vehiclesdbMatches": [],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "tata:tigor.ev",
+      "brand": "Tata Motors",
+      "model": "Tigor.ev",
+      "group": "neither",
+      "wikidataStatus": "unmatched",
+      "wikidataIds": [],
+      "vehiclesdbStatus": "unmatched",
+      "vehiclesdbMatches": [],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "mini:cooper",
+      "brand": "MINI",
+      "model": "Cooper",
+      "group": "vehiclesdbOnly",
+      "wikidataStatus": "unmatched",
+      "wikidataIds": [],
+      "vehiclesdbStatus": "matched",
+      "vehiclesdbMatches": [
+        {
+          "makeId": "mini",
+          "modelId": "cooper",
+          "make": "Mini",
+          "model": "Cooper"
+        }
+      ],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "mini:cooper convertible",
+      "brand": "MINI",
+      "model": "Cooper Convertible",
+      "group": "neither",
+      "wikidataStatus": "unmatched",
+      "wikidataIds": [],
+      "vehiclesdbStatus": "unmatched",
+      "vehiclesdbMatches": [],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "mini:countryman c",
+      "brand": "MINI",
+      "model": "Countryman C",
+      "group": "neither",
+      "wikidataStatus": "unmatched",
+      "wikidataIds": [],
+      "vehiclesdbStatus": "unmatched",
+      "vehiclesdbMatches": [],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "mini:countryman electric",
+      "brand": "MINI",
+      "model": "Countryman Electric",
+      "group": "neither",
+      "wikidataStatus": "unmatched",
+      "wikidataIds": [],
+      "vehiclesdbStatus": "unmatched",
+      "vehiclesdbMatches": [],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "mini:john cooper works countryman all4",
+      "brand": "MINI",
+      "model": "John Cooper Works Countryman ALL4",
+      "group": "neither",
+      "wikidataStatus": "unmatched",
+      "wikidataIds": [],
+      "vehiclesdbStatus": "unmatched",
+      "vehiclesdbMatches": [],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "force_motors:gurkha",
+      "brand": "Force Motors",
+      "model": "Gurkha",
+      "group": "neither",
+      "wikidataStatus": "unmatched",
+      "wikidataIds": [],
+      "vehiclesdbStatus": "unmatched",
+      "vehiclesdbMatches": [],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "tesla:model y",
+      "brand": "Tesla",
+      "model": "Model Y",
+      "group": "both",
+      "wikidataStatus": "matched",
+      "wikidataIds": [
+        "Q42298250"
+      ],
+      "vehiclesdbStatus": "matched",
+      "vehiclesdbMatches": [
+        {
+          "makeId": "tesla",
+          "modelId": "model-y",
+          "make": "Tesla",
+          "model": "Model Y"
+        }
+      ],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "vinfast:vf 6",
+      "brand": "VinFast",
+      "model": "VF 6",
+      "group": "both",
+      "wikidataStatus": "matched",
+      "wikidataIds": [
+        "Q115152621"
+      ],
+      "vehiclesdbStatus": "matched",
+      "vehiclesdbMatches": [
+        {
+          "makeId": "vinfast",
+          "modelId": "vf-6",
+          "make": "Vinfast",
+          "model": "VF 6"
+        }
+      ],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "vinfast:vf 7",
+      "brand": "VinFast",
+      "model": "VF 7",
+      "group": "wikidataOnly",
+      "wikidataStatus": "matched",
+      "wikidataIds": [
+        "Q111784765"
+      ],
+      "vehiclesdbStatus": "unmatched",
+      "vehiclesdbMatches": [],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "vinfast:vf mpv 7",
+      "brand": "VinFast",
+      "model": "VF MPV 7",
+      "group": "neither",
+      "wikidataStatus": "unmatched",
+      "wikidataIds": [],
+      "vehiclesdbStatus": "unmatched",
+      "vehiclesdbMatches": [],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "audi:q3",
+      "brand": "Audi",
+      "model": "Q3",
+      "group": "both",
+      "wikidataStatus": "matched",
+      "wikidataIds": [
+        "Q758768"
+      ],
+      "vehiclesdbStatus": "matched",
+      "vehiclesdbMatches": [
+        {
+          "makeId": "audi",
+          "modelId": "q3",
+          "make": "Audi",
+          "model": "Q3"
+        }
+      ],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "audi:q5",
+      "brand": "Audi",
+      "model": "Q5",
+      "group": "both",
+      "wikidataStatus": "matched",
+      "wikidataIds": [
+        "Q758769"
+      ],
+      "vehiclesdbStatus": "matched",
+      "vehiclesdbMatches": [
+        {
+          "makeId": "audi",
+          "modelId": "q5",
+          "make": "Audi",
+          "model": "Q5"
+        }
+      ],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "audi:q7",
+      "brand": "Audi",
+      "model": "Q7",
+      "group": "both",
+      "wikidataStatus": "matched",
+      "wikidataIds": [
+        "Q118840"
+      ],
+      "vehiclesdbStatus": "matched",
+      "vehiclesdbMatches": [
+        {
+          "makeId": "audi",
+          "modelId": "q7",
+          "make": "Audi",
+          "model": "Q7"
+        }
+      ],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "audi:q8",
+      "brand": "Audi",
+      "model": "Q8",
+      "group": "both",
+      "wikidataStatus": "matched",
+      "wikidataIds": [
+        "Q16687488"
+      ],
+      "vehiclesdbStatus": "matched",
+      "vehiclesdbMatches": [
+        {
+          "makeId": "audi",
+          "modelId": "q8",
+          "make": "Audi",
+          "model": "Q8"
+        }
+      ],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "audi:a4",
+      "brand": "Audi",
+      "model": "A4",
+      "group": "vehiclesdbOnly",
+      "wikidataStatus": "ambiguous",
+      "wikidataIds": [
+        "Q758729",
+        "Q289369"
+      ],
+      "vehiclesdbStatus": "matched",
+      "vehiclesdbMatches": [
+        {
+          "makeId": "audi",
+          "modelId": "a4",
+          "make": "Audi",
+          "model": "A4"
+        }
+      ],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "audi:a6",
+      "brand": "Audi",
+      "model": "A6",
+      "group": "both",
+      "wikidataStatus": "matched",
+      "wikidataIds": [
+        "Q758718"
+      ],
+      "vehiclesdbStatus": "matched",
+      "vehiclesdbMatches": [
+        {
+          "makeId": "audi",
+          "modelId": "a6",
+          "make": "Audi",
+          "model": "A6"
+        }
+      ],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "audi:q3 sportback",
+      "brand": "Audi",
+      "model": "Q3 Sportback",
+      "group": "wikidataOnly",
+      "wikidataStatus": "matched",
+      "wikidataIds": [
+        "Q60849762"
+      ],
+      "vehiclesdbStatus": "unmatched",
+      "vehiclesdbMatches": [],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "audi:sq8",
+      "brand": "Audi",
+      "model": "SQ8",
+      "group": "vehiclesdbOnly",
+      "wikidataStatus": "unmatched",
+      "wikidataIds": [],
+      "vehiclesdbStatus": "matched",
+      "vehiclesdbMatches": [
+        {
+          "makeId": "audi",
+          "modelId": "sq8",
+          "make": "Audi",
+          "model": "SQ8"
+        }
+      ],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "audi:rs q8 performance",
+      "brand": "Audi",
+      "model": "RS Q8 Performance",
+      "group": "neither",
+      "wikidataStatus": "unmatched",
+      "wikidataIds": [],
+      "vehiclesdbStatus": "unmatched",
+      "vehiclesdbMatches": [],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "bmw:2 series gran coupe",
+      "brand": "BMW",
+      "model": "2 Series Gran Coupe",
+      "group": "wikidataOnly",
+      "wikidataStatus": "matched",
+      "wikidataIds": [
+        "Q71291013"
+      ],
+      "vehiclesdbStatus": "unmatched",
+      "vehiclesdbMatches": [],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "bmw:3 series long wheelbase",
+      "brand": "BMW",
+      "model": "3 Series Long Wheelbase",
+      "group": "neither",
+      "wikidataStatus": "unmatched",
+      "wikidataIds": [],
+      "vehiclesdbStatus": "unmatched",
+      "vehiclesdbMatches": [],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "bmw:5 series long wheelbase",
+      "brand": "BMW",
+      "model": "5 Series Long Wheelbase",
+      "group": "neither",
+      "wikidataStatus": "unmatched",
+      "wikidataIds": [],
+      "vehiclesdbStatus": "unmatched",
+      "vehiclesdbMatches": [],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "bmw:7 series",
+      "brand": "BMW",
+      "model": "7 Series",
+      "group": "both",
+      "wikidataStatus": "matched",
+      "wikidataIds": [
+        "Q503274"
+      ],
+      "vehiclesdbStatus": "matched",
+      "vehiclesdbMatches": [
+        {
+          "makeId": "bmw",
+          "modelId": "7-series",
+          "make": "BMW",
+          "model": "7 Series"
+        }
+      ],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "bmw:m340i",
+      "brand": "BMW",
+      "model": "M340i",
+      "group": "neither",
+      "wikidataStatus": "unmatched",
+      "wikidataIds": [],
+      "vehiclesdbStatus": "unmatched",
+      "vehiclesdbMatches": [],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "bmw:x1",
+      "brand": "BMW",
+      "model": "X1",
+      "group": "both",
+      "wikidataStatus": "matched",
+      "wikidataIds": [
+        "Q746980"
+      ],
+      "vehiclesdbStatus": "matched",
+      "vehiclesdbMatches": [
+        {
+          "makeId": "bmw",
+          "modelId": "x1",
+          "make": "BMW",
+          "model": "X1"
+        }
+      ],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "bmw:x1 long wheelbase",
+      "brand": "BMW",
+      "model": "X1 Long Wheelbase",
+      "group": "neither",
+      "wikidataStatus": "unmatched",
+      "wikidataIds": [],
+      "vehiclesdbStatus": "unmatched",
+      "vehiclesdbMatches": [],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "bmw:x3",
+      "brand": "BMW",
+      "model": "X3",
+      "group": "both",
+      "wikidataStatus": "matched",
+      "wikidataIds": [
+        "Q796780"
+      ],
+      "vehiclesdbStatus": "matched",
+      "vehiclesdbMatches": [
+        {
+          "makeId": "bmw",
+          "modelId": "x3",
+          "make": "BMW",
+          "model": "X3"
+        }
+      ],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "bmw:x5",
+      "brand": "BMW",
+      "model": "X5",
+      "group": "vehiclesdbOnly",
+      "wikidataStatus": "ambiguous",
+      "wikidataIds": [
+        "Q796778",
+        "Q796465",
+        "Q796458",
+        "Q56290342"
+      ],
+      "vehiclesdbStatus": "matched",
+      "vehiclesdbMatches": [
+        {
+          "makeId": "bmw",
+          "modelId": "x5",
+          "make": "BMW",
+          "model": "X5"
+        }
+      ],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "bmw:x6 m60i",
+      "brand": "BMW",
+      "model": "X6 M60i",
+      "group": "neither",
+      "wikidataStatus": "unmatched",
+      "wikidataIds": [],
+      "vehiclesdbStatus": "unmatched",
+      "vehiclesdbMatches": [],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "bmw:x7",
+      "brand": "BMW",
+      "model": "X7",
+      "group": "both",
+      "wikidataStatus": "matched",
+      "wikidataIds": [
+        "Q12062564"
+      ],
+      "vehiclesdbStatus": "matched",
+      "vehiclesdbMatches": [
+        {
+          "makeId": "bmw",
+          "modelId": "x7",
+          "make": "BMW",
+          "model": "X7"
+        }
+      ],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "bmw:i4",
+      "brand": "BMW",
+      "model": "i4",
+      "group": "both",
+      "wikidataStatus": "matched",
+      "wikidataIds": [
+        "Q50886612"
+      ],
+      "vehiclesdbStatus": "matched",
+      "vehiclesdbMatches": [
+        {
+          "makeId": "bmw",
+          "modelId": "i4",
+          "make": "BMW",
+          "model": "i4"
+        }
+      ],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "bmw:i5",
+      "brand": "BMW",
+      "model": "i5",
+      "group": "both",
+      "wikidataStatus": "matched",
+      "wikidataIds": [
+        "Q23021036"
+      ],
+      "vehiclesdbStatus": "matched",
+      "vehiclesdbMatches": [
+        {
+          "makeId": "bmw",
+          "modelId": "i5",
+          "make": "BMW",
+          "model": "i5"
+        }
+      ],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "bmw:i5 long wheelbase",
+      "brand": "BMW",
+      "model": "i5 Long Wheelbase",
+      "group": "neither",
+      "wikidataStatus": "unmatched",
+      "wikidataIds": [],
+      "vehiclesdbStatus": "unmatched",
+      "vehiclesdbMatches": [],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "bmw:i7",
+      "brand": "BMW",
+      "model": "i7",
+      "group": "both",
+      "wikidataStatus": "matched",
+      "wikidataIds": [
+        "Q111677072"
+      ],
+      "vehiclesdbStatus": "matched",
+      "vehiclesdbMatches": [
+        {
+          "makeId": "bmw",
+          "modelId": "i7",
+          "make": "BMW",
+          "model": "i7"
+        }
+      ],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "bmw:ix",
+      "brand": "BMW",
+      "model": "iX",
+      "group": "both",
+      "wikidataStatus": "matched",
+      "wikidataIds": [
+        "Q86663388"
+      ],
+      "vehiclesdbStatus": "matched",
+      "vehiclesdbMatches": [
+        {
+          "makeId": "bmw",
+          "modelId": "ix",
+          "make": "BMW",
+          "model": "iX"
+        }
+      ],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "bmw:ix1 long wheelbase",
+      "brand": "BMW",
+      "model": "iX1 Long Wheelbase",
+      "group": "neither",
+      "wikidataStatus": "unmatched",
+      "wikidataIds": [],
+      "vehiclesdbStatus": "unmatched",
+      "vehiclesdbMatches": [],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "bmw:m2",
+      "brand": "BMW",
+      "model": "M2",
+      "group": "both",
+      "wikidataStatus": "matched",
+      "wikidataIds": [
+        "Q31837867"
+      ],
+      "vehiclesdbStatus": "matched",
+      "vehiclesdbMatches": [
+        {
+          "makeId": "bmw",
+          "modelId": "m2",
+          "make": "BMW",
+          "model": "M2"
+        }
+      ],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "bmw:m4 competition",
+      "brand": "BMW",
+      "model": "M4 Competition",
+      "group": "neither",
+      "wikidataStatus": "unmatched",
+      "wikidataIds": [],
+      "vehiclesdbStatus": "unmatched",
+      "vehiclesdbMatches": [],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "bmw:m5",
+      "brand": "BMW",
+      "model": "M5",
+      "group": "both",
+      "wikidataStatus": "matched",
+      "wikidataIds": [
+        "Q796598"
+      ],
+      "vehiclesdbStatus": "matched",
+      "vehiclesdbMatches": [
+        {
+          "makeId": "bmw",
+          "modelId": "m5",
+          "make": "BMW",
+          "model": "M5"
+        }
+      ],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "bmw:m440i convertible",
+      "brand": "BMW",
+      "model": "M440i Convertible",
+      "group": "neither",
+      "wikidataStatus": "unmatched",
+      "wikidataIds": [],
+      "vehiclesdbStatus": "unmatched",
+      "vehiclesdbMatches": [],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "bmw:xm",
+      "brand": "BMW",
+      "model": "XM",
+      "group": "both",
+      "wikidataStatus": "matched",
+      "wikidataIds": [
+        "Q109967114"
+      ],
+      "vehiclesdbStatus": "matched",
+      "vehiclesdbMatches": [
+        {
+          "makeId": "bmw",
+          "modelId": "xm",
+          "make": "BMW",
+          "model": "XM"
+        }
+      ],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "byd:atto 3",
+      "brand": "BYD",
+      "model": "ATTO 3",
+      "group": "vehiclesdbOnly",
+      "wikidataStatus": "unmatched",
+      "wikidataIds": [],
+      "vehiclesdbStatus": "matched",
+      "vehiclesdbMatches": [
+        {
+          "makeId": "byd",
+          "modelId": "atto-3",
+          "make": "BYD",
+          "model": "Atto 3"
+        }
+      ],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "byd:emax 7",
+      "brand": "BYD",
+      "model": "eMAX 7",
+      "group": "neither",
+      "wikidataStatus": "unmatched",
+      "wikidataIds": [],
+      "vehiclesdbStatus": "unmatched",
+      "vehiclesdbMatches": [],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "byd:seal",
+      "brand": "BYD",
+      "model": "SEAL",
+      "group": "vehiclesdbOnly",
+      "wikidataStatus": "unmatched",
+      "wikidataIds": [],
+      "vehiclesdbStatus": "matched",
+      "vehiclesdbMatches": [
+        {
+          "makeId": "byd",
+          "modelId": "seal",
+          "make": "BYD",
+          "model": "Seal"
+        }
+      ],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "byd:sealion 7",
+      "brand": "BYD",
+      "model": "SEALION 7",
+      "group": "vehiclesdbOnly",
+      "wikidataStatus": "unmatched",
+      "wikidataIds": [],
+      "vehiclesdbStatus": "matched",
+      "vehiclesdbMatches": [
+        {
+          "makeId": "byd",
+          "modelId": "sealion-7",
+          "make": "BYD",
+          "model": "Sealion 7"
+        }
+      ],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "citroen:aircrossx",
+      "brand": "Citroën",
+      "model": "AircrossX",
+      "group": "neither",
+      "wikidataStatus": "unmatched",
+      "wikidataIds": [],
+      "vehiclesdbStatus": "unmatched",
+      "vehiclesdbMatches": [],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "citroen:ë-c3x",
+      "brand": "Citroën",
+      "model": "ë-C3X",
+      "group": "neither",
+      "wikidataStatus": "unmatched",
+      "wikidataIds": [],
+      "vehiclesdbStatus": "unmatched",
+      "vehiclesdbMatches": [],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "citroen:c5 aircross",
+      "brand": "Citroën",
+      "model": "C5 Aircross",
+      "group": "vehiclesdbOnly",
+      "wikidataStatus": "unmatched",
+      "wikidataIds": [],
+      "vehiclesdbStatus": "matched",
+      "vehiclesdbMatches": [
+        {
+          "makeId": "citroen",
+          "modelId": "c5-aircross",
+          "make": "Citroën",
+          "model": "C5 Aircross"
+        }
+      ],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "citroen:c3x",
+      "brand": "Citroën",
+      "model": "C3X",
+      "group": "neither",
+      "wikidataStatus": "unmatched",
+      "wikidataIds": [],
+      "vehiclesdbStatus": "unmatched",
+      "vehiclesdbMatches": [],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "citroen:basaltx",
+      "brand": "Citroën",
+      "model": "BasaltX",
+      "group": "neither",
+      "wikidataStatus": "unmatched",
+      "wikidataIds": [],
+      "vehiclesdbStatus": "unmatched",
+      "vehiclesdbMatches": [],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "honda:new city",
+      "brand": "Honda",
+      "model": "New City",
+      "group": "neither",
+      "wikidataStatus": "unmatched",
+      "wikidataIds": [],
+      "vehiclesdbStatus": "unmatched",
+      "vehiclesdbMatches": [],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "honda:new amaze",
+      "brand": "Honda",
+      "model": "New Amaze",
+      "group": "neither",
+      "wikidataStatus": "unmatched",
+      "wikidataIds": [],
+      "vehiclesdbStatus": "unmatched",
+      "vehiclesdbMatches": [],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "honda:amaze - 2nd gen",
+      "brand": "Honda",
+      "model": "Amaze - 2nd Gen",
+      "group": "neither",
+      "wikidataStatus": "unmatched",
+      "wikidataIds": [],
+      "vehiclesdbStatus": "unmatched",
+      "vehiclesdbMatches": [],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "honda:all new zr-v",
+      "brand": "Honda",
+      "model": "All New ZR-V",
+      "group": "neither",
+      "wikidataStatus": "unmatched",
+      "wikidataIds": [],
+      "vehiclesdbStatus": "unmatched",
+      "vehiclesdbMatches": [],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "honda:new elevate",
+      "brand": "Honda",
+      "model": "New Elevate",
+      "group": "neither",
+      "wikidataStatus": "unmatched",
+      "wikidataIds": [],
+      "vehiclesdbStatus": "unmatched",
+      "vehiclesdbMatches": [],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "jeep:compass",
+      "brand": "Jeep",
+      "model": "Compass",
+      "group": "both",
+      "wikidataStatus": "matched",
+      "wikidataIds": [
+        "Q1686208"
+      ],
+      "vehiclesdbStatus": "matched",
+      "vehiclesdbMatches": [
+        {
+          "makeId": "jeep",
+          "modelId": "compass",
+          "make": "Jeep",
+          "model": "Compass"
+        }
+      ],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "jeep:meridian",
+      "brand": "Jeep",
+      "model": "Meridian",
+      "group": "neither",
+      "wikidataStatus": "unmatched",
+      "wikidataIds": [],
+      "vehiclesdbStatus": "unmatched",
+      "vehiclesdbMatches": [],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "jeep:wrangler",
+      "brand": "Jeep",
+      "model": "Wrangler",
+      "group": "vehiclesdbOnly",
+      "wikidataStatus": "unmatched",
+      "wikidataIds": [],
+      "vehiclesdbStatus": "matched",
+      "vehiclesdbMatches": [
+        {
+          "makeId": "jeep",
+          "modelId": "wrangler",
+          "make": "Jeep",
+          "model": "Wrangler"
+        }
+      ],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "jeep:grand cherokee",
+      "brand": "Jeep",
+      "model": "Grand Cherokee",
+      "group": "vehiclesdbOnly",
+      "wikidataStatus": "unmatched",
+      "wikidataIds": [],
+      "vehiclesdbStatus": "matched",
+      "vehiclesdbMatches": [
+        {
+          "makeId": "jeep",
+          "modelId": "grand-cherokee",
+          "make": "Jeep",
+          "model": "Grand Cherokee"
+        }
+      ],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "lamborghini:urus se",
+      "brand": "Lamborghini",
+      "model": "Urus SE",
+      "group": "vehiclesdbOnly",
+      "wikidataStatus": "unmatched",
+      "wikidataIds": [],
+      "vehiclesdbStatus": "matched",
+      "vehiclesdbMatches": [
+        {
+          "makeId": "lamborghini",
+          "modelId": "urus-se",
+          "make": "Lamborghini",
+          "model": "Urus Se"
+        }
+      ],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "lamborghini:temerario",
+      "brand": "Lamborghini",
+      "model": "Temerario",
+      "group": "both",
+      "wikidataStatus": "matched",
+      "wikidataIds": [
+        "Q126102024"
+      ],
+      "vehiclesdbStatus": "matched",
+      "vehiclesdbMatches": [
+        {
+          "makeId": "lamborghini",
+          "modelId": "temerario",
+          "make": "Lamborghini",
+          "model": "Temerario"
+        }
+      ],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "lamborghini:revuelto",
+      "brand": "Lamborghini",
+      "model": "Revuelto",
+      "group": "vehiclesdbOnly",
+      "wikidataStatus": "unmatched",
+      "wikidataIds": [],
+      "vehiclesdbStatus": "matched",
+      "vehiclesdbMatches": [
+        {
+          "makeId": "lamborghini",
+          "modelId": "revuelto",
+          "make": "Lamborghini",
+          "model": "Revuelto"
+        }
+      ],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "land_rover:range rover",
+      "brand": "Land Rover",
+      "model": "Range Rover",
+      "group": "vehiclesdbOnly",
+      "wikidataStatus": "ambiguous",
+      "wikidataIds": [
+        "Q1134042",
+        "Q7292684",
+        "Q7292685"
+      ],
+      "vehiclesdbStatus": "matched",
+      "vehiclesdbMatches": [
+        {
+          "makeId": "land-rover",
+          "modelId": "range-rover",
+          "make": "Land Rover",
+          "model": "Range Rover"
+        }
+      ],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "land_rover:range rover sport",
+      "brand": "Land Rover",
+      "model": "Range Rover Sport",
+      "group": "both",
+      "wikidataStatus": "matched",
+      "wikidataIds": [
+        "Q1165231"
+      ],
+      "vehiclesdbStatus": "matched",
+      "vehiclesdbMatches": [
+        {
+          "makeId": "land-rover",
+          "modelId": "range-rover-sport",
+          "make": "Land Rover",
+          "model": "Range Rover Sport"
+        }
+      ],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "land_rover:range rover velar",
+      "brand": "Land Rover",
+      "model": "Range Rover Velar",
+      "group": "vehiclesdbOnly",
+      "wikidataStatus": "unmatched",
+      "wikidataIds": [],
+      "vehiclesdbStatus": "matched",
+      "vehiclesdbMatches": [
+        {
+          "makeId": "land-rover",
+          "modelId": "range-rover-velar",
+          "make": "Land Rover",
+          "model": "Range Rover Velar"
+        }
+      ],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "land_rover:range rover evoque",
+      "brand": "Land Rover",
+      "model": "Range Rover Evoque",
+      "group": "vehiclesdbOnly",
+      "wikidataStatus": "unmatched",
+      "wikidataIds": [],
+      "vehiclesdbStatus": "matched",
+      "vehiclesdbMatches": [
+        {
+          "makeId": "land-rover",
+          "modelId": "range-rover-evoque",
+          "make": "Land Rover",
+          "model": "Range Rover Evoque"
+        }
+      ],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "land_rover:defender",
+      "brand": "Land Rover",
+      "model": "Defender",
+      "group": "vehiclesdbOnly",
+      "wikidataStatus": "unmatched",
+      "wikidataIds": [],
+      "vehiclesdbStatus": "matched",
+      "vehiclesdbMatches": [
+        {
+          "makeId": "land-rover",
+          "modelId": "defender",
+          "make": "Land Rover",
+          "model": "Defender"
+        }
+      ],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "land_rover:discovery",
+      "brand": "Land Rover",
+      "model": "Discovery",
+      "group": "vehiclesdbOnly",
+      "wikidataStatus": "unmatched",
+      "wikidataIds": [],
+      "vehiclesdbStatus": "matched",
+      "vehiclesdbMatches": [
+        {
+          "makeId": "land-rover",
+          "modelId": "discovery",
+          "make": "Land Rover",
+          "model": "Discovery"
+        }
+      ],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "land_rover:discovery sport",
+      "brand": "Land Rover",
+      "model": "Discovery Sport",
+      "group": "vehiclesdbOnly",
+      "wikidataStatus": "unmatched",
+      "wikidataIds": [],
+      "vehiclesdbStatus": "matched",
+      "vehiclesdbMatches": [
+        {
+          "makeId": "land-rover",
+          "modelId": "discovery-sport",
+          "make": "Land Rover",
+          "model": "Discovery Sport"
+        }
+      ],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "lexus:es",
+      "brand": "Lexus",
+      "model": "ES",
+      "group": "vehiclesdbOnly",
+      "wikidataStatus": "unmatched",
+      "wikidataIds": [],
+      "vehiclesdbStatus": "matched",
+      "vehiclesdbMatches": [
+        {
+          "makeId": "lexus",
+          "modelId": "es",
+          "make": "Lexus",
+          "model": "ES"
+        }
+      ],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "lexus:nx",
+      "brand": "Lexus",
+      "model": "NX",
+      "group": "vehiclesdbOnly",
+      "wikidataStatus": "unmatched",
+      "wikidataIds": [],
+      "vehiclesdbStatus": "matched",
+      "vehiclesdbMatches": [
+        {
+          "makeId": "lexus",
+          "modelId": "nx",
+          "make": "Lexus",
+          "model": "NX"
+        }
+      ],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "lexus:rx",
+      "brand": "Lexus",
+      "model": "RX",
+      "group": "vehiclesdbOnly",
+      "wikidataStatus": "unmatched",
+      "wikidataIds": [],
+      "vehiclesdbStatus": "matched",
+      "vehiclesdbMatches": [
+        {
+          "makeId": "lexus",
+          "modelId": "rx",
+          "make": "Lexus",
+          "model": "RX"
+        }
+      ],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "lexus:lx",
+      "brand": "Lexus",
+      "model": "LX",
+      "group": "vehiclesdbOnly",
+      "wikidataStatus": "unmatched",
+      "wikidataIds": [],
+      "vehiclesdbStatus": "matched",
+      "vehiclesdbMatches": [
+        {
+          "makeId": "lexus",
+          "modelId": "lx",
+          "make": "Lexus",
+          "model": "LX"
+        }
+      ],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "lexus:lm",
+      "brand": "Lexus",
+      "model": "LM",
+      "group": "vehiclesdbOnly",
+      "wikidataStatus": "unmatched",
+      "wikidataIds": [],
+      "vehiclesdbStatus": "matched",
+      "vehiclesdbMatches": [
+        {
+          "makeId": "lexus",
+          "modelId": "lm",
+          "make": "Lexus",
+          "model": "LM"
+        }
+      ],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "maserati:grecale",
+      "brand": "Maserati",
+      "model": "Grecale",
+      "group": "both",
+      "wikidataStatus": "matched",
+      "wikidataIds": [
+        "Q100881867"
+      ],
+      "vehiclesdbStatus": "matched",
+      "vehiclesdbMatches": [
+        {
+          "makeId": "maserati",
+          "modelId": "grecale",
+          "make": "Maserati",
+          "model": "Grecale"
+        }
+      ],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "maserati:grecale folgore",
+      "brand": "Maserati",
+      "model": "Grecale Folgore",
+      "group": "neither",
+      "wikidataStatus": "unmatched",
+      "wikidataIds": [],
+      "vehiclesdbStatus": "unmatched",
+      "vehiclesdbMatches": [],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "maserati:granturismo",
+      "brand": "Maserati",
+      "model": "GranTurismo",
+      "group": "wikidataOnly",
+      "wikidataStatus": "matched",
+      "wikidataIds": [
+        "Q123038"
+      ],
+      "vehiclesdbStatus": "unmatched",
+      "vehiclesdbMatches": [],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "maserati:grancabrio",
+      "brand": "Maserati",
+      "model": "GranCabrio",
+      "group": "both",
+      "wikidataStatus": "matched",
+      "wikidataIds": [
+        "Q10877486"
+      ],
+      "vehiclesdbStatus": "matched",
+      "vehiclesdbMatches": [
+        {
+          "makeId": "maserati",
+          "modelId": "grancabrio",
+          "make": "Maserati",
+          "model": "Grancabrio"
+        }
+      ],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "maserati:mcpura",
+      "brand": "Maserati",
+      "model": "MCPURA",
+      "group": "vehiclesdbOnly",
+      "wikidataStatus": "unmatched",
+      "wikidataIds": [],
+      "vehiclesdbStatus": "matched",
+      "vehiclesdbMatches": [
+        {
+          "makeId": "maserati",
+          "modelId": "mcpura",
+          "make": "Maserati",
+          "model": "MCPura"
+        }
+      ],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "maserati:mcpura cielo",
+      "brand": "Maserati",
+      "model": "MCPURA Cielo",
+      "group": "neither",
+      "wikidataStatus": "unmatched",
+      "wikidataIds": [],
+      "vehiclesdbStatus": "unmatched",
+      "vehiclesdbMatches": [],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "maserati:gt2 stradale",
+      "brand": "Maserati",
+      "model": "GT2 Stradale",
+      "group": "vehiclesdbOnly",
+      "wikidataStatus": "unmatched",
+      "wikidataIds": [],
+      "vehiclesdbStatus": "matched",
+      "vehiclesdbMatches": [
+        {
+          "makeId": "maserati",
+          "modelId": "gt2-stradale",
+          "make": "Maserati",
+          "model": "GT2 Stradale"
+        }
+      ],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "aston_martin:vantage",
+      "brand": "Aston Martin",
+      "model": "Vantage",
+      "group": "vehiclesdbOnly",
+      "wikidataStatus": "ambiguous",
+      "wikidataIds": [
+        "Q750039",
+        "Q43452497",
+        "Q750050"
+      ],
+      "vehiclesdbStatus": "matched",
+      "vehiclesdbMatches": [
+        {
+          "makeId": "aston-martin",
+          "modelId": "vantage",
+          "make": "Aston Martin",
+          "model": "Vantage"
+        }
+      ],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "aston_martin:db12",
+      "brand": "Aston Martin",
+      "model": "DB12",
+      "group": "both",
+      "wikidataStatus": "matched",
+      "wikidataIds": [
+        "Q118470977"
+      ],
+      "vehiclesdbStatus": "matched",
+      "vehiclesdbMatches": [
+        {
+          "makeId": "aston-martin",
+          "modelId": "db12",
+          "make": "Aston Martin",
+          "model": "DB12"
+        }
+      ],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "aston_martin:dbx",
+      "brand": "Aston Martin",
+      "model": "DBX",
+      "group": "both",
+      "wikidataStatus": "matched",
+      "wikidataIds": [
+        "Q60964375"
+      ],
+      "vehiclesdbStatus": "matched",
+      "vehiclesdbMatches": [
+        {
+          "makeId": "aston-martin",
+          "modelId": "dbx",
+          "make": "Aston Martin",
+          "model": "DBX"
+        }
+      ],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "aston_martin:vanquish",
+      "brand": "Aston Martin",
+      "model": "Vanquish",
+      "group": "both",
+      "wikidataStatus": "matched",
+      "wikidataIds": [
+        "Q750019"
+      ],
+      "vehiclesdbStatus": "matched",
+      "vehiclesdbMatches": [
+        {
+          "makeId": "aston-martin",
+          "modelId": "vanquish",
+          "make": "Aston Martin",
+          "model": "Vanquish"
+        }
+      ],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "bentley:bentayga",
+      "brand": "Bentley",
+      "model": "Bentayga",
+      "group": "both",
+      "wikidataStatus": "matched",
+      "wikidataIds": [
+        "Q19606707"
+      ],
+      "vehiclesdbStatus": "matched",
+      "vehiclesdbMatches": [
+        {
+          "makeId": "bentley",
+          "modelId": "bentayga",
+          "make": "Bentley",
+          "model": "Bentayga"
+        }
+      ],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "bentley:bentayga extended wheelbase",
+      "brand": "Bentley",
+      "model": "Bentayga Extended Wheelbase",
+      "group": "neither",
+      "wikidataStatus": "unmatched",
+      "wikidataIds": [],
+      "vehiclesdbStatus": "unmatched",
+      "vehiclesdbMatches": [],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "bentley:continental gt",
+      "brand": "Bentley",
+      "model": "Continental GT",
+      "group": "both",
+      "wikidataStatus": "matched",
+      "wikidataIds": [
+        "Q818306"
+      ],
+      "vehiclesdbStatus": "matched",
+      "vehiclesdbMatches": [
+        {
+          "makeId": "bentley",
+          "modelId": "continental-gt",
+          "make": "Bentley",
+          "model": "Continental GT"
+        }
+      ],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "bentley:continental gt convertible",
+      "brand": "Bentley",
+      "model": "Continental GT Convertible",
+      "group": "neither",
+      "wikidataStatus": "unmatched",
+      "wikidataIds": [],
+      "vehiclesdbStatus": "unmatched",
+      "vehiclesdbMatches": [],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "bentley:flying spur",
+      "brand": "Bentley",
+      "model": "Flying Spur",
+      "group": "vehiclesdbOnly",
+      "wikidataStatus": "ambiguous",
+      "wikidataIds": [
+        "Q818295",
+        "Q6429876",
+        "Q65130067"
+      ],
+      "vehiclesdbStatus": "matched",
+      "vehiclesdbMatches": [
+        {
+          "makeId": "bentley",
+          "modelId": "flying-spur",
+          "make": "Bentley",
+          "model": "Flying Spur"
+        }
+      ],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "ferrari:amalfi",
+      "brand": "Ferrari",
+      "model": "Amalfi",
+      "group": "both",
+      "wikidataStatus": "matched",
+      "wikidataIds": [
+        "Q136765954"
+      ],
+      "vehiclesdbStatus": "matched",
+      "vehiclesdbMatches": [
+        {
+          "makeId": "ferrari",
+          "modelId": "amalfi",
+          "make": "Ferrari",
+          "model": "Amalfi"
+        }
+      ],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "ferrari:amalfi spider",
+      "brand": "Ferrari",
+      "model": "Amalfi Spider",
+      "group": "neither",
+      "wikidataStatus": "unmatched",
+      "wikidataIds": [],
+      "vehiclesdbStatus": "unmatched",
+      "vehiclesdbMatches": [],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "ferrari:296 gtb",
+      "brand": "Ferrari",
+      "model": "296 GTB",
+      "group": "vehiclesdbOnly",
+      "wikidataStatus": "unmatched",
+      "wikidataIds": [],
+      "vehiclesdbStatus": "matched",
+      "vehiclesdbMatches": [
+        {
+          "makeId": "ferrari",
+          "modelId": "296-gtb",
+          "make": "Ferrari",
+          "model": "296 GTB"
+        }
+      ],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "ferrari:849 testarossa",
+      "brand": "Ferrari",
+      "model": "849 Testarossa",
+      "group": "both",
+      "wikidataStatus": "matched",
+      "wikidataIds": [
+        "Q136214701"
+      ],
+      "vehiclesdbStatus": "matched",
+      "vehiclesdbMatches": [
+        {
+          "makeId": "ferrari",
+          "modelId": "849-testarossa",
+          "make": "Ferrari",
+          "model": "849 Testarossa"
+        }
+      ],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "ferrari:12cilindri coupe",
+      "brand": "Ferrari",
+      "model": "12Cilindri Coupe",
+      "group": "neither",
+      "wikidataStatus": "unmatched",
+      "wikidataIds": [],
+      "vehiclesdbStatus": "unmatched",
+      "vehiclesdbMatches": [],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "ferrari:12cilindri spider",
+      "brand": "Ferrari",
+      "model": "12Cilindri Spider",
+      "group": "vehiclesdbOnly",
+      "wikidataStatus": "unmatched",
+      "wikidataIds": [],
+      "vehiclesdbStatus": "matched",
+      "vehiclesdbMatches": [
+        {
+          "makeId": "ferrari",
+          "modelId": "12cilindri-spider",
+          "make": "Ferrari",
+          "model": "12CILINDRI Spider"
+        }
+      ],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "ferrari:purosangue",
+      "brand": "Ferrari",
+      "model": "Purosangue",
+      "group": "both",
+      "wikidataStatus": "matched",
+      "wikidataIds": [
+        "Q108542232"
+      ],
+      "vehiclesdbStatus": "matched",
+      "vehiclesdbMatches": [
+        {
+          "makeId": "ferrari",
+          "modelId": "purosangue",
+          "make": "Ferrari",
+          "model": "Purosangue"
+        }
+      ],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "mclaren:artura",
+      "brand": "McLaren",
+      "model": "Artura",
+      "group": "both",
+      "wikidataStatus": "matched",
+      "wikidataIds": [
+        "Q102562479"
+      ],
+      "vehiclesdbStatus": "matched",
+      "vehiclesdbMatches": [
+        {
+          "makeId": "mclaren",
+          "modelId": "artura",
+          "make": "McLaren",
+          "model": "Artura"
+        }
+      ],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "mclaren:gts",
+      "brand": "McLaren",
+      "model": "GTS",
+      "group": "both",
+      "wikidataStatus": "matched",
+      "wikidataIds": [
+        "Q123943311"
+      ],
+      "vehiclesdbStatus": "matched",
+      "vehiclesdbMatches": [
+        {
+          "makeId": "mclaren",
+          "modelId": "gts",
+          "make": "McLaren",
+          "model": "Gts"
+        }
+      ],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "mclaren:750s",
+      "brand": "McLaren",
+      "model": "750S",
+      "group": "both",
+      "wikidataStatus": "matched",
+      "wikidataIds": [
+        "Q117884444"
+      ],
+      "vehiclesdbStatus": "matched",
+      "vehiclesdbMatches": [
+        {
+          "makeId": "mclaren",
+          "modelId": "750s",
+          "make": "McLaren",
+          "model": "750S"
+        }
+      ],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "mercedes_benz:cla",
+      "brand": "Mercedes-Benz",
+      "model": "CLA",
+      "group": "vehiclesdbOnly",
+      "wikidataStatus": "unmatched",
+      "wikidataIds": [],
+      "vehiclesdbStatus": "matched",
+      "vehiclesdbMatches": [
+        {
+          "makeId": "mercedes-benz",
+          "modelId": "cla",
+          "make": "Mercedes-Benz",
+          "model": "CLA"
+        }
+      ],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "mercedes_benz:c-class",
+      "brand": "Mercedes-Benz",
+      "model": "C-Class",
+      "group": "vehiclesdbOnly",
+      "wikidataStatus": "unmatched",
+      "wikidataIds": [],
+      "vehiclesdbStatus": "matched",
+      "vehiclesdbMatches": [
+        {
+          "makeId": "mercedes-benz",
+          "modelId": "c-class",
+          "make": "Mercedes-Benz",
+          "model": "C-Class"
+        }
+      ],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "mercedes_benz:e-class sedan long",
+      "brand": "Mercedes-Benz",
+      "model": "E-Class Sedan Long",
+      "group": "neither",
+      "wikidataStatus": "unmatched",
+      "wikidataIds": [],
+      "vehiclesdbStatus": "unmatched",
+      "vehiclesdbMatches": [],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "mercedes_benz:s-class",
+      "brand": "Mercedes-Benz",
+      "model": "S-Class",
+      "group": "vehiclesdbOnly",
+      "wikidataStatus": "unmatched",
+      "wikidataIds": [],
+      "vehiclesdbStatus": "matched",
+      "vehiclesdbMatches": [
+        {
+          "makeId": "mercedes-benz",
+          "modelId": "s-class",
+          "make": "Mercedes-Benz",
+          "model": "S-Class"
+        }
+      ],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "mercedes_benz:mercedes-maybach s-class",
+      "brand": "Mercedes-Benz",
+      "model": "Mercedes-Maybach S-Class",
+      "group": "neither",
+      "wikidataStatus": "unmatched",
+      "wikidataIds": [],
+      "vehiclesdbStatus": "unmatched",
+      "vehiclesdbMatches": [],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "mercedes_benz:e-class sedan",
+      "brand": "Mercedes-Benz",
+      "model": "E-Class Sedan",
+      "group": "neither",
+      "wikidataStatus": "unmatched",
+      "wikidataIds": [],
+      "vehiclesdbStatus": "unmatched",
+      "vehiclesdbMatches": [],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "mercedes_benz:eqs",
+      "brand": "Mercedes-Benz",
+      "model": "EQS",
+      "group": "vehiclesdbOnly",
+      "wikidataStatus": "unmatched",
+      "wikidataIds": [],
+      "vehiclesdbStatus": "matched",
+      "vehiclesdbMatches": [
+        {
+          "makeId": "mercedes-benz",
+          "modelId": "eqs",
+          "make": "Mercedes-Benz",
+          "model": "EQS"
+        }
+      ],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "mercedes_benz:mercedes-maybach eqs suv",
+      "brand": "Mercedes-Benz",
+      "model": "Mercedes-Maybach EQS SUV",
+      "group": "neither",
+      "wikidataStatus": "unmatched",
+      "wikidataIds": [],
+      "vehiclesdbStatus": "unmatched",
+      "vehiclesdbMatches": [],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "mercedes_benz:gla",
+      "brand": "Mercedes-Benz",
+      "model": "GLA",
+      "group": "both",
+      "wikidataStatus": "matched",
+      "wikidataIds": [
+        "Q11338233"
+      ],
+      "vehiclesdbStatus": "matched",
+      "vehiclesdbMatches": [
+        {
+          "makeId": "mercedes-benz",
+          "modelId": "gla",
+          "make": "Mercedes-Benz",
+          "model": "GLA"
+        }
+      ],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "mercedes_benz:glc",
+      "brand": "Mercedes-Benz",
+      "model": "GLC",
+      "group": "vehiclesdbOnly",
+      "wikidataStatus": "unmatched",
+      "wikidataIds": [],
+      "vehiclesdbStatus": "matched",
+      "vehiclesdbMatches": [
+        {
+          "makeId": "mercedes-benz",
+          "modelId": "glc",
+          "make": "Mercedes-Benz",
+          "model": "GLC"
+        }
+      ],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "mercedes_benz:gle",
+      "brand": "Mercedes-Benz",
+      "model": "GLE",
+      "group": "vehiclesdbOnly",
+      "wikidataStatus": "unmatched",
+      "wikidataIds": [],
+      "vehiclesdbStatus": "matched",
+      "vehiclesdbMatches": [
+        {
+          "makeId": "mercedes-benz",
+          "modelId": "gle",
+          "make": "Mercedes-Benz",
+          "model": "GLE"
+        }
+      ],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "mercedes_benz:gls",
+      "brand": "Mercedes-Benz",
+      "model": "GLS",
+      "group": "vehiclesdbOnly",
+      "wikidataStatus": "unmatched",
+      "wikidataIds": [],
+      "vehiclesdbStatus": "matched",
+      "vehiclesdbMatches": [
+        {
+          "makeId": "mercedes-benz",
+          "modelId": "gls",
+          "make": "Mercedes-Benz",
+          "model": "GLS"
+        }
+      ],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "mercedes_benz:mercedes-maybach gls",
+      "brand": "Mercedes-Benz",
+      "model": "Mercedes-Maybach GLS",
+      "group": "neither",
+      "wikidataStatus": "unmatched",
+      "wikidataIds": [],
+      "vehiclesdbStatus": "unmatched",
+      "vehiclesdbMatches": [],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "mercedes_benz:g-class",
+      "brand": "Mercedes-Benz",
+      "model": "G-Class",
+      "group": "vehiclesdbOnly",
+      "wikidataStatus": "unmatched",
+      "wikidataIds": [],
+      "vehiclesdbStatus": "matched",
+      "vehiclesdbMatches": [
+        {
+          "makeId": "mercedes-benz",
+          "modelId": "g-class",
+          "make": "Mercedes-Benz",
+          "model": "G-Class"
+        }
+      ],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "mercedes_benz:glc coupé",
+      "brand": "Mercedes-Benz",
+      "model": "GLC Coupé",
+      "group": "neither",
+      "wikidataStatus": "unmatched",
+      "wikidataIds": [],
+      "vehiclesdbStatus": "unmatched",
+      "vehiclesdbMatches": [],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "mercedes_benz:gle coupé",
+      "brand": "Mercedes-Benz",
+      "model": "GLE Coupé",
+      "group": "neither",
+      "wikidataStatus": "unmatched",
+      "wikidataIds": [],
+      "vehiclesdbStatus": "unmatched",
+      "vehiclesdbMatches": [],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "mercedes_benz:cle cabriolet",
+      "brand": "Mercedes-Benz",
+      "model": "CLE Cabriolet",
+      "group": "neither",
+      "wikidataStatus": "unmatched",
+      "wikidataIds": [],
+      "vehiclesdbStatus": "unmatched",
+      "vehiclesdbMatches": [],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "mercedes_benz:mercedes-maybach sl monogram series",
+      "brand": "Mercedes-Benz",
+      "model": "Mercedes-Maybach SL Monogram Series",
+      "group": "neither",
+      "wikidataStatus": "unmatched",
+      "wikidataIds": [],
+      "vehiclesdbStatus": "unmatched",
+      "vehiclesdbMatches": [],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "mercedes_benz:v-class",
+      "brand": "Mercedes-Benz",
+      "model": "V-Class",
+      "group": "both",
+      "wikidataStatus": "matched",
+      "wikidataIds": [
+        "Q1756653"
+      ],
+      "vehiclesdbStatus": "matched",
+      "vehiclesdbMatches": [
+        {
+          "makeId": "mercedes-benz",
+          "modelId": "v-class",
+          "make": "Mercedes-Benz",
+          "model": "V-Class"
+        }
+      ],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "mercedes_benz:a-class hatchback",
+      "brand": "Mercedes-Benz",
+      "model": "A-Class Hatchback",
+      "group": "neither",
+      "wikidataStatus": "unmatched",
+      "wikidataIds": [],
+      "vehiclesdbStatus": "unmatched",
+      "vehiclesdbMatches": [],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "mercedes_benz:cle coupé",
+      "brand": "Mercedes-Benz",
+      "model": "CLE Coupé",
+      "group": "neither",
+      "wikidataStatus": "unmatched",
+      "wikidataIds": [],
+      "vehiclesdbStatus": "unmatched",
+      "vehiclesdbMatches": [],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "mercedes_benz:mercedes-amg gt coupé",
+      "brand": "Mercedes-Benz",
+      "model": "Mercedes-AMG GT Coupé",
+      "group": "neither",
+      "wikidataStatus": "unmatched",
+      "wikidataIds": [],
+      "vehiclesdbStatus": "unmatched",
+      "vehiclesdbMatches": [],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "mercedes_benz:glc electric",
+      "brand": "Mercedes-Benz",
+      "model": "GLC Electric",
+      "group": "neither",
+      "wikidataStatus": "unmatched",
+      "wikidataIds": [],
+      "vehiclesdbStatus": "unmatched",
+      "vehiclesdbMatches": [],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "mercedes_benz:eqs suv",
+      "brand": "Mercedes-Benz",
+      "model": "EQS SUV",
+      "group": "neither",
+      "wikidataStatus": "unmatched",
+      "wikidataIds": [],
+      "vehiclesdbStatus": "unmatched",
+      "vehiclesdbMatches": [],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "nissan:tekton",
+      "brand": "Nissan",
+      "model": "Tekton",
+      "group": "wikidataOnly",
+      "wikidataStatus": "matched",
+      "wikidataIds": [
+        "Q136450180"
+      ],
+      "vehiclesdbStatus": "unmatched",
+      "vehiclesdbMatches": [],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "nissan:gravite",
+      "brand": "Nissan",
+      "model": "Gravite",
+      "group": "neither",
+      "wikidataStatus": "unmatched",
+      "wikidataIds": [],
+      "vehiclesdbStatus": "unmatched",
+      "vehiclesdbMatches": [],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "nissan:magnite",
+      "brand": "Nissan",
+      "model": "Magnite",
+      "group": "wikidataOnly",
+      "wikidataStatus": "matched",
+      "wikidataIds": [
+        "Q97501874"
+      ],
+      "vehiclesdbStatus": "unmatched",
+      "vehiclesdbMatches": [],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "porsche:911",
+      "brand": "Porsche",
+      "model": "911",
+      "group": "vehiclesdbOnly",
+      "wikidataStatus": "ambiguous",
+      "wikidataIds": [
+        "Q219357",
+        "Q1075802"
+      ],
+      "vehiclesdbStatus": "matched",
+      "vehiclesdbMatches": [
+        {
+          "makeId": "porsche",
+          "modelId": "911",
+          "make": "Porsche",
+          "model": "911"
+        }
+      ],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "porsche:taycan",
+      "brand": "Porsche",
+      "model": "Taycan",
+      "group": "both",
+      "wikidataStatus": "matched",
+      "wikidataIds": [
+        "Q56307011"
+      ],
+      "vehiclesdbStatus": "matched",
+      "vehiclesdbMatches": [
+        {
+          "makeId": "porsche",
+          "modelId": "taycan",
+          "make": "Porsche",
+          "model": "Taycan"
+        }
+      ],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "porsche:panamera",
+      "brand": "Porsche",
+      "model": "Panamera",
+      "group": "both",
+      "wikidataStatus": "matched",
+      "wikidataIds": [
+        "Q501349"
+      ],
+      "vehiclesdbStatus": "matched",
+      "vehiclesdbMatches": [
+        {
+          "makeId": "porsche",
+          "modelId": "panamera",
+          "make": "Porsche",
+          "model": "Panamera"
+        }
+      ],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "porsche:macan",
+      "brand": "Porsche",
+      "model": "Macan",
+      "group": "both",
+      "wikidataStatus": "matched",
+      "wikidataIds": [
+        "Q2753440"
+      ],
+      "vehiclesdbStatus": "matched",
+      "vehiclesdbMatches": [
+        {
+          "makeId": "porsche",
+          "modelId": "macan",
+          "make": "Porsche",
+          "model": "Macan"
+        }
+      ],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "porsche:cayenne",
+      "brand": "Porsche",
+      "model": "Cayenne",
+      "group": "both",
+      "wikidataStatus": "matched",
+      "wikidataIds": [
+        "Q337148"
+      ],
+      "vehiclesdbStatus": "matched",
+      "vehiclesdbMatches": [
+        {
+          "makeId": "porsche",
+          "modelId": "cayenne",
+          "make": "Porsche",
+          "model": "Cayenne"
+        }
+      ],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "renault:duster",
+      "brand": "Renault",
+      "model": "Duster",
+      "group": "both",
+      "wikidataStatus": "matched",
+      "wikidataIds": [
+        "Q950506"
+      ],
+      "vehiclesdbStatus": "matched",
+      "vehiclesdbMatches": [
+        {
+          "makeId": "renault",
+          "modelId": "duster",
+          "make": "Renault",
+          "model": "Duster"
+        }
+      ],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "renault:triber",
+      "brand": "Renault",
+      "model": "Triber",
+      "group": "wikidataOnly",
+      "wikidataStatus": "matched",
+      "wikidataIds": [
+        "Q65125527"
+      ],
+      "vehiclesdbStatus": "unmatched",
+      "vehiclesdbMatches": [],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "renault:kiger",
+      "brand": "Renault",
+      "model": "Kiger",
+      "group": "wikidataOnly",
+      "wikidataStatus": "matched",
+      "wikidataIds": [
+        "Q99934822"
+      ],
+      "vehiclesdbStatus": "unmatched",
+      "vehiclesdbMatches": [],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "renault:kwid",
+      "brand": "Renault",
+      "model": "Kwid",
+      "group": "both",
+      "wikidataStatus": "matched",
+      "wikidataIds": [
+        "Q19960305"
+      ],
+      "vehiclesdbStatus": "matched",
+      "vehiclesdbMatches": [
+        {
+          "makeId": "renault",
+          "modelId": "kwid",
+          "make": "Renault",
+          "model": "Kwid"
+        }
+      ],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "rolls_royce:ghost",
+      "brand": "Rolls-Royce",
+      "model": "Ghost",
+      "group": "vehiclesdbOnly",
+      "wikidataStatus": "ambiguous",
+      "wikidataIds": [
+        "Q1510648",
+        "Q97926280"
+      ],
+      "vehiclesdbStatus": "matched",
+      "vehiclesdbMatches": [
+        {
+          "makeId": "rolls-royce",
+          "modelId": "ghost",
+          "make": "Rolls-Royce",
+          "model": "Ghost"
+        }
+      ],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "rolls_royce:phantom",
+      "brand": "Rolls-Royce",
+      "model": "Phantom",
+      "group": "both",
+      "wikidataStatus": "matched",
+      "wikidataIds": [
+        "Q33657874"
+      ],
+      "vehiclesdbStatus": "matched",
+      "vehiclesdbMatches": [
+        {
+          "makeId": "rolls-royce",
+          "modelId": "phantom",
+          "make": "Rolls-Royce",
+          "model": "Phantom"
+        }
+      ],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "rolls_royce:cullinan",
+      "brand": "Rolls-Royce",
+      "model": "Cullinan",
+      "group": "both",
+      "wikidataStatus": "matched",
+      "wikidataIds": [
+        "Q30972583"
+      ],
+      "vehiclesdbStatus": "matched",
+      "vehiclesdbMatches": [
+        {
+          "makeId": "rolls-royce",
+          "modelId": "cullinan",
+          "make": "Rolls-Royce",
+          "model": "Cullinan"
+        }
+      ],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "rolls_royce:spectre",
+      "brand": "Rolls-Royce",
+      "model": "Spectre",
+      "group": "both",
+      "wikidataStatus": "matched",
+      "wikidataIds": [
+        "Q112567175"
+      ],
+      "vehiclesdbStatus": "matched",
+      "vehiclesdbMatches": [
+        {
+          "makeId": "rolls-royce",
+          "modelId": "spectre",
+          "make": "Rolls-Royce",
+          "model": "Spectre"
+        }
+      ],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "skoda:kylaq",
+      "brand": "Škoda",
+      "model": "Kylaq",
+      "group": "wikidataOnly",
+      "wikidataStatus": "matched",
+      "wikidataIds": [
+        "Q130223132"
+      ],
+      "vehiclesdbStatus": "unmatched",
+      "vehiclesdbMatches": [],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "skoda:slavia",
+      "brand": "Škoda",
+      "model": "Slavia",
+      "group": "wikidataOnly",
+      "wikidataStatus": "matched",
+      "wikidataIds": [
+        "Q109315466"
+      ],
+      "vehiclesdbStatus": "unmatched",
+      "vehiclesdbMatches": [],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "skoda:kushaq",
+      "brand": "Škoda",
+      "model": "Kushaq",
+      "group": "wikidataOnly",
+      "wikidataStatus": "matched",
+      "wikidataIds": [
+        "Q105044283"
+      ],
+      "vehiclesdbStatus": "unmatched",
+      "vehiclesdbMatches": [],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "skoda:kodiaq",
+      "brand": "Škoda",
+      "model": "Kodiaq",
+      "group": "both",
+      "wikidataStatus": "matched",
+      "wikidataIds": [
+        "Q11832265"
+      ],
+      "vehiclesdbStatus": "matched",
+      "vehiclesdbMatches": [
+        {
+          "makeId": "skoda",
+          "modelId": "kodiaq",
+          "make": "Škoda",
+          "model": "Kodiaq"
+        }
+      ],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "skoda:octavia rs",
+      "brand": "Škoda",
+      "model": "Octavia RS",
+      "group": "wikidataOnly",
+      "wikidataStatus": "matched",
+      "wikidataIds": [
+        "Q16689282"
+      ],
+      "vehiclesdbStatus": "unmatched",
+      "vehiclesdbMatches": [],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "skoda:superb",
+      "brand": "Škoda",
+      "model": "Superb",
+      "group": "vehiclesdbOnly",
+      "wikidataStatus": "ambiguous",
+      "wikidataIds": [
+        "Q392083",
+        "Q392060"
+      ],
+      "vehiclesdbStatus": "matched",
+      "vehiclesdbMatches": [
+        {
+          "makeId": "skoda",
+          "modelId": "superb",
+          "make": "Škoda",
+          "model": "Superb"
+        }
+      ],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "volkswagen:taigun",
+      "brand": "Volkswagen",
+      "model": "Taigun",
+      "group": "wikidataOnly",
+      "wikidataStatus": "matched",
+      "wikidataIds": [
+        "Q7940334"
+      ],
+      "vehiclesdbStatus": "unmatched",
+      "vehiclesdbMatches": [],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "volkswagen:tayron",
+      "brand": "Volkswagen",
+      "model": "Tayron",
+      "group": "both",
+      "wikidataStatus": "matched",
+      "wikidataIds": [
+        "Q56402354"
+      ],
+      "vehiclesdbStatus": "matched",
+      "vehiclesdbMatches": [
+        {
+          "makeId": "volkswagen",
+          "modelId": "tayron",
+          "make": "Volkswagen",
+          "model": "Tayron"
+        }
+      ],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "volkswagen:virtus",
+      "brand": "Volkswagen",
+      "model": "Virtus",
+      "group": "both",
+      "wikidataStatus": "matched",
+      "wikidataIds": [
+        "Q43706733"
+      ],
+      "vehiclesdbStatus": "matched",
+      "vehiclesdbMatches": [
+        {
+          "makeId": "volkswagen",
+          "modelId": "virtus",
+          "make": "Volkswagen",
+          "model": "Virtus"
+        }
+      ],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "volkswagen:golf gti",
+      "brand": "Volkswagen",
+      "model": "Golf GTI",
+      "group": "wikidataOnly",
+      "wikidataStatus": "matched",
+      "wikidataIds": [
+        "Q12072920"
+      ],
+      "vehiclesdbStatus": "unmatched",
+      "vehiclesdbMatches": [],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "volvo_cars:xc90",
+      "brand": "Volvo Cars",
+      "model": "XC90",
+      "group": "neither",
+      "wikidataStatus": "unmatched",
+      "wikidataIds": [],
+      "vehiclesdbStatus": "unmatched",
+      "vehiclesdbMatches": [],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "volvo_cars:xc60",
+      "brand": "Volvo Cars",
+      "model": "XC60",
+      "group": "neither",
+      "wikidataStatus": "unmatched",
+      "wikidataIds": [],
+      "vehiclesdbStatus": "unmatched",
+      "vehiclesdbMatches": [],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "volvo_cars:ec40",
+      "brand": "Volvo Cars",
+      "model": "EC40",
+      "group": "neither",
+      "wikidataStatus": "unmatched",
+      "wikidataIds": [],
+      "vehiclesdbStatus": "unmatched",
+      "vehiclesdbMatches": [],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "volvo_cars:ex30",
+      "brand": "Volvo Cars",
+      "model": "EX30",
+      "group": "neither",
+      "wikidataStatus": "unmatched",
+      "wikidataIds": [],
+      "vehiclesdbStatus": "unmatched",
+      "vehiclesdbMatches": [],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "volvo_cars:ex90",
+      "brand": "Volvo Cars",
+      "model": "EX90",
+      "group": "neither",
+      "wikidataStatus": "unmatched",
+      "wikidataIds": [],
+      "vehiclesdbStatus": "unmatched",
+      "vehiclesdbMatches": [],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "isuzu:mu-x",
+      "brand": "Isuzu",
+      "model": "mu-X",
+      "group": "both",
+      "wikidataStatus": "matched",
+      "wikidataIds": [
+        "Q18559560"
+      ],
+      "vehiclesdbStatus": "matched",
+      "vehiclesdbMatches": [
+        {
+          "makeId": "isuzu",
+          "modelId": "mu-x",
+          "make": "Isuzu",
+          "model": "Mu-X"
+        }
+      ],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "mg:hector tomahawk ev",
+      "brand": "MG Motor",
+      "model": "Hector Tomahawk EV",
+      "group": "neither",
+      "wikidataStatus": "unmatched",
+      "wikidataIds": [],
+      "vehiclesdbStatus": "unmatched",
+      "vehiclesdbMatches": [],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "mg:hector tomahawk phev",
+      "brand": "MG Motor",
+      "model": "Hector Tomahawk PHEV",
+      "group": "neither",
+      "wikidataStatus": "unmatched",
+      "wikidataIds": [],
+      "vehiclesdbStatus": "unmatched",
+      "vehiclesdbMatches": [],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "mg:majestor",
+      "brand": "MG Motor",
+      "model": "Majestor",
+      "group": "neither",
+      "wikidataStatus": "unmatched",
+      "wikidataIds": [],
+      "vehiclesdbStatus": "unmatched",
+      "vehiclesdbMatches": [],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "mg:cyberster",
+      "brand": "MG Motor",
+      "model": "Cyberster",
+      "group": "neither",
+      "wikidataStatus": "unmatched",
+      "wikidataIds": [],
+      "vehiclesdbStatus": "unmatched",
+      "vehiclesdbMatches": [],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "mg:m9",
+      "brand": "MG Motor",
+      "model": "M9",
+      "group": "neither",
+      "wikidataStatus": "unmatched",
+      "wikidataIds": [],
+      "vehiclesdbStatus": "unmatched",
+      "vehiclesdbMatches": [],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "toyota:urban cruiser ebella",
+      "brand": "Toyota",
+      "model": "Urban Cruiser Ebella",
+      "group": "neither",
+      "wikidataStatus": "unmatched",
+      "wikidataIds": [],
+      "vehiclesdbStatus": "unmatched",
+      "vehiclesdbMatches": [],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "mahindra:xuv 3xo ev",
+      "brand": "Mahindra",
+      "model": "XUV 3XO EV",
+      "group": "neither",
+      "wikidataStatus": "unmatched",
+      "wikidataIds": [],
+      "vehiclesdbStatus": "unmatched",
+      "vehiclesdbMatches": [],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "mahindra:xev 9s",
+      "brand": "Mahindra",
+      "model": "XEV 9S",
+      "group": "neither",
+      "wikidataStatus": "unmatched",
+      "wikidataIds": [],
+      "vehiclesdbStatus": "unmatched",
+      "vehiclesdbMatches": [],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "lotus:eletre",
+      "brand": "Lotus",
+      "model": "Eletre",
+      "group": "vehiclesdbOnly",
+      "wikidataStatus": "unmatched",
+      "wikidataIds": [],
+      "vehiclesdbStatus": "matched",
+      "vehiclesdbMatches": [
+        {
+          "makeId": "lotus",
+          "modelId": "eletre",
+          "make": "Lotus",
+          "model": "Eletre"
+        }
+      ],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "lotus:emeya",
+      "brand": "Lotus",
+      "model": "Emeya",
+      "group": "vehiclesdbOnly",
+      "wikidataStatus": "unmatched",
+      "wikidataIds": [],
+      "vehiclesdbStatus": "matched",
+      "vehiclesdbMatches": [
+        {
+          "makeId": "lotus",
+          "modelId": "emeya",
+          "make": "Lotus",
+          "model": "Emeya"
+        }
+      ],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "id": "lotus:emira",
+      "brand": "Lotus",
+      "model": "Emira",
+      "group": "vehiclesdbOnly",
+      "wikidataStatus": "unmatched",
+      "wikidataIds": [],
+      "vehiclesdbStatus": "matched",
+      "vehiclesdbMatches": [
+        {
+          "makeId": "lotus",
+          "modelId": "emira",
+          "make": "Lotus",
+          "model": "Emira"
+        }
+      ],
+      "crossSourceEquivalence": "not_verified",
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    }
+  ],
+  "publicationApproved": false
+}
