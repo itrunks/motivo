@@ -1,0 +1,531 @@
+{
+  "retrieval_scope": "India OEM catalogue indexed excerpts retrieved 2026-11-30; model identity only",
+  "models": [
+    {
+      "brand": "Kia",
+      "model": "Sonet",
+      "source_url": "https://www.kia.com/in/home.html",
+      "checked_at": "2026-11-30",
+      "status": "bounded_indexed_oem_review",
+      "publication_review": "pending",
+      "observations": {
+        "listed_in_india_oem_catalogue": true
+      },
+      "gaps": [
+        {
+          "field": "exact_variant_matrix",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue identity review"
+        },
+        {
+          "field": "variant_feature_applicability",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue identity review"
+        },
+        {
+          "field": "current_variant_prices",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue identity review"
+        },
+        {
+          "field": "NVH",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue identity review"
+        },
+        {
+          "field": "suspension_tuning",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue identity review"
+        },
+        {
+          "field": "real_world_efficiency",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue identity review"
+        },
+        {
+          "field": "ownership_cost",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue identity review"
+        },
+        {
+          "field": "OEM_accessories",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue identity review"
+        },
+        {
+          "field": "warranty",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue identity review"
+        }
+      ]
+    },
+    {
+      "brand": "Kia",
+      "model": "Syros",
+      "source_url": "https://www.kia.com/in/home.html",
+      "checked_at": "2026-11-30",
+      "status": "bounded_indexed_oem_review",
+      "publication_review": "pending",
+      "observations": {
+        "listed_in_india_oem_catalogue": true
+      },
+      "gaps": [
+        {
+          "field": "exact_variant_matrix",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue identity review"
+        },
+        {
+          "field": "variant_feature_applicability",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue identity review"
+        },
+        {
+          "field": "current_variant_prices",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue identity review"
+        },
+        {
+          "field": "NVH",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue identity review"
+        },
+        {
+          "field": "suspension_tuning",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue identity review"
+        },
+        {
+          "field": "real_world_efficiency",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue identity review"
+        },
+        {
+          "field": "ownership_cost",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue identity review"
+        },
+        {
+          "field": "OEM_accessories",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue identity review"
+        },
+        {
+          "field": "warranty",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue identity review"
+        }
+      ]
+    },
+    {
+      "brand": "Kia",
+      "model": "Seltos",
+      "source_url": "https://www.kia.com/in/home.html",
+      "checked_at": "2026-11-30",
+      "status": "bounded_indexed_oem_review",
+      "publication_review": "pending",
+      "observations": {
+        "listed_in_india_oem_catalogue": true
+      },
+      "gaps": [
+        {
+          "field": "exact_variant_matrix",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue identity review"
+        },
+        {
+          "field": "variant_feature_applicability",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue identity review"
+        },
+        {
+          "field": "current_variant_prices",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue identity review"
+        },
+        {
+          "field": "NVH",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue identity review"
+        },
+        {
+          "field": "suspension_tuning",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue identity review"
+        },
+        {
+          "field": "real_world_efficiency",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue identity review"
+        },
+        {
+          "field": "ownership_cost",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue identity review"
+        },
+        {
+          "field": "OEM_accessories",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue identity review"
+        },
+        {
+          "field": "warranty",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue identity review"
+        }
+      ]
+    },
+    {
+      "brand": "Kia",
+      "model": "Carens",
+      "source_url": "https://www.kia.com/in/home.html",
+      "checked_at": "2026-11-30",
+      "status": "bounded_indexed_oem_review",
+      "publication_review": "pending",
+      "observations": {
+        "listed_in_india_oem_catalogue": true
+      },
+      "gaps": [
+        {
+          "field": "exact_variant_matrix",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue identity review"
+        },
+        {
+          "field": "variant_feature_applicability",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue identity review"
+        },
+        {
+          "field": "current_variant_prices",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue identity review"
+        },
+        {
+          "field": "NVH",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue identity review"
+        },
+        {
+          "field": "suspension_tuning",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue identity review"
+        },
+        {
+          "field": "real_world_efficiency",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue identity review"
+        },
+        {
+          "field": "ownership_cost",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue identity review"
+        },
+        {
+          "field": "OEM_accessories",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue identity review"
+        },
+        {
+          "field": "warranty",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue identity review"
+        }
+      ]
+    },
+    {
+      "brand": "Kia",
+      "model": "Carens Clavis",
+      "source_url": "https://www.kia.com/in/home.html",
+      "checked_at": "2026-11-30",
+      "status": "bounded_indexed_oem_review",
+      "publication_review": "pending",
+      "observations": {
+        "listed_in_india_oem_catalogue": true
+      },
+      "gaps": [
+        {
+          "field": "exact_variant_matrix",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue identity review"
+        },
+        {
+          "field": "variant_feature_applicability",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue identity review"
+        },
+        {
+          "field": "current_variant_prices",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue identity review"
+        },
+        {
+          "field": "NVH",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue identity review"
+        },
+        {
+          "field": "suspension_tuning",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue identity review"
+        },
+        {
+          "field": "real_world_efficiency",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue identity review"
+        },
+        {
+          "field": "ownership_cost",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue identity review"
+        },
+        {
+          "field": "OEM_accessories",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue identity review"
+        },
+        {
+          "field": "warranty",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue identity review"
+        }
+      ]
+    },
+    {
+      "brand": "Kia",
+      "model": "Carnival",
+      "source_url": "https://www.kia.com/in/home.html",
+      "checked_at": "2026-11-30",
+      "status": "bounded_indexed_oem_review",
+      "publication_review": "pending",
+      "observations": {
+        "listed_in_india_oem_catalogue": true
+      },
+      "gaps": [
+        {
+          "field": "exact_variant_matrix",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue identity review"
+        },
+        {
+          "field": "variant_feature_applicability",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue identity review"
+        },
+        {
+          "field": "current_variant_prices",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue identity review"
+        },
+        {
+          "field": "NVH",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue identity review"
+        },
+        {
+          "field": "suspension_tuning",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue identity review"
+        },
+        {
+          "field": "real_world_efficiency",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue identity review"
+        },
+        {
+          "field": "ownership_cost",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue identity review"
+        },
+        {
+          "field": "OEM_accessories",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue identity review"
+        },
+        {
+          "field": "warranty",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue identity review"
+        }
+      ]
+    },
+    {
+      "brand": "Kia",
+      "model": "Carens Clavis EV",
+      "source_url": "https://www.kia.com/in/home.html",
+      "checked_at": "2026-11-30",
+      "status": "bounded_indexed_oem_review",
+      "publication_review": "pending",
+      "observations": {
+        "listed_in_india_oem_catalogue": true
+      },
+      "gaps": [
+        {
+          "field": "exact_variant_matrix",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue identity review"
+        },
+        {
+          "field": "variant_feature_applicability",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue identity review"
+        },
+        {
+          "field": "current_variant_prices",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue identity review"
+        },
+        {
+          "field": "NVH",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue identity review"
+        },
+        {
+          "field": "suspension_tuning",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue identity review"
+        },
+        {
+          "field": "real_world_efficiency",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue identity review"
+        },
+        {
+          "field": "ownership_cost",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue identity review"
+        },
+        {
+          "field": "OEM_accessories",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue identity review"
+        },
+        {
+          "field": "warranty",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue identity review"
+        }
+      ]
+    },
+    {
+      "brand": "Kia",
+      "model": "EV6",
+      "source_url": "https://www.kia.com/in/home.html",
+      "checked_at": "2026-11-30",
+      "status": "bounded_indexed_oem_review",
+      "publication_review": "pending",
+      "observations": {
+        "listed_in_india_oem_catalogue": true
+      },
+      "gaps": [
+        {
+          "field": "exact_variant_matrix",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue identity review"
+        },
+        {
+          "field": "variant_feature_applicability",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue identity review"
+        },
+        {
+          "field": "current_variant_prices",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue identity review"
+        },
+        {
+          "field": "NVH",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue identity review"
+        },
+        {
+          "field": "suspension_tuning",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue identity review"
+        },
+        {
+          "field": "real_world_efficiency",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue identity review"
+        },
+        {
+          "field": "ownership_cost",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue identity review"
+        },
+        {
+          "field": "OEM_accessories",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue identity review"
+        },
+        {
+          "field": "warranty",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue identity review"
+        }
+      ]
+    },
+    {
+      "brand": "Kia",
+      "model": "EV9",
+      "source_url": "https://www.kia.com/in/home.html",
+      "checked_at": "2026-11-30",
+      "status": "bounded_indexed_oem_review",
+      "publication_review": "pending",
+      "observations": {
+        "listed_in_india_oem_catalogue": true
+      },
+      "gaps": [
+        {
+          "field": "exact_variant_matrix",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue identity review"
+        },
+        {
+          "field": "variant_feature_applicability",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue identity review"
+        },
+        {
+          "field": "current_variant_prices",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue identity review"
+        },
+        {
+          "field": "NVH",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue identity review"
+        },
+        {
+          "field": "suspension_tuning",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue identity review"
+        },
+        {
+          "field": "real_world_efficiency",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue identity review"
+        },
+        {
+          "field": "ownership_cost",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue identity review"
+        },
+        {
+          "field": "OEM_accessories",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue identity review"
+        },
+        {
+          "field": "warranty",
+          "status": "not_available",
+          "reason": "Not established in bounded catalogue identity review"
+        }
+      ]
+    }
+  ],
+  "new_inventory_candidates": [
+    "Sorento",
+    "Syros EV"
+  ]
+}
