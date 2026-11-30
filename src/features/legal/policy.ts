@@ -8,3 +8,12 @@ export type Consent={analytics:boolean;advertising:boolean};
 export const defaultConsent:Consent={analytics:false,advertising:false};
 export function canActivate(kind:keyof Consent,consent:Consent,providerApproved:boolean){return providerApproved&&consent[kind]===true;}
 export const providersApproved=false;
+
+export const consentKey='motivo.consent.v1';
+export function decodeConsent(raw:string|null):Consent{
+ try{const v=JSON.parse(raw??'null');if(v?.version===1&&typeof v.analytics==='boolean'&&typeof v.advertising==='boolean')return {analytics:v.analytics,advertising:v.advertising};}catch{}
+ return {...defaultConsent};
+}
+export function readConsent():Consent{try{return decodeConsent(typeof localStorage==='undefined'?null:localStorage.getItem(consentKey));}catch{return {...defaultConsent};}}
+export function saveConsent(v:Consent):boolean{try{if(typeof localStorage==='undefined')return false;localStorage.setItem(consentKey,JSON.stringify({version:1,...v}));return true;}catch{return false;}}
+export function clearConsent():boolean{try{if(typeof localStorage==='undefined')return false;localStorage.removeItem(consentKey);return true;}catch{return false;}}
