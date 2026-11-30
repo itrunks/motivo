@@ -437,3 +437,7 @@ CI 46403046987 and 46403047153 passed; static regression artifact 15371131924 re
 ### Local publisher QA checkpoint
 
 At commit 872ba37, normalized validation and offline planner tests passed in run 46403819440. Emulator publisher tests and live browser run 46403819357 are pending. No new screenshots available at inspection. Create-only publisher and overwrite rejection test are implemented but not yet verified. Production launch remains NO GO.
+
+### Verified local publisher checkpoint
+
+Run 46403819440 at 872ba37 passed all job steps, including repository, security rules, create-only publisher overwrite rejection and original row preservation. Extended live browser run 46403819357 reached browser/emulator execution after successful build and browser installation; artifacts pending at inspection. Production remains NO GO; privileged writer immutability, approved data and legal/infrastructure gates remain open.
