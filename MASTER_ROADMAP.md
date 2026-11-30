@@ -339,3 +339,7 @@ Four global OEM model identities reviewed; 36 India applicability gaps retained.
 
 ## Owner-approved optional evidence policy (2026-11-30)
 Optional fields unavailable after bounded review are `not_available`, never `not_supported` unless explicitly confirmed by OEM. Preserve conflicting observations as `conflicting_data`. Close bounded reviews as `completed_with_gaps`; defer optional enrichment until after launch. Model identity and market availability must not be inferred from missing evidence. Structural validation does not certify factual accuracy. Security, legal/source rights, production validation and explicit Firebase approval remain mandatory gates. No fabricated facts or production import.
+
+
+## Stage 2 disposition closure (2026-11-30)
+251/251 registered model dispositions closed with gaps. This is administrative closure, not factual certification. Kia/Toyota/MG prior records await independent verification. Ferrari Amalfi Spider identity and India availability not established: exclude from publication. Tata/Mahindra bounded identity sources registered; retail availability and variant details unresolved. Stage 3 must quarantine unsupported facts, verify publication eligibility and source rights. Production Firebase import remains prohibited pending mandatory gates. Final CI pending.
