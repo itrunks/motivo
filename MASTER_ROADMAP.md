@@ -355,3 +355,7 @@ Stage 2 and Stage 3 CI passed at 90943a6. Reviewed repository registries: 53 Sta
 
 ## Stage 3 source review checkpoint
 Import contract CI passed at 537ff24. Independently observed Fronx and Venue OEM product identities; NEXA terms do not establish commercial reuse permission, Hyundai terms restrict use and copying. Both remain quarantined pending legal eligibility; no other sources independently reviewed in this checkpoint. Added isolated populated synthetic catalogue test and negative pending-source test; CI pending. Zero production documents or Firebase writes.
+
+
+## Stage 3 alternative source checkpoint
+All four CI workflows passed at ce0b33d. Wikidata structured data CC0 verified; three global identity matches (Venue, i20, Fronx) recorded, not current India availability. NHTSA vPIC US scope, OGD India dataset-specific review pending, VAHAN authorization constraints, existing provider contract unverified. Zero promotions; 251 quarantined. No Firebase writes. See stage3-alternative-sources-2026-11-30.json.
