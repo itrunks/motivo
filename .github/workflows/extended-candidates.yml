@@ -1,0 +1,19 @@
+name: Extended candidate validation
+on:
+  push:
+    branches: [stage8-catalogue-local]
+    paths:
+      - 'scripts/validate_extended_candidates.py'
+      - 'research/india/extended-name-candidates.json'
+      - 'research/india/identity-normalization-candidates.json'
+      - '.github/workflows/extended-candidates.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/validate_extended_candidates.py
