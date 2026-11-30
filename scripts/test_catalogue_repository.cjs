@@ -31,6 +31,8 @@ const fs=require('node:fs');
  const db=c.firestore(),expected={version:'v2',revision:2},target={version:'v1',count:1,checksum:checksum([old])};
  await assert.rejects(rollbackLocal(db,expected,{...target,checksum:'bad'}),/integrity/);
  assert.equal((await getDoc(doc(db,'publicConfig/catalogue'))).data().activeVersion,'v2');
+ await assert.rejects(rollbackLocal(db,expected,target),/Unsealed/);
+ await setDoc(doc(db,'catalogueVersions/v1'),{sealed:true,count:1,checksum:target.checksum});
  await rollbackLocal(db,expected,target);
  await assert.rejects(rollbackLocal(db,expected,target),/Stale/);
  });
