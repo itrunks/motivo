@@ -453,3 +453,7 @@ Existing inventory reconciled: 35 brands, 251 models, 535 candidates; Wikidata 7
 ### Alternative dataset discovery
 
 CI 46404651622 failed on missing CSV approval value; null-safe fix pushed, rerun pending. GODL India licence and dataset-specific terms reviewed; registration aggregates and third-party datasets identified but no eligible variant records retrieved. See alternative-dataset-discovery-2026-11-30.json. Candidate remains empty, no OEM audits or production writes.
+
+### Alternative source eligibility checkpoint
+
+Fixed preparation CI 46404828224 passed. TCO card declares CC0 facts and CC-BY compilation but also non-commercial research notice; upstream CarDekho/CarWale provenance requires clarification. Parquet tree/viewer inaccessible. OGD Karnataka catalogue describes aggregate registration counts, not variant specs; portal sandbox/maintenance notice observed. No records retrieved or promoted, mappings pending. See tco-ogd-eligibility-2026-11-30.json. Production NO GO.
