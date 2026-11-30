@@ -457,3 +457,7 @@ CI 46404651622 failed on missing CSV approval value; null-safe fix pushed, rerun
 ### Alternative source eligibility checkpoint
 
 Fixed preparation CI 46404828224 passed. TCO card declares CC0 facts and CC-BY compilation but also non-commercial research notice; upstream CarDekho/CarWale provenance requires clarification. Parquet tree/viewer inaccessible. OGD Karnataka catalogue describes aggregate registration counts, not variant specs; portal sandbox/maintenance notice observed. No records retrieved or promoted, mappings pending. See tco-ogd-eligibility-2026-11-30.json. Production NO GO.
+
+### Isolated alternative research workflow
+
+Read-only CI added for free public TCO dataset metadata/file listing and OGD catalogue discovery. Existing rights holds prevent raw downloads; report includes existing identity counts and per-field null coverage, not new mappings. No eligible resource yet established. CI result pending. No OEM audits, paid APIs, production writes or deployment.
