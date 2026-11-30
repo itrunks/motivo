@@ -330,3 +330,8 @@ Renault four registered identities audited against actual indexed India OEM page
 ## Rolls-Royce bounded checkpoint
 
 Four global OEM model identities reviewed; 36 India applicability gaps retained. No India price approval. 139 completed_with_gaps, 92 review_required, 20 pending. Škoda next; Ferrari residual pending. Separate Stage 2 registry and crosswalk created for Porsche, Renault and Rolls-Royce: 14 unique sources, 27 mappings, 13 models; generated mapping integrity checked. Legacy registry/crosswalk unchanged. Rights pending; prior Porsche/Renault evidence not independently reverified in this checkpoint. No production changes.
+
+
+## 2026-11-30 Stage 2 checkpoint
+
+158 completed_with_gaps, 92 review_required, 1 pending (Ferrari Amalfi Spider). Škoda, Volkswagen, Volvo Cars, Isuzu and Lotus bounded records closed after successful Stage 2 lineage CI on 9796225df77e06230c53068070ff08476068abb4 (run 46155392902); TypeScript and Pages also passed. Structural validation is not independent OEM factual or rights verification. Ferrari corporate Q2 2025 presentation lists Amalfi, not Spider; Spider-specific evidence remains unresolved. No production import approval.
