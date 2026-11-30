@@ -28,48 +28,48 @@
       "gaps": [
         {
           "field": "exact_variant_matrix",
-          "status": "unverified",
-          "reason": "Individual current variant documentation not reviewed"
+          "status": "not_available",
+          "reason": "Not established within bounded review; optional enrichment deferred"
         },
         {
           "field": "variant_feature_applicability",
-          "status": "unverified",
-          "reason": "Individual current variant documentation not reviewed"
+          "status": "not_available",
+          "reason": "Not established within bounded review; optional enrichment deferred"
         },
         {
           "field": "current_variant_prices",
-          "status": "unverified",
-          "reason": "Individual current variant documentation not reviewed"
+          "status": "not_available",
+          "reason": "Not established within bounded review; optional enrichment deferred"
         },
         {
           "field": "NVH",
-          "status": "unverified",
-          "reason": "Individual current variant documentation not reviewed"
+          "status": "not_available",
+          "reason": "Not established within bounded review; optional enrichment deferred"
         },
         {
           "field": "suspension_tuning",
-          "status": "unverified",
-          "reason": "Individual current variant documentation not reviewed"
+          "status": "not_available",
+          "reason": "Not established within bounded review; optional enrichment deferred"
         },
         {
           "field": "real_world_efficiency",
-          "status": "unverified",
-          "reason": "Individual current variant documentation not reviewed"
+          "status": "not_available",
+          "reason": "Not established within bounded review; optional enrichment deferred"
         },
         {
           "field": "ownership_cost",
-          "status": "unverified",
-          "reason": "Individual current variant documentation not reviewed"
+          "status": "not_available",
+          "reason": "Not established within bounded review; optional enrichment deferred"
         },
         {
           "field": "OEM_accessories",
-          "status": "unverified",
-          "reason": "Individual current variant documentation not reviewed"
+          "status": "not_available",
+          "reason": "Not established within bounded review; optional enrichment deferred"
         },
         {
           "field": "warranty",
-          "status": "unverified",
-          "reason": "Individual current variant documentation not reviewed"
+          "status": "not_available",
+          "reason": "Not established within bounded review; optional enrichment deferred"
         }
       ]
     },
@@ -100,48 +100,48 @@
       "gaps": [
         {
           "field": "exact_variant_matrix",
-          "status": "unverified",
-          "reason": "Individual current variant documentation not reviewed"
+          "status": "not_available",
+          "reason": "Not established within bounded review; optional enrichment deferred"
         },
         {
           "field": "variant_feature_applicability",
-          "status": "unverified",
-          "reason": "Individual current variant documentation not reviewed"
+          "status": "not_available",
+          "reason": "Not established within bounded review; optional enrichment deferred"
         },
         {
           "field": "current_variant_prices",
-          "status": "unverified",
-          "reason": "Individual current variant documentation not reviewed"
+          "status": "not_available",
+          "reason": "Not established within bounded review; optional enrichment deferred"
         },
         {
           "field": "NVH",
-          "status": "unverified",
-          "reason": "Individual current variant documentation not reviewed"
+          "status": "not_available",
+          "reason": "Not established within bounded review; optional enrichment deferred"
         },
         {
           "field": "suspension_tuning",
-          "status": "unverified",
-          "reason": "Individual current variant documentation not reviewed"
+          "status": "not_available",
+          "reason": "Not established within bounded review; optional enrichment deferred"
         },
         {
           "field": "real_world_efficiency",
-          "status": "unverified",
-          "reason": "Individual current variant documentation not reviewed"
+          "status": "not_available",
+          "reason": "Not established within bounded review; optional enrichment deferred"
         },
         {
           "field": "ownership_cost",
-          "status": "unverified",
-          "reason": "Individual current variant documentation not reviewed"
+          "status": "not_available",
+          "reason": "Not established within bounded review; optional enrichment deferred"
         },
         {
           "field": "OEM_accessories",
-          "status": "unverified",
-          "reason": "Individual current variant documentation not reviewed"
+          "status": "not_available",
+          "reason": "Not established within bounded review; optional enrichment deferred"
         },
         {
           "field": "warranty",
-          "status": "unverified",
-          "reason": "Individual current variant documentation not reviewed"
+          "status": "not_available",
+          "reason": "Not established within bounded review; optional enrichment deferred"
         }
       ]
     },
@@ -174,48 +174,48 @@
       "gaps": [
         {
           "field": "exact_variant_matrix",
-          "status": "unverified",
-          "reason": "Individual current variant documentation not reviewed"
+          "status": "not_available",
+          "reason": "Not established within bounded review; optional enrichment deferred"
         },
         {
           "field": "variant_feature_applicability",
-          "status": "unverified",
-          "reason": "Individual current variant documentation not reviewed"
+          "status": "not_available",
+          "reason": "Not established within bounded review; optional enrichment deferred"
         },
         {
           "field": "current_variant_prices",
-          "status": "unverified",
-          "reason": "Individual current variant documentation not reviewed"
+          "status": "not_available",
+          "reason": "Not established within bounded review; optional enrichment deferred"
         },
         {
           "field": "NVH",
-          "status": "unverified",
-          "reason": "Individual current variant documentation not reviewed"
+          "status": "not_available",
+          "reason": "Not established within bounded review; optional enrichment deferred"
         },
         {
           "field": "suspension_tuning",
-          "status": "unverified",
-          "reason": "Individual current variant documentation not reviewed"
+          "status": "not_available",
+          "reason": "Not established within bounded review; optional enrichment deferred"
         },
         {
           "field": "real_world_efficiency",
-          "status": "unverified",
-          "reason": "Individual current variant documentation not reviewed"
+          "status": "not_available",
+          "reason": "Not established within bounded review; optional enrichment deferred"
         },
         {
           "field": "ownership_cost",
-          "status": "unverified",
-          "reason": "Individual current variant documentation not reviewed"
+          "status": "not_available",
+          "reason": "Not established within bounded review; optional enrichment deferred"
         },
         {
           "field": "OEM_accessories",
-          "status": "unverified",
-          "reason": "Individual current variant documentation not reviewed"
+          "status": "not_available",
+          "reason": "Not established within bounded review; optional enrichment deferred"
         },
         {
           "field": "warranty",
-          "status": "unverified",
-          "reason": "Individual current variant documentation not reviewed"
+          "status": "not_available",
+          "reason": "Not established within bounded review; optional enrichment deferred"
         }
       ]
     },
@@ -238,48 +238,48 @@
       "gaps": [
         {
           "field": "exact_variant_matrix",
-          "status": "unverified",
-          "reason": "Individual current variant documentation not reviewed"
+          "status": "not_available",
+          "reason": "Not established within bounded review; optional enrichment deferred"
         },
         {
           "field": "variant_feature_applicability",
-          "status": "unverified",
-          "reason": "Individual current variant documentation not reviewed"
+          "status": "not_available",
+          "reason": "Not established within bounded review; optional enrichment deferred"
         },
         {
           "field": "current_variant_prices",
-          "status": "unverified",
-          "reason": "Individual current variant documentation not reviewed"
+          "status": "not_available",
+          "reason": "Not established within bounded review; optional enrichment deferred"
         },
         {
           "field": "NVH",
-          "status": "unverified",
-          "reason": "Individual current variant documentation not reviewed"
+          "status": "not_available",
+          "reason": "Not established within bounded review; optional enrichment deferred"
         },
         {
           "field": "suspension_tuning",
-          "status": "unverified",
-          "reason": "Individual current variant documentation not reviewed"
+          "status": "not_available",
+          "reason": "Not established within bounded review; optional enrichment deferred"
         },
         {
           "field": "real_world_efficiency",
-          "status": "unverified",
-          "reason": "Individual current variant documentation not reviewed"
+          "status": "not_available",
+          "reason": "Not established within bounded review; optional enrichment deferred"
         },
         {
           "field": "ownership_cost",
-          "status": "unverified",
-          "reason": "Individual current variant documentation not reviewed"
+          "status": "not_available",
+          "reason": "Not established within bounded review; optional enrichment deferred"
         },
         {
           "field": "OEM_accessories",
-          "status": "unverified",
-          "reason": "Individual current variant documentation not reviewed"
+          "status": "not_available",
+          "reason": "Not established within bounded review; optional enrichment deferred"
         },
         {
           "field": "warranty",
-          "status": "unverified",
-          "reason": "Individual current variant documentation not reviewed"
+          "status": "not_available",
+          "reason": "Not established within bounded review; optional enrichment deferred"
         }
       ]
     },
@@ -308,48 +308,48 @@
       "gaps": [
         {
           "field": "exact_variant_matrix",
-          "status": "unverified",
-          "reason": "Individual current variant documentation not reviewed"
+          "status": "not_available",
+          "reason": "Not established within bounded review; optional enrichment deferred"
         },
         {
           "field": "variant_feature_applicability",
-          "status": "unverified",
-          "reason": "Individual current variant documentation not reviewed"
+          "status": "not_available",
+          "reason": "Not established within bounded review; optional enrichment deferred"
         },
         {
           "field": "current_variant_prices",
-          "status": "unverified",
-          "reason": "Individual current variant documentation not reviewed"
+          "status": "not_available",
+          "reason": "Not established within bounded review; optional enrichment deferred"
         },
         {
           "field": "NVH",
-          "status": "unverified",
-          "reason": "Individual current variant documentation not reviewed"
+          "status": "not_available",
+          "reason": "Not established within bounded review; optional enrichment deferred"
         },
         {
           "field": "suspension_tuning",
-          "status": "unverified",
-          "reason": "Individual current variant documentation not reviewed"
+          "status": "not_available",
+          "reason": "Not established within bounded review; optional enrichment deferred"
         },
         {
           "field": "real_world_efficiency",
-          "status": "unverified",
-          "reason": "Individual current variant documentation not reviewed"
+          "status": "not_available",
+          "reason": "Not established within bounded review; optional enrichment deferred"
         },
         {
           "field": "ownership_cost",
-          "status": "unverified",
-          "reason": "Individual current variant documentation not reviewed"
+          "status": "not_available",
+          "reason": "Not established within bounded review; optional enrichment deferred"
         },
         {
           "field": "OEM_accessories",
-          "status": "unverified",
-          "reason": "Individual current variant documentation not reviewed"
+          "status": "not_available",
+          "reason": "Not established within bounded review; optional enrichment deferred"
         },
         {
           "field": "warranty",
-          "status": "unverified",
-          "reason": "Individual current variant documentation not reviewed"
+          "status": "not_available",
+          "reason": "Not established within bounded review; optional enrichment deferred"
         }
       ]
     },
@@ -380,48 +380,48 @@
       "gaps": [
         {
           "field": "exact_variant_matrix",
-          "status": "unverified",
-          "reason": "Individual current variant documentation not reviewed"
+          "status": "not_available",
+          "reason": "Not established within bounded review; optional enrichment deferred"
         },
         {
           "field": "variant_feature_applicability",
-          "status": "unverified",
-          "reason": "Individual current variant documentation not reviewed"
+          "status": "not_available",
+          "reason": "Not established within bounded review; optional enrichment deferred"
         },
         {
           "field": "current_variant_prices",
-          "status": "unverified",
-          "reason": "Individual current variant documentation not reviewed"
+          "status": "not_available",
+          "reason": "Not established within bounded review; optional enrichment deferred"
         },
         {
           "field": "NVH",
-          "status": "unverified",
-          "reason": "Individual current variant documentation not reviewed"
+          "status": "not_available",
+          "reason": "Not established within bounded review; optional enrichment deferred"
         },
         {
           "field": "suspension_tuning",
-          "status": "unverified",
-          "reason": "Individual current variant documentation not reviewed"
+          "status": "not_available",
+          "reason": "Not established within bounded review; optional enrichment deferred"
         },
         {
           "field": "real_world_efficiency",
-          "status": "unverified",
-          "reason": "Individual current variant documentation not reviewed"
+          "status": "not_available",
+          "reason": "Not established within bounded review; optional enrichment deferred"
         },
         {
           "field": "ownership_cost",
-          "status": "unverified",
-          "reason": "Individual current variant documentation not reviewed"
+          "status": "not_available",
+          "reason": "Not established within bounded review; optional enrichment deferred"
         },
         {
           "field": "OEM_accessories",
-          "status": "unverified",
-          "reason": "Individual current variant documentation not reviewed"
+          "status": "not_available",
+          "reason": "Not established within bounded review; optional enrichment deferred"
         },
         {
           "field": "warranty",
-          "status": "unverified",
-          "reason": "Individual current variant documentation not reviewed"
+          "status": "not_available",
+          "reason": "Not established within bounded review; optional enrichment deferred"
         }
       ]
     },
@@ -454,48 +454,48 @@
       "gaps": [
         {
           "field": "exact_variant_matrix",
-          "status": "unverified",
-          "reason": "Individual current variant documentation not reviewed"
+          "status": "not_available",
+          "reason": "Not established within bounded review; optional enrichment deferred"
         },
         {
           "field": "variant_feature_applicability",
-          "status": "unverified",
-          "reason": "Individual current variant documentation not reviewed"
+          "status": "not_available",
+          "reason": "Not established within bounded review; optional enrichment deferred"
         },
         {
           "field": "current_variant_prices",
-          "status": "unverified",
-          "reason": "Individual current variant documentation not reviewed"
+          "status": "not_available",
+          "reason": "Not established within bounded review; optional enrichment deferred"
         },
         {
           "field": "NVH",
-          "status": "unverified",
-          "reason": "Individual current variant documentation not reviewed"
+          "status": "not_available",
+          "reason": "Not established within bounded review; optional enrichment deferred"
         },
         {
           "field": "suspension_tuning",
-          "status": "unverified",
-          "reason": "Individual current variant documentation not reviewed"
+          "status": "not_available",
+          "reason": "Not established within bounded review; optional enrichment deferred"
         },
         {
           "field": "real_world_efficiency",
-          "status": "unverified",
-          "reason": "Individual current variant documentation not reviewed"
+          "status": "not_available",
+          "reason": "Not established within bounded review; optional enrichment deferred"
         },
         {
           "field": "ownership_cost",
-          "status": "unverified",
-          "reason": "Individual current variant documentation not reviewed"
+          "status": "not_available",
+          "reason": "Not established within bounded review; optional enrichment deferred"
         },
         {
           "field": "OEM_accessories",
-          "status": "unverified",
-          "reason": "Individual current variant documentation not reviewed"
+          "status": "not_available",
+          "reason": "Not established within bounded review; optional enrichment deferred"
         },
         {
           "field": "warranty",
-          "status": "unverified",
-          "reason": "Individual current variant documentation not reviewed"
+          "status": "not_available",
+          "reason": "Not established within bounded review; optional enrichment deferred"
         }
       ]
     },
@@ -526,48 +526,48 @@
       "gaps": [
         {
           "field": "exact_variant_matrix",
-          "status": "unverified",
-          "reason": "Individual current variant documentation not reviewed"
+          "status": "not_available",
+          "reason": "Not established within bounded review; optional enrichment deferred"
         },
         {
           "field": "variant_feature_applicability",
-          "status": "unverified",
-          "reason": "Individual current variant documentation not reviewed"
+          "status": "not_available",
+          "reason": "Not established within bounded review; optional enrichment deferred"
         },
         {
           "field": "current_variant_prices",
-          "status": "unverified",
-          "reason": "Individual current variant documentation not reviewed"
+          "status": "not_available",
+          "reason": "Not established within bounded review; optional enrichment deferred"
         },
         {
           "field": "NVH",
-          "status": "unverified",
-          "reason": "Individual current variant documentation not reviewed"
+          "status": "not_available",
+          "reason": "Not established within bounded review; optional enrichment deferred"
         },
         {
           "field": "suspension_tuning",
-          "status": "unverified",
-          "reason": "Individual current variant documentation not reviewed"
+          "status": "not_available",
+          "reason": "Not established within bounded review; optional enrichment deferred"
         },
         {
           "field": "real_world_efficiency",
-          "status": "unverified",
-          "reason": "Individual current variant documentation not reviewed"
+          "status": "not_available",
+          "reason": "Not established within bounded review; optional enrichment deferred"
         },
         {
           "field": "ownership_cost",
-          "status": "unverified",
-          "reason": "Individual current variant documentation not reviewed"
+          "status": "not_available",
+          "reason": "Not established within bounded review; optional enrichment deferred"
         },
         {
           "field": "OEM_accessories",
-          "status": "unverified",
-          "reason": "Individual current variant documentation not reviewed"
+          "status": "not_available",
+          "reason": "Not established within bounded review; optional enrichment deferred"
         },
         {
           "field": "warranty",
-          "status": "unverified",
-          "reason": "Individual current variant documentation not reviewed"
+          "status": "not_available",
+          "reason": "Not established within bounded review; optional enrichment deferred"
         }
       ]
     },
@@ -593,48 +593,48 @@
       "gaps": [
         {
           "field": "exact_variant_matrix",
-          "status": "unverified",
-          "reason": "Individual current variant documentation not reviewed"
+          "status": "not_available",
+          "reason": "Not established within bounded review; optional enrichment deferred"
         },
         {
           "field": "variant_feature_applicability",
-          "status": "unverified",
-          "reason": "Individual current variant documentation not reviewed"
+          "status": "not_available",
+          "reason": "Not established within bounded review; optional enrichment deferred"
         },
         {
           "field": "current_variant_prices",
-          "status": "unverified",
-          "reason": "Individual current variant documentation not reviewed"
+          "status": "not_available",
+          "reason": "Not established within bounded review; optional enrichment deferred"
         },
         {
           "field": "NVH",
-          "status": "unverified",
-          "reason": "Individual current variant documentation not reviewed"
+          "status": "not_available",
+          "reason": "Not established within bounded review; optional enrichment deferred"
         },
         {
           "field": "suspension_tuning",
-          "status": "unverified",
-          "reason": "Individual current variant documentation not reviewed"
+          "status": "not_available",
+          "reason": "Not established within bounded review; optional enrichment deferred"
         },
         {
           "field": "real_world_efficiency",
-          "status": "unverified",
-          "reason": "Individual current variant documentation not reviewed"
+          "status": "not_available",
+          "reason": "Not established within bounded review; optional enrichment deferred"
         },
         {
           "field": "ownership_cost",
-          "status": "unverified",
-          "reason": "Individual current variant documentation not reviewed"
+          "status": "not_available",
+          "reason": "Not established within bounded review; optional enrichment deferred"
         },
         {
           "field": "OEM_accessories",
-          "status": "unverified",
-          "reason": "Individual current variant documentation not reviewed"
+          "status": "not_available",
+          "reason": "Not established within bounded review; optional enrichment deferred"
         },
         {
           "field": "warranty",
-          "status": "unverified",
-          "reason": "Individual current variant documentation not reviewed"
+          "status": "not_available",
+          "reason": "Not established within bounded review; optional enrichment deferred"
         }
       ]
     },
@@ -668,48 +668,48 @@
       "gaps": [
         {
           "field": "exact_variant_matrix",
-          "status": "unverified",
-          "reason": "Individual current variant documentation not reviewed"
+          "status": "not_available",
+          "reason": "Not established within bounded review; optional enrichment deferred"
         },
         {
           "field": "variant_feature_applicability",
-          "status": "unverified",
-          "reason": "Individual current variant documentation not reviewed"
+          "status": "not_available",
+          "reason": "Not established within bounded review; optional enrichment deferred"
         },
         {
           "field": "current_variant_prices",
-          "status": "unverified",
-          "reason": "Individual current variant documentation not reviewed"
+          "status": "not_available",
+          "reason": "Not established within bounded review; optional enrichment deferred"
         },
         {
           "field": "NVH",
-          "status": "unverified",
-          "reason": "Individual current variant documentation not reviewed"
+          "status": "not_available",
+          "reason": "Not established within bounded review; optional enrichment deferred"
         },
         {
           "field": "suspension_tuning",
-          "status": "unverified",
-          "reason": "Individual current variant documentation not reviewed"
+          "status": "not_available",
+          "reason": "Not established within bounded review; optional enrichment deferred"
         },
         {
           "field": "real_world_efficiency",
-          "status": "unverified",
-          "reason": "Individual current variant documentation not reviewed"
+          "status": "not_available",
+          "reason": "Not established within bounded review; optional enrichment deferred"
         },
         {
           "field": "ownership_cost",
-          "status": "unverified",
-          "reason": "Individual current variant documentation not reviewed"
+          "status": "not_available",
+          "reason": "Not established within bounded review; optional enrichment deferred"
         },
         {
           "field": "OEM_accessories",
-          "status": "unverified",
-          "reason": "Individual current variant documentation not reviewed"
+          "status": "not_available",
+          "reason": "Not established within bounded review; optional enrichment deferred"
         },
         {
           "field": "warranty",
-          "status": "unverified",
-          "reason": "Individual current variant documentation not reviewed"
+          "status": "not_available",
+          "reason": "Not established within bounded review; optional enrichment deferred"
         }
       ]
     },
@@ -729,48 +729,48 @@
       "gaps": [
         {
           "field": "exact_variant_matrix",
-          "status": "unverified",
-          "reason": "Individual current variant documentation not reviewed"
+          "status": "not_available",
+          "reason": "Not established within bounded review; optional enrichment deferred"
         },
         {
           "field": "variant_feature_applicability",
-          "status": "unverified",
-          "reason": "Individual current variant documentation not reviewed"
+          "status": "not_available",
+          "reason": "Not established within bounded review; optional enrichment deferred"
         },
         {
           "field": "current_variant_prices",
-          "status": "unverified",
-          "reason": "Individual current variant documentation not reviewed"
+          "status": "not_available",
+          "reason": "Not established within bounded review; optional enrichment deferred"
         },
         {
           "field": "NVH",
-          "status": "unverified",
-          "reason": "Individual current variant documentation not reviewed"
+          "status": "not_available",
+          "reason": "Not established within bounded review; optional enrichment deferred"
         },
         {
           "field": "suspension_tuning",
-          "status": "unverified",
-          "reason": "Individual current variant documentation not reviewed"
+          "status": "not_available",
+          "reason": "Not established within bounded review; optional enrichment deferred"
         },
         {
           "field": "real_world_efficiency",
-          "status": "unverified",
-          "reason": "Individual current variant documentation not reviewed"
+          "status": "not_available",
+          "reason": "Not established within bounded review; optional enrichment deferred"
         },
         {
           "field": "ownership_cost",
-          "status": "unverified",
-          "reason": "Individual current variant documentation not reviewed"
+          "status": "not_available",
+          "reason": "Not established within bounded review; optional enrichment deferred"
         },
         {
           "field": "OEM_accessories",
-          "status": "unverified",
-          "reason": "Individual current variant documentation not reviewed"
+          "status": "not_available",
+          "reason": "Not established within bounded review; optional enrichment deferred"
         },
         {
           "field": "warranty",
-          "status": "unverified",
-          "reason": "Individual current variant documentation not reviewed"
+          "status": "not_available",
+          "reason": "Not established within bounded review; optional enrichment deferred"
         }
       ]
     },
@@ -795,48 +795,48 @@
       "gaps": [
         {
           "field": "exact_variant_matrix",
-          "status": "unverified",
-          "reason": "Individual current variant documentation not reviewed"
+          "status": "not_available",
+          "reason": "Not established within bounded review; optional enrichment deferred"
         },
         {
           "field": "variant_feature_applicability",
-          "status": "unverified",
-          "reason": "Individual current variant documentation not reviewed"
+          "status": "not_available",
+          "reason": "Not established within bounded review; optional enrichment deferred"
         },
         {
           "field": "current_variant_prices",
-          "status": "unverified",
-          "reason": "Individual current variant documentation not reviewed"
+          "status": "not_available",
+          "reason": "Not established within bounded review; optional enrichment deferred"
         },
         {
           "field": "NVH",
-          "status": "unverified",
-          "reason": "Individual current variant documentation not reviewed"
+          "status": "not_available",
+          "reason": "Not established within bounded review; optional enrichment deferred"
         },
         {
           "field": "suspension_tuning",
-          "status": "unverified",
-          "reason": "Individual current variant documentation not reviewed"
+          "status": "not_available",
+          "reason": "Not established within bounded review; optional enrichment deferred"
         },
         {
           "field": "real_world_efficiency",
-          "status": "unverified",
-          "reason": "Individual current variant documentation not reviewed"
+          "status": "not_available",
+          "reason": "Not established within bounded review; optional enrichment deferred"
         },
         {
           "field": "ownership_cost",
-          "status": "unverified",
-          "reason": "Individual current variant documentation not reviewed"
+          "status": "not_available",
+          "reason": "Not established within bounded review; optional enrichment deferred"
         },
         {
           "field": "OEM_accessories",
-          "status": "unverified",
-          "reason": "Individual current variant documentation not reviewed"
+          "status": "not_available",
+          "reason": "Not established within bounded review; optional enrichment deferred"
         },
         {
           "field": "warranty",
-          "status": "unverified",
-          "reason": "Individual current variant documentation not reviewed"
+          "status": "not_available",
+          "reason": "Not established within bounded review; optional enrichment deferred"
         }
       ]
     },
@@ -856,48 +856,48 @@
       "gaps": [
         {
           "field": "exact_variant_matrix",
-          "status": "unverified",
-          "reason": "Individual current variant documentation not reviewed"
+          "status": "not_available",
+          "reason": "Not established within bounded review; optional enrichment deferred"
         },
         {
           "field": "variant_feature_applicability",
-          "status": "unverified",
-          "reason": "Individual current variant documentation not reviewed"
+          "status": "not_available",
+          "reason": "Not established within bounded review; optional enrichment deferred"
         },
         {
           "field": "current_variant_prices",
-          "status": "unverified",
-          "reason": "Individual current variant documentation not reviewed"
+          "status": "not_available",
+          "reason": "Not established within bounded review; optional enrichment deferred"
         },
         {
           "field": "NVH",
-          "status": "unverified",
-          "reason": "Individual current variant documentation not reviewed"
+          "status": "not_available",
+          "reason": "Not established within bounded review; optional enrichment deferred"
         },
         {
           "field": "suspension_tuning",
-          "status": "unverified",
-          "reason": "Individual current variant documentation not reviewed"
+          "status": "not_available",
+          "reason": "Not established within bounded review; optional enrichment deferred"
         },
         {
           "field": "real_world_efficiency",
-          "status": "unverified",
-          "reason": "Individual current variant documentation not reviewed"
+          "status": "not_available",
+          "reason": "Not established within bounded review; optional enrichment deferred"
         },
         {
           "field": "ownership_cost",
-          "status": "unverified",
-          "reason": "Individual current variant documentation not reviewed"
+          "status": "not_available",
+          "reason": "Not established within bounded review; optional enrichment deferred"
         },
         {
           "field": "OEM_accessories",
-          "status": "unverified",
-          "reason": "Individual current variant documentation not reviewed"
+          "status": "not_available",
+          "reason": "Not established within bounded review; optional enrichment deferred"
         },
         {
           "field": "warranty",
-          "status": "unverified",
-          "reason": "Individual current variant documentation not reviewed"
+          "status": "not_available",
+          "reason": "Not established within bounded review; optional enrichment deferred"
         }
       ]
     },
@@ -919,48 +919,48 @@
       "gaps": [
         {
           "field": "exact_variant_matrix",
-          "status": "unverified",
-          "reason": "Individual current variant documentation not reviewed"
+          "status": "not_available",
+          "reason": "Not established within bounded review; optional enrichment deferred"
         },
         {
           "field": "variant_feature_applicability",
-          "status": "unverified",
-          "reason": "Individual current variant documentation not reviewed"
+          "status": "not_available",
+          "reason": "Not established within bounded review; optional enrichment deferred"
         },
         {
           "field": "current_variant_prices",
-          "status": "unverified",
-          "reason": "Individual current variant documentation not reviewed"
+          "status": "not_available",
+          "reason": "Not established within bounded review; optional enrichment deferred"
         },
         {
           "field": "NVH",
-          "status": "unverified",
-          "reason": "Individual current variant documentation not reviewed"
+          "status": "not_available",
+          "reason": "Not established within bounded review; optional enrichment deferred"
         },
         {
           "field": "suspension_tuning",
-          "status": "unverified",
-          "reason": "Individual current variant documentation not reviewed"
+          "status": "not_available",
+          "reason": "Not established within bounded review; optional enrichment deferred"
         },
         {
           "field": "real_world_efficiency",
-          "status": "unverified",
-          "reason": "Individual current variant documentation not reviewed"
+          "status": "not_available",
+          "reason": "Not established within bounded review; optional enrichment deferred"
         },
         {
           "field": "ownership_cost",
-          "status": "unverified",
-          "reason": "Individual current variant documentation not reviewed"
+          "status": "not_available",
+          "reason": "Not established within bounded review; optional enrichment deferred"
         },
         {
           "field": "OEM_accessories",
-          "status": "unverified",
-          "reason": "Individual current variant documentation not reviewed"
+          "status": "not_available",
+          "reason": "Not established within bounded review; optional enrichment deferred"
         },
         {
           "field": "warranty",
-          "status": "unverified",
-          "reason": "Individual current variant documentation not reviewed"
+          "status": "not_available",
+          "reason": "Not established within bounded review; optional enrichment deferred"
         }
       ]
     },
@@ -980,48 +980,48 @@
       "gaps": [
         {
           "field": "exact_variant_matrix",
-          "status": "unverified",
-          "reason": "Individual current variant documentation not reviewed"
+          "status": "not_available",
+          "reason": "Not established within bounded review; optional enrichment deferred"
         },
         {
           "field": "variant_feature_applicability",
-          "status": "unverified",
-          "reason": "Individual current variant documentation not reviewed"
+          "status": "not_available",
+          "reason": "Not established within bounded review; optional enrichment deferred"
         },
         {
           "field": "current_variant_prices",
-          "status": "unverified",
-          "reason": "Individual current variant documentation not reviewed"
+          "status": "not_available",
+          "reason": "Not established within bounded review; optional enrichment deferred"
         },
         {
           "field": "NVH",
-          "status": "unverified",
-          "reason": "Individual current variant documentation not reviewed"
+          "status": "not_available",
+          "reason": "Not established within bounded review; optional enrichment deferred"
         },
         {
           "field": "suspension_tuning",
-          "status": "unverified",
-          "reason": "Individual current variant documentation not reviewed"
+          "status": "not_available",
+          "reason": "Not established within bounded review; optional enrichment deferred"
         },
         {
           "field": "real_world_efficiency",
-          "status": "unverified",
-          "reason": "Individual current variant documentation not reviewed"
+          "status": "not_available",
+          "reason": "Not established within bounded review; optional enrichment deferred"
         },
         {
           "field": "ownership_cost",
-          "status": "unverified",
-          "reason": "Individual current variant documentation not reviewed"
+          "status": "not_available",
+          "reason": "Not established within bounded review; optional enrichment deferred"
         },
         {
           "field": "OEM_accessories",
-          "status": "unverified",
-          "reason": "Individual current variant documentation not reviewed"
+          "status": "not_available",
+          "reason": "Not established within bounded review; optional enrichment deferred"
         },
         {
           "field": "warranty",
-          "status": "unverified",
-          "reason": "Individual current variant documentation not reviewed"
+          "status": "not_available",
+          "reason": "Not established within bounded review; optional enrichment deferred"
         }
       ]
     },
@@ -1043,48 +1043,48 @@
       "gaps": [
         {
           "field": "exact_variant_matrix",
-          "status": "unverified",
-          "reason": "Individual current variant documentation not reviewed"
+          "status": "not_available",
+          "reason": "Not established within bounded review; optional enrichment deferred"
         },
         {
           "field": "variant_feature_applicability",
-          "status": "unverified",
-          "reason": "Individual current variant documentation not reviewed"
+          "status": "not_available",
+          "reason": "Not established within bounded review; optional enrichment deferred"
         },
         {
           "field": "current_variant_prices",
-          "status": "unverified",
-          "reason": "Individual current variant documentation not reviewed"
+          "status": "not_available",
+          "reason": "Not established within bounded review; optional enrichment deferred"
         },
         {
           "field": "NVH",
-          "status": "unverified",
-          "reason": "Individual current variant documentation not reviewed"
+          "status": "not_available",
+          "reason": "Not established within bounded review; optional enrichment deferred"
         },
         {
           "field": "suspension_tuning",
-          "status": "unverified",
-          "reason": "Individual current variant documentation not reviewed"
+          "status": "not_available",
+          "reason": "Not established within bounded review; optional enrichment deferred"
         },
         {
           "field": "real_world_efficiency",
-          "status": "unverified",
-          "reason": "Individual current variant documentation not reviewed"
+          "status": "not_available",
+          "reason": "Not established within bounded review; optional enrichment deferred"
         },
         {
           "field": "ownership_cost",
-          "status": "unverified",
-          "reason": "Individual current variant documentation not reviewed"
+          "status": "not_available",
+          "reason": "Not established within bounded review; optional enrichment deferred"
         },
         {
           "field": "OEM_accessories",
-          "status": "unverified",
-          "reason": "Individual current variant documentation not reviewed"
+          "status": "not_available",
+          "reason": "Not established within bounded review; optional enrichment deferred"
         },
         {
           "field": "warranty",
-          "status": "unverified",
-          "reason": "Individual current variant documentation not reviewed"
+          "status": "not_available",
+          "reason": "Not established within bounded review; optional enrichment deferred"
         }
       ]
     },
@@ -1104,48 +1104,48 @@
       "gaps": [
         {
           "field": "exact_variant_matrix",
-          "status": "unverified",
-          "reason": "Individual current variant documentation not reviewed"
+          "status": "not_available",
+          "reason": "Not established within bounded review; optional enrichment deferred"
         },
         {
           "field": "variant_feature_applicability",
-          "status": "unverified",
-          "reason": "Individual current variant documentation not reviewed"
+          "status": "not_available",
+          "reason": "Not established within bounded review; optional enrichment deferred"
         },
         {
           "field": "current_variant_prices",
-          "status": "unverified",
-          "reason": "Individual current variant documentation not reviewed"
+          "status": "not_available",
+          "reason": "Not established within bounded review; optional enrichment deferred"
         },
         {
           "field": "NVH",
-          "status": "unverified",
-          "reason": "Individual current variant documentation not reviewed"
+          "status": "not_available",
+          "reason": "Not established within bounded review; optional enrichment deferred"
         },
         {
           "field": "suspension_tuning",
-          "status": "unverified",
-          "reason": "Individual current variant documentation not reviewed"
+          "status": "not_available",
+          "reason": "Not established within bounded review; optional enrichment deferred"
         },
         {
           "field": "real_world_efficiency",
-          "status": "unverified",
-          "reason": "Individual current variant documentation not reviewed"
+          "status": "not_available",
+          "reason": "Not established within bounded review; optional enrichment deferred"
         },
         {
           "field": "ownership_cost",
-          "status": "unverified",
-          "reason": "Individual current variant documentation not reviewed"
+          "status": "not_available",
+          "reason": "Not established within bounded review; optional enrichment deferred"
         },
         {
           "field": "OEM_accessories",
-          "status": "unverified",
-          "reason": "Individual current variant documentation not reviewed"
+          "status": "not_available",
+          "reason": "Not established within bounded review; optional enrichment deferred"
         },
         {
           "field": "warranty",
-          "status": "unverified",
-          "reason": "Individual current variant documentation not reviewed"
+          "status": "not_available",
+          "reason": "Not established within bounded review; optional enrichment deferred"
         }
       ]
     }
