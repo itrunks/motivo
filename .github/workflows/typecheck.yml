@@ -1,7 +1,7 @@
 name: TypeScript
 on:
   push:
-    branches: [main, stage4-website]
+    branches: [main, stage4-website, stage5-privacy]
   pull_request:
     branches: [main]
 jobs:
@@ -16,3 +16,5 @@ jobs:
       - run: npm run typecheck
       - run: npx tsc src/features/home/recommendations.ts --target es2022 --module commonjs --outDir /tmp/motivo-tests --skipLibCheck
       - run: node scripts/test_recommendations.cjs /tmp/motivo-tests/features/home/recommendations.js
+      - run: npx tsc src/features/legal/policy.ts --target es2022 --module commonjs --outDir /tmp/motivo-legal --skipLibCheck
+      - run: node -e "const a=require('node:assert/strict'),p=require('/tmp/motivo-legal/policy.js'); for(const k of ['analytics','advertising']) {a.equal(p.canActivate(k,p.defaultConsent,true),false);a.equal(p.canActivate(k,{analytics:true,advertising:true},false),false);a.equal(p.canActivate(k,{analytics:true,advertising:true},true),true)}"
