@@ -5944,7 +5944,9 @@
         "notes": "Official current page confirms seven grades and 1.0 TSI MT/AT applicability. August 2026 OEM release prices Sportline only. Price-table output is internally inconsistent; use only confirmed Sportline amounts until corrected dated OEM price list is obtained."
       },
       "evidence_review_status": "historical_attempt_documented_not_independently_verified",
-      "stage2_status": "pending"
+      "stage2_status": "completed_with_gaps",
+      "stage2_evidence_path": "research/india/stage2-skoda-bounded-2026-11-28.json",
+      "stage2_verification": "bounded_indexed_oem_review"
     },
     {
       "brand_id": "skoda",
@@ -5968,7 +5970,9 @@
         "notes": "OEM release provides exact current grade/powertrain prices and confirms 6MT, 8-speed torque-converter AT and 7-speed DSG mapping. Do not infer 1.5 TSI on Classic/Classic+/Signature/Sportline; only Prestige/Monte Carlo have it."
       },
       "evidence_review_status": "historical_attempt_documented_not_independently_verified",
-      "stage2_status": "pending"
+      "stage2_status": "completed_with_gaps",
+      "stage2_evidence_path": "research/india/stage2-skoda-bounded-2026-11-28.json",
+      "stage2_verification": "bounded_indexed_oem_review"
     },
     {
       "brand_id": "skoda",
@@ -5992,7 +5996,9 @@
         "notes": "Official current page confirms trim-to-powertrain applicability. The Classic and Onyx names from prior model years are not carried forward as current; current range begins Classic+. Do not assume 1.5 DSG on Classic+/Signature."
       },
       "evidence_review_status": "historical_attempt_documented_not_independently_verified",
-      "stage2_status": "pending"
+      "stage2_status": "completed_with_gaps",
+      "stage2_evidence_path": "research/india/stage2-skoda-bounded-2026-11-28.json",
+      "stage2_verification": "bounded_indexed_oem_review"
     },
     {
       "brand_id": "skoda",
@@ -6016,7 +6022,9 @@
         "notes": "Official product page confirms all three grades use 2.0 TSI 150kW and 7-speed DSG; seating differs: Lounge 5-seat, Sportline/Selection L&K 7-seat. Do not retain legacy 2025 Sportline/Selection L&K-only matrix."
       },
       "evidence_review_status": "historical_attempt_documented_not_independently_verified",
-      "stage2_status": "pending"
+      "stage2_status": "completed_with_gaps",
+      "stage2_evidence_path": "research/india/stage2-skoda-bounded-2026-11-28.json",
+      "stage2_verification": "bounded_indexed_oem_review"
     },
     {
       "brand_id": "skoda",
@@ -6040,7 +6048,9 @@
         "notes": "One India RS configuration only. Limited-volume 50-unit allocation and booking window require dealer confirmation; do not add international Octavia RS 4x4/manual derivatives."
       },
       "evidence_review_status": "historical_attempt_documented_not_independently_verified",
-      "stage2_status": "pending"
+      "stage2_status": "completed_with_gaps",
+      "stage2_evidence_path": "research/india/stage2-skoda-bounded-2026-11-28.json",
+      "stage2_verification": "bounded_indexed_oem_review"
     },
     {
       "brand_id": "skoda",
@@ -6064,7 +6074,9 @@
         "notes": "Future India launch/orderability, exact grade, engine output, transmission, price and delivery schedule remain pending. Do not import historic petrol/Diesel Superb trims or global Laurin & Klement options as current India variants."
       },
       "evidence_review_status": "historical_attempt_documented_not_independently_verified",
-      "stage2_status": "pending"
+      "stage2_status": "completed_with_gaps",
+      "stage2_evidence_path": "research/india/stage2-skoda-bounded-2026-11-28.json",
+      "stage2_verification": "bounded_indexed_oem_review"
     },
     {
       "brand_id": "volkswagen",
@@ -6088,7 +6100,9 @@
         "notes": "Official April 2026 facelift press release confirms new 8-speed AT on 1.0 TSI and 7-speed DSG on 1.5 TSI. Price page has exact grade/powertrain rows. Prices ex-showroom; confirm date/state quote."
       },
       "evidence_review_status": "historical_attempt_documented_not_independently_verified",
-      "stage2_status": "pending"
+      "stage2_status": "completed_with_gaps",
+      "stage2_evidence_path": "research/india/stage2-volkswagen-bounded-2026-11-28.json",
+      "stage2_verification": "bounded_indexed_oem_review"
     },
     {
       "brand_id": "volkswagen",
@@ -6112,7 +6126,9 @@
         "notes": "Current India page lists two distinct equipment/seating configurations. Use current displayed price, not the introductory February R-Line amount. Life is 5-seat, R-Line is 7-seat."
       },
       "evidence_review_status": "historical_attempt_documented_not_independently_verified",
-      "stage2_status": "pending"
+      "stage2_status": "completed_with_gaps",
+      "stage2_evidence_path": "research/india/stage2-volkswagen-bounded-2026-11-28.json",
+      "stage2_verification": "bounded_indexed_oem_review"
     },
     {
       "brand_id": "volkswagen",
@@ -6136,7 +6152,9 @@
         "notes": "Official page confirms Chrome/Sport offer structures and limited 150-unit Anniversary Edition. Technical specs confirm 1.0 TSI MT/AT and 1.5 TSI DSG. Do not treat Chrome/Sport as separate model identities; retain grade/engine mapping only after current price-layer capture."
       },
       "evidence_review_status": "historical_attempt_documented_not_independently_verified",
-      "stage2_status": "pending"
+      "stage2_status": "completed_with_gaps",
+      "stage2_evidence_path": "research/india/stage2-volkswagen-bounded-2026-11-28.json",
+      "stage2_verification": "bounded_indexed_oem_review"
     },
     {
       "brand_id": "volkswagen",
@@ -6160,7 +6178,9 @@
         "notes": "Single India product/grade observed. Confirm current remaining allocation and delivery price; do not add global Golf R, Clubsport or manual GTI variants."
       },
       "evidence_review_status": "historical_attempt_documented_not_independently_verified",
-      "stage2_status": "pending"
+      "stage2_status": "completed_with_gaps",
+      "stage2_evidence_path": "research/india/stage2-volkswagen-bounded-2026-11-28.json",
+      "stage2_verification": "bounded_indexed_oem_review"
     },
     {
       "brand_id": "volvo_cars",
@@ -6184,7 +6204,9 @@
         "notes": "Volvo India quote flow lists XC90 MY2026. The 2025 MY26 price PDF is historical; current homepage purchase price is used as a model-level observation. Exact Ultra/Plus trim label and options need dealer quotation."
       },
       "evidence_review_status": "historical_attempt_documented_not_independently_verified",
-      "stage2_status": "pending"
+      "stage2_status": "completed_with_gaps",
+      "stage2_evidence_path": "research/india/stage2-volvo-bounded-2026-11-28.json",
+      "stage2_verification": "bounded_indexed_oem_review"
     },
     {
       "brand_id": "volvo_cars",
@@ -6208,7 +6230,9 @@
         "notes": "Volvo India quote flow lists XC60 MY2027. Current India page confirms mild-hybrid family. Older 2025 MY26 price PDF is not treated as current. Confirm exact grade label, current stock and invoice price."
       },
       "evidence_review_status": "historical_attempt_documented_not_independently_verified",
-      "stage2_status": "pending"
+      "stage2_status": "completed_with_gaps",
+      "stage2_evidence_path": "research/india/stage2-volvo-bounded-2026-11-28.json",
+      "stage2_verification": "bounded_indexed_oem_review"
     },
     {
       "brand_id": "volvo_cars",
@@ -6232,7 +6256,9 @@
         "notes": "Do not assume prior C40 Recharge trim or MY25 battery/drive specifications remain current. Confirm MY2027 India battery, motor/drive configuration, grade label and current dealer quote."
       },
       "evidence_review_status": "historical_attempt_documented_not_independently_verified",
-      "stage2_status": "pending"
+      "stage2_status": "completed_with_gaps",
+      "stage2_evidence_path": "research/india/stage2-volvo-bounded-2026-11-28.json",
+      "stage2_verification": "bounded_indexed_oem_review"
     },
     {
       "brand_id": "volvo_cars",
@@ -6256,7 +6282,9 @@
         "notes": "Do not infer international Single Motor Extended Range/Twin Motor trims as India retail variants. Confirm MY2027 India grade, battery/motor/drive and current dealer quote."
       },
       "evidence_review_status": "historical_attempt_documented_not_independently_verified",
-      "stage2_status": "pending"
+      "stage2_status": "completed_with_gaps",
+      "stage2_evidence_path": "research/india/stage2-volvo-bounded-2026-11-28.json",
+      "stage2_verification": "bounded_indexed_oem_review"
     },
     {
       "brand_id": "volvo_cars",
@@ -6280,7 +6308,9 @@
         "notes": "Current India launch reporting identifies one six-seat configuration and 625km WLTP range. Confirm exact India battery/drive/grade suffix and price effective date from current Volvo retailer quote."
       },
       "evidence_review_status": "historical_attempt_documented_not_independently_verified",
-      "stage2_status": "pending"
+      "stage2_status": "completed_with_gaps",
+      "stage2_evidence_path": "research/india/stage2-volvo-bounded-2026-11-28.json",
+      "stage2_verification": "bounded_indexed_oem_review"
     },
     {
       "brand_id": "isuzu",
@@ -6304,7 +6334,9 @@
         "notes": "Official Isuzu India page confirms 1.9L diesel, automatic transmission, 7-seat layout and shift-on-the-fly 4x4. Exact 4x2/4x4 trim naming is corroborated by secondary variant listings; confirm current official dealer price list, booking status and orderability before import."
       },
       "evidence_review_status": "historical_attempt_documented_not_independently_verified",
-      "stage2_status": "pending"
+      "stage2_status": "completed_with_gaps",
+      "stage2_evidence_path": "research/india/stage2-isuzu-bounded-2026-11-28.json",
+      "stage2_verification": "bounded_indexed_oem_review"
     },
     {
       "brand_id": "mg",
@@ -6536,7 +6568,9 @@
         "notes": "Official Lotus India page confirms Eletre model family and links to configurator. Global OEM trim structure has six grades, but exact India-local saleable grade/price mapping requires configurator/dealer verification. Do not assume all six global grades are imported to India."
       },
       "evidence_review_status": "historical_attempt_documented_not_independently_verified",
-      "stage2_status": "pending"
+      "stage2_status": "completed_with_gaps",
+      "stage2_evidence_path": "research/india/stage2-lotus-bounded-2026-11-28.json",
+      "stage2_verification": "bounded_indexed_oem_review"
     },
     {
       "brand_id": "lotus",
@@ -6560,7 +6594,9 @@
         "notes": "Official India product page describes 600 and 900 ranges, but exact India retail trim availability is unclear; some secondary pages call the India car a single Emeya R configuration. Preserve source disagreement and obtain written Lotus India quote before variant import."
       },
       "evidence_review_status": "historical_attempt_documented_not_independently_verified",
-      "stage2_status": "pending"
+      "stage2_status": "completed_with_gaps",
+      "stage2_evidence_path": "research/india/stage2-lotus-bounded-2026-11-28.json",
+      "stage2_verification": "bounded_indexed_oem_review"
     },
     {
       "brand_id": "lotus",
@@ -6584,7 +6620,9 @@
         "notes": "Official India page highlights Emira 420 Sport for summer 2026. Global current lineup includes Turbo, Turbo SE, V6 SE and 420 Sport. Exact India availability of each engine/gearbox/grade and current pricing require Lotus Centre confirmation; do not assume all global versions are sold locally."
       },
       "evidence_review_status": "historical_attempt_documented_not_independently_verified",
-      "stage2_status": "pending"
+      "stage2_status": "completed_with_gaps",
+      "stage2_evidence_path": "research/india/stage2-lotus-bounded-2026-11-28.json",
+      "stage2_verification": "bounded_indexed_oem_review"
     }
   ],
   "candidates": [
@@ -17744,5 +17782,5 @@
   },
   "stage1_status": "completed_with_gaps",
   "stage2_status": "in_progress",
-  "stage2_active_brand": "Škoda"
+  "stage2_active_brand": "Ferrari"
 }
