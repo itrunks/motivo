@@ -1,0 +1,3034 @@
+{
+  "source": "https://github.com/vehiclesdb/vehiclesdb/blob/v2026.11.16/dist/vehicles.min.json",
+  "attribution": "VehiclesDB contributors, CC BY 4.0, adapted by exact identity matching",
+  "sourceBlob": "22e99e80266c819434002cdb5c7a177d7fac6dec",
+  "version": "2026.11.16",
+  "counts": {
+    "unmatched": 142,
+    "matched": 109
+  },
+  "rows": [
+    {
+      "brand": "Maruti Suzuki",
+      "model": "Alto K10",
+      "status": "unmatched",
+      "matches": [],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "Maruti Suzuki",
+      "model": "Celerio",
+      "status": "unmatched",
+      "matches": [],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "Maruti Suzuki",
+      "model": "Eeco",
+      "status": "unmatched",
+      "matches": [],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "Maruti Suzuki",
+      "model": "Ertiga",
+      "status": "unmatched",
+      "matches": [],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "Maruti Suzuki",
+      "model": "S-Presso",
+      "status": "unmatched",
+      "matches": [],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "Maruti Suzuki",
+      "model": "Swift",
+      "status": "unmatched",
+      "matches": [],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "Maruti Suzuki",
+      "model": "Victoris",
+      "status": "unmatched",
+      "matches": [],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "Maruti Suzuki",
+      "model": "Wagon R",
+      "status": "unmatched",
+      "matches": [],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "Maruti Suzuki",
+      "model": "Dzire",
+      "status": "unmatched",
+      "matches": [],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "Maruti Suzuki",
+      "model": "Brezza",
+      "status": "unmatched",
+      "matches": [],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "Maruti Suzuki",
+      "model": "Baleno",
+      "status": "unmatched",
+      "matches": [],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "Maruti Suzuki",
+      "model": "Grand Vitara",
+      "status": "unmatched",
+      "matches": [],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "Maruti Suzuki",
+      "model": "Fronx",
+      "status": "unmatched",
+      "matches": [],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "Maruti Suzuki",
+      "model": "Jimny",
+      "status": "unmatched",
+      "matches": [],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "Maruti Suzuki",
+      "model": "XL6",
+      "status": "unmatched",
+      "matches": [],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "Maruti Suzuki",
+      "model": "Invicto",
+      "status": "unmatched",
+      "matches": [],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "Maruti Suzuki",
+      "model": "eVitara",
+      "status": "unmatched",
+      "matches": [],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "Hyundai",
+      "model": "Verna",
+      "status": "unmatched",
+      "matches": [],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "Hyundai",
+      "model": "Aura",
+      "status": "unmatched",
+      "matches": [],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "Hyundai",
+      "model": "Venue",
+      "status": "matched",
+      "matches": [
+        {
+          "makeId": "hyundai",
+          "modelId": "venue",
+          "make": "Hyundai",
+          "model": "Venue"
+        }
+      ],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "Hyundai",
+      "model": "Venue N Line",
+      "status": "unmatched",
+      "matches": [],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "Hyundai",
+      "model": "Creta",
+      "status": "matched",
+      "matches": [
+        {
+          "makeId": "hyundai",
+          "modelId": "creta",
+          "make": "Hyundai",
+          "model": "Creta"
+        }
+      ],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "Hyundai",
+      "model": "Creta N Line",
+      "status": "unmatched",
+      "matches": [],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "Hyundai",
+      "model": "Exter",
+      "status": "unmatched",
+      "matches": [],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "Hyundai",
+      "model": "Alcazar",
+      "status": "unmatched",
+      "matches": [],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "Hyundai",
+      "model": "Grand i10 NIOS",
+      "status": "unmatched",
+      "matches": [],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "Hyundai",
+      "model": "i20",
+      "status": "matched",
+      "matches": [
+        {
+          "makeId": "hyundai",
+          "modelId": "i20",
+          "make": "Hyundai",
+          "model": "i20"
+        }
+      ],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "Hyundai",
+      "model": "i20 N Line",
+      "status": "unmatched",
+      "matches": [],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "Hyundai",
+      "model": "IONIQ 5",
+      "status": "matched",
+      "matches": [
+        {
+          "makeId": "hyundai",
+          "modelId": "ioniq-5",
+          "make": "Hyundai",
+          "model": "Ioniq 5"
+        }
+      ],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "Hyundai",
+      "model": "Creta Electric",
+      "status": "unmatched",
+      "matches": [],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "Hyundai",
+      "model": "BAYON",
+      "status": "matched",
+      "matches": [
+        {
+          "makeId": "hyundai",
+          "modelId": "bayon",
+          "make": "Hyundai",
+          "model": "Bayon"
+        }
+      ],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "Mahindra",
+      "model": "XUV 3XO",
+      "status": "unmatched",
+      "matches": [],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "Mahindra",
+      "model": "Thar",
+      "status": "unmatched",
+      "matches": [],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "Mahindra",
+      "model": "Scorpio-N",
+      "status": "matched",
+      "matches": [
+        {
+          "makeId": "mahindra",
+          "modelId": "scorpio-n",
+          "make": "Mahindra",
+          "model": "Scorpio-N"
+        }
+      ],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "Mahindra",
+      "model": "XUV 7XO",
+      "status": "unmatched",
+      "matches": [],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "Mahindra",
+      "model": "Thar ROXX",
+      "status": "unmatched",
+      "matches": [],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "Mahindra",
+      "model": "Scorpio Classic",
+      "status": "unmatched",
+      "matches": [],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "Mahindra",
+      "model": "Bolero Neo",
+      "status": "unmatched",
+      "matches": [],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "Mahindra",
+      "model": "Bolero",
+      "status": "unmatched",
+      "matches": [],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "Mahindra",
+      "model": "XUV400",
+      "status": "unmatched",
+      "matches": [],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "Mahindra",
+      "model": "BE 6",
+      "status": "unmatched",
+      "matches": [],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "Mahindra",
+      "model": "XEV 9e",
+      "status": "unmatched",
+      "matches": [],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "Kia",
+      "model": "Sonet",
+      "status": "unmatched",
+      "matches": [],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "Kia",
+      "model": "Syros",
+      "status": "unmatched",
+      "matches": [],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "Kia",
+      "model": "Seltos",
+      "status": "matched",
+      "matches": [
+        {
+          "makeId": "kia",
+          "modelId": "seltos",
+          "make": "Kia",
+          "model": "Seltos"
+        }
+      ],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "Kia",
+      "model": "Carens",
+      "status": "matched",
+      "matches": [
+        {
+          "makeId": "kia",
+          "modelId": "carens",
+          "make": "Kia",
+          "model": "Carens"
+        }
+      ],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "Kia",
+      "model": "Carens Clavis",
+      "status": "unmatched",
+      "matches": [],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "Kia",
+      "model": "Carnival",
+      "status": "matched",
+      "matches": [
+        {
+          "makeId": "kia",
+          "modelId": "carnival",
+          "make": "Kia",
+          "model": "Carnival"
+        }
+      ],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "Kia",
+      "model": "Carens Clavis EV",
+      "status": "unmatched",
+      "matches": [],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "Kia",
+      "model": "EV6",
+      "status": "matched",
+      "matches": [
+        {
+          "makeId": "kia",
+          "modelId": "ev6",
+          "make": "Kia",
+          "model": "EV6"
+        }
+      ],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "Kia",
+      "model": "EV9",
+      "status": "matched",
+      "matches": [
+        {
+          "makeId": "kia",
+          "modelId": "ev9",
+          "make": "Kia",
+          "model": "EV9"
+        }
+      ],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "Toyota",
+      "model": "Glanza",
+      "status": "matched",
+      "matches": [
+        {
+          "makeId": "toyota",
+          "modelId": "glanza",
+          "make": "Toyota",
+          "model": "Glanza"
+        }
+      ],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "Toyota",
+      "model": "Urban Cruiser Taisor",
+      "status": "unmatched",
+      "matches": [],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "Toyota",
+      "model": "Rumion",
+      "status": "matched",
+      "matches": [
+        {
+          "makeId": "toyota",
+          "modelId": "rumion",
+          "make": "Toyota",
+          "model": "Rumion"
+        }
+      ],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "Toyota",
+      "model": "Urban Cruiser Hyryder",
+      "status": "unmatched",
+      "matches": [],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "Toyota",
+      "model": "Innova Crysta",
+      "status": "unmatched",
+      "matches": [],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "Toyota",
+      "model": "Innova Hycross",
+      "status": "unmatched",
+      "matches": [],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "Toyota",
+      "model": "Hilux",
+      "status": "matched",
+      "matches": [
+        {
+          "makeId": "toyota",
+          "modelId": "hilux",
+          "make": "Toyota",
+          "model": "Hilux"
+        }
+      ],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "Toyota",
+      "model": "Fortuner",
+      "status": "matched",
+      "matches": [
+        {
+          "makeId": "toyota",
+          "modelId": "fortuner",
+          "make": "Toyota",
+          "model": "Fortuner"
+        }
+      ],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "Toyota",
+      "model": "Legender",
+      "status": "unmatched",
+      "matches": [],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "Toyota",
+      "model": "Camry",
+      "status": "matched",
+      "matches": [
+        {
+          "makeId": "toyota",
+          "modelId": "camry",
+          "make": "Toyota",
+          "model": "Camry"
+        }
+      ],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "Toyota",
+      "model": "Vellfire",
+      "status": "matched",
+      "matches": [
+        {
+          "makeId": "toyota",
+          "modelId": "vellfire",
+          "make": "Toyota",
+          "model": "Vellfire"
+        }
+      ],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "Toyota",
+      "model": "Land Cruiser 300",
+      "status": "unmatched",
+      "matches": [],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "MG Motor",
+      "model": "Comet EV",
+      "status": "unmatched",
+      "matches": [],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "MG Motor",
+      "model": "Windsor EV",
+      "status": "unmatched",
+      "matches": [],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "MG Motor",
+      "model": "ZS EV",
+      "status": "unmatched",
+      "matches": [],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "MG Motor",
+      "model": "Hector",
+      "status": "unmatched",
+      "matches": [],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "MG Motor",
+      "model": "Astor",
+      "status": "unmatched",
+      "matches": [],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "Tata Motors",
+      "model": "Sierra",
+      "status": "unmatched",
+      "matches": [],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "Tata Motors",
+      "model": "Sierra.ev",
+      "status": "unmatched",
+      "matches": [],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "Tata Motors",
+      "model": "Harrier",
+      "status": "unmatched",
+      "matches": [],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "Tata Motors",
+      "model": "Harrier.ev",
+      "status": "unmatched",
+      "matches": [],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "Tata Motors",
+      "model": "Safari",
+      "status": "unmatched",
+      "matches": [],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "Tata Motors",
+      "model": "Nexon",
+      "status": "unmatched",
+      "matches": [],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "Tata Motors",
+      "model": "Nexon.ev",
+      "status": "unmatched",
+      "matches": [],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "Tata Motors",
+      "model": "Punch",
+      "status": "unmatched",
+      "matches": [],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "Tata Motors",
+      "model": "Punch.ev",
+      "status": "unmatched",
+      "matches": [],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "Tata Motors",
+      "model": "Altroz",
+      "status": "unmatched",
+      "matches": [],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "Tata Motors",
+      "model": "Tiago",
+      "status": "unmatched",
+      "matches": [],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "Tata Motors",
+      "model": "Tiago.ev",
+      "status": "unmatched",
+      "matches": [],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "Tata Motors",
+      "model": "Curvv",
+      "status": "unmatched",
+      "matches": [],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "Tata Motors",
+      "model": "Curvv.ev",
+      "status": "unmatched",
+      "matches": [],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "Tata Motors",
+      "model": "Tigor",
+      "status": "unmatched",
+      "matches": [],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "Tata Motors",
+      "model": "Tigor.ev",
+      "status": "unmatched",
+      "matches": [],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "MINI",
+      "model": "Cooper",
+      "status": "matched",
+      "matches": [
+        {
+          "makeId": "mini",
+          "modelId": "cooper",
+          "make": "Mini",
+          "model": "Cooper"
+        }
+      ],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "MINI",
+      "model": "Cooper Convertible",
+      "status": "unmatched",
+      "matches": [],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "MINI",
+      "model": "Countryman C",
+      "status": "unmatched",
+      "matches": [],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "MINI",
+      "model": "Countryman Electric",
+      "status": "unmatched",
+      "matches": [],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "MINI",
+      "model": "John Cooper Works Countryman ALL4",
+      "status": "unmatched",
+      "matches": [],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "Force Motors",
+      "model": "Gurkha",
+      "status": "unmatched",
+      "matches": [],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "Tesla",
+      "model": "Model Y",
+      "status": "matched",
+      "matches": [
+        {
+          "makeId": "tesla",
+          "modelId": "model-y",
+          "make": "Tesla",
+          "model": "Model Y"
+        }
+      ],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "VinFast",
+      "model": "VF 6",
+      "status": "matched",
+      "matches": [
+        {
+          "makeId": "vinfast",
+          "modelId": "vf-6",
+          "make": "Vinfast",
+          "model": "VF 6"
+        }
+      ],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "VinFast",
+      "model": "VF 7",
+      "status": "unmatched",
+      "matches": [],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "VinFast",
+      "model": "VF MPV 7",
+      "status": "unmatched",
+      "matches": [],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "Audi",
+      "model": "Q3",
+      "status": "matched",
+      "matches": [
+        {
+          "makeId": "audi",
+          "modelId": "q3",
+          "make": "Audi",
+          "model": "Q3"
+        }
+      ],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "Audi",
+      "model": "Q5",
+      "status": "matched",
+      "matches": [
+        {
+          "makeId": "audi",
+          "modelId": "q5",
+          "make": "Audi",
+          "model": "Q5"
+        }
+      ],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "Audi",
+      "model": "Q7",
+      "status": "matched",
+      "matches": [
+        {
+          "makeId": "audi",
+          "modelId": "q7",
+          "make": "Audi",
+          "model": "Q7"
+        }
+      ],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "Audi",
+      "model": "Q8",
+      "status": "matched",
+      "matches": [
+        {
+          "makeId": "audi",
+          "modelId": "q8",
+          "make": "Audi",
+          "model": "Q8"
+        }
+      ],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "Audi",
+      "model": "A4",
+      "status": "matched",
+      "matches": [
+        {
+          "makeId": "audi",
+          "modelId": "a4",
+          "make": "Audi",
+          "model": "A4"
+        }
+      ],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "Audi",
+      "model": "A6",
+      "status": "matched",
+      "matches": [
+        {
+          "makeId": "audi",
+          "modelId": "a6",
+          "make": "Audi",
+          "model": "A6"
+        }
+      ],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "Audi",
+      "model": "Q3 Sportback",
+      "status": "unmatched",
+      "matches": [],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "Audi",
+      "model": "SQ8",
+      "status": "matched",
+      "matches": [
+        {
+          "makeId": "audi",
+          "modelId": "sq8",
+          "make": "Audi",
+          "model": "SQ8"
+        }
+      ],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "Audi",
+      "model": "RS Q8 Performance",
+      "status": "unmatched",
+      "matches": [],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "BMW",
+      "model": "2 Series Gran Coupe",
+      "status": "unmatched",
+      "matches": [],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "BMW",
+      "model": "3 Series Long Wheelbase",
+      "status": "unmatched",
+      "matches": [],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "BMW",
+      "model": "5 Series Long Wheelbase",
+      "status": "unmatched",
+      "matches": [],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "BMW",
+      "model": "7 Series",
+      "status": "matched",
+      "matches": [
+        {
+          "makeId": "bmw",
+          "modelId": "7-series",
+          "make": "BMW",
+          "model": "7 Series"
+        }
+      ],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "BMW",
+      "model": "M340i",
+      "status": "unmatched",
+      "matches": [],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "BMW",
+      "model": "X1",
+      "status": "matched",
+      "matches": [
+        {
+          "makeId": "bmw",
+          "modelId": "x1",
+          "make": "BMW",
+          "model": "X1"
+        }
+      ],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "BMW",
+      "model": "X1 Long Wheelbase",
+      "status": "unmatched",
+      "matches": [],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "BMW",
+      "model": "X3",
+      "status": "matched",
+      "matches": [
+        {
+          "makeId": "bmw",
+          "modelId": "x3",
+          "make": "BMW",
+          "model": "X3"
+        }
+      ],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "BMW",
+      "model": "X5",
+      "status": "matched",
+      "matches": [
+        {
+          "makeId": "bmw",
+          "modelId": "x5",
+          "make": "BMW",
+          "model": "X5"
+        }
+      ],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "BMW",
+      "model": "X6 M60i",
+      "status": "unmatched",
+      "matches": [],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "BMW",
+      "model": "X7",
+      "status": "matched",
+      "matches": [
+        {
+          "makeId": "bmw",
+          "modelId": "x7",
+          "make": "BMW",
+          "model": "X7"
+        }
+      ],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "BMW",
+      "model": "i4",
+      "status": "matched",
+      "matches": [
+        {
+          "makeId": "bmw",
+          "modelId": "i4",
+          "make": "BMW",
+          "model": "i4"
+        }
+      ],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "BMW",
+      "model": "i5",
+      "status": "matched",
+      "matches": [
+        {
+          "makeId": "bmw",
+          "modelId": "i5",
+          "make": "BMW",
+          "model": "i5"
+        }
+      ],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "BMW",
+      "model": "i5 Long Wheelbase",
+      "status": "unmatched",
+      "matches": [],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "BMW",
+      "model": "i7",
+      "status": "matched",
+      "matches": [
+        {
+          "makeId": "bmw",
+          "modelId": "i7",
+          "make": "BMW",
+          "model": "i7"
+        }
+      ],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "BMW",
+      "model": "iX",
+      "status": "matched",
+      "matches": [
+        {
+          "makeId": "bmw",
+          "modelId": "ix",
+          "make": "BMW",
+          "model": "iX"
+        }
+      ],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "BMW",
+      "model": "iX1 Long Wheelbase",
+      "status": "unmatched",
+      "matches": [],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "BMW",
+      "model": "M2",
+      "status": "matched",
+      "matches": [
+        {
+          "makeId": "bmw",
+          "modelId": "m2",
+          "make": "BMW",
+          "model": "M2"
+        }
+      ],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "BMW",
+      "model": "M4 Competition",
+      "status": "unmatched",
+      "matches": [],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "BMW",
+      "model": "M5",
+      "status": "matched",
+      "matches": [
+        {
+          "makeId": "bmw",
+          "modelId": "m5",
+          "make": "BMW",
+          "model": "M5"
+        }
+      ],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "BMW",
+      "model": "M440i Convertible",
+      "status": "unmatched",
+      "matches": [],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "BMW",
+      "model": "XM",
+      "status": "matched",
+      "matches": [
+        {
+          "makeId": "bmw",
+          "modelId": "xm",
+          "make": "BMW",
+          "model": "XM"
+        }
+      ],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "BYD",
+      "model": "ATTO 3",
+      "status": "matched",
+      "matches": [
+        {
+          "makeId": "byd",
+          "modelId": "atto-3",
+          "make": "BYD",
+          "model": "Atto 3"
+        }
+      ],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "BYD",
+      "model": "eMAX 7",
+      "status": "unmatched",
+      "matches": [],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "BYD",
+      "model": "SEAL",
+      "status": "matched",
+      "matches": [
+        {
+          "makeId": "byd",
+          "modelId": "seal",
+          "make": "BYD",
+          "model": "Seal"
+        }
+      ],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "BYD",
+      "model": "SEALION 7",
+      "status": "matched",
+      "matches": [
+        {
+          "makeId": "byd",
+          "modelId": "sealion-7",
+          "make": "BYD",
+          "model": "Sealion 7"
+        }
+      ],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "Citroën",
+      "model": "AircrossX",
+      "status": "unmatched",
+      "matches": [],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "Citroën",
+      "model": "ë-C3X",
+      "status": "unmatched",
+      "matches": [],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "Citroën",
+      "model": "C5 Aircross",
+      "status": "matched",
+      "matches": [
+        {
+          "makeId": "citroen",
+          "modelId": "c5-aircross",
+          "make": "Citroën",
+          "model": "C5 Aircross"
+        }
+      ],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "Citroën",
+      "model": "C3X",
+      "status": "unmatched",
+      "matches": [],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "Citroën",
+      "model": "BasaltX",
+      "status": "unmatched",
+      "matches": [],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "Honda",
+      "model": "New City",
+      "status": "unmatched",
+      "matches": [],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "Honda",
+      "model": "New Amaze",
+      "status": "unmatched",
+      "matches": [],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "Honda",
+      "model": "Amaze - 2nd Gen",
+      "status": "unmatched",
+      "matches": [],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "Honda",
+      "model": "All New ZR-V",
+      "status": "unmatched",
+      "matches": [],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "Honda",
+      "model": "New Elevate",
+      "status": "unmatched",
+      "matches": [],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "Jeep",
+      "model": "Compass",
+      "status": "matched",
+      "matches": [
+        {
+          "makeId": "jeep",
+          "modelId": "compass",
+          "make": "Jeep",
+          "model": "Compass"
+        }
+      ],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "Jeep",
+      "model": "Meridian",
+      "status": "unmatched",
+      "matches": [],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "Jeep",
+      "model": "Wrangler",
+      "status": "matched",
+      "matches": [
+        {
+          "makeId": "jeep",
+          "modelId": "wrangler",
+          "make": "Jeep",
+          "model": "Wrangler"
+        }
+      ],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "Jeep",
+      "model": "Grand Cherokee",
+      "status": "matched",
+      "matches": [
+        {
+          "makeId": "jeep",
+          "modelId": "grand-cherokee",
+          "make": "Jeep",
+          "model": "Grand Cherokee"
+        }
+      ],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "Lamborghini",
+      "model": "Urus SE",
+      "status": "matched",
+      "matches": [
+        {
+          "makeId": "lamborghini",
+          "modelId": "urus-se",
+          "make": "Lamborghini",
+          "model": "Urus Se"
+        }
+      ],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "Lamborghini",
+      "model": "Temerario",
+      "status": "matched",
+      "matches": [
+        {
+          "makeId": "lamborghini",
+          "modelId": "temerario",
+          "make": "Lamborghini",
+          "model": "Temerario"
+        }
+      ],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "Lamborghini",
+      "model": "Revuelto",
+      "status": "matched",
+      "matches": [
+        {
+          "makeId": "lamborghini",
+          "modelId": "revuelto",
+          "make": "Lamborghini",
+          "model": "Revuelto"
+        }
+      ],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "Land Rover",
+      "model": "Range Rover",
+      "status": "matched",
+      "matches": [
+        {
+          "makeId": "land-rover",
+          "modelId": "range-rover",
+          "make": "Land Rover",
+          "model": "Range Rover"
+        }
+      ],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "Land Rover",
+      "model": "Range Rover Sport",
+      "status": "matched",
+      "matches": [
+        {
+          "makeId": "land-rover",
+          "modelId": "range-rover-sport",
+          "make": "Land Rover",
+          "model": "Range Rover Sport"
+        }
+      ],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "Land Rover",
+      "model": "Range Rover Velar",
+      "status": "matched",
+      "matches": [
+        {
+          "makeId": "land-rover",
+          "modelId": "range-rover-velar",
+          "make": "Land Rover",
+          "model": "Range Rover Velar"
+        }
+      ],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "Land Rover",
+      "model": "Range Rover Evoque",
+      "status": "matched",
+      "matches": [
+        {
+          "makeId": "land-rover",
+          "modelId": "range-rover-evoque",
+          "make": "Land Rover",
+          "model": "Range Rover Evoque"
+        }
+      ],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "Land Rover",
+      "model": "Defender",
+      "status": "matched",
+      "matches": [
+        {
+          "makeId": "land-rover",
+          "modelId": "defender",
+          "make": "Land Rover",
+          "model": "Defender"
+        }
+      ],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "Land Rover",
+      "model": "Discovery",
+      "status": "matched",
+      "matches": [
+        {
+          "makeId": "land-rover",
+          "modelId": "discovery",
+          "make": "Land Rover",
+          "model": "Discovery"
+        }
+      ],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "Land Rover",
+      "model": "Discovery Sport",
+      "status": "matched",
+      "matches": [
+        {
+          "makeId": "land-rover",
+          "modelId": "discovery-sport",
+          "make": "Land Rover",
+          "model": "Discovery Sport"
+        }
+      ],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "Lexus",
+      "model": "ES",
+      "status": "matched",
+      "matches": [
+        {
+          "makeId": "lexus",
+          "modelId": "es",
+          "make": "Lexus",
+          "model": "ES"
+        }
+      ],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "Lexus",
+      "model": "NX",
+      "status": "matched",
+      "matches": [
+        {
+          "makeId": "lexus",
+          "modelId": "nx",
+          "make": "Lexus",
+          "model": "NX"
+        }
+      ],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "Lexus",
+      "model": "RX",
+      "status": "matched",
+      "matches": [
+        {
+          "makeId": "lexus",
+          "modelId": "rx",
+          "make": "Lexus",
+          "model": "RX"
+        }
+      ],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "Lexus",
+      "model": "LX",
+      "status": "matched",
+      "matches": [
+        {
+          "makeId": "lexus",
+          "modelId": "lx",
+          "make": "Lexus",
+          "model": "LX"
+        }
+      ],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "Lexus",
+      "model": "LM",
+      "status": "matched",
+      "matches": [
+        {
+          "makeId": "lexus",
+          "modelId": "lm",
+          "make": "Lexus",
+          "model": "LM"
+        }
+      ],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "Maserati",
+      "model": "Grecale",
+      "status": "matched",
+      "matches": [
+        {
+          "makeId": "maserati",
+          "modelId": "grecale",
+          "make": "Maserati",
+          "model": "Grecale"
+        }
+      ],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "Maserati",
+      "model": "Grecale Folgore",
+      "status": "unmatched",
+      "matches": [],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "Maserati",
+      "model": "GranTurismo",
+      "status": "unmatched",
+      "matches": [],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "Maserati",
+      "model": "GranCabrio",
+      "status": "matched",
+      "matches": [
+        {
+          "makeId": "maserati",
+          "modelId": "grancabrio",
+          "make": "Maserati",
+          "model": "Grancabrio"
+        }
+      ],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "Maserati",
+      "model": "MCPURA",
+      "status": "matched",
+      "matches": [
+        {
+          "makeId": "maserati",
+          "modelId": "mcpura",
+          "make": "Maserati",
+          "model": "MCPura"
+        }
+      ],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "Maserati",
+      "model": "MCPURA Cielo",
+      "status": "unmatched",
+      "matches": [],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "Maserati",
+      "model": "GT2 Stradale",
+      "status": "matched",
+      "matches": [
+        {
+          "makeId": "maserati",
+          "modelId": "gt2-stradale",
+          "make": "Maserati",
+          "model": "GT2 Stradale"
+        }
+      ],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "Aston Martin",
+      "model": "Vantage",
+      "status": "matched",
+      "matches": [
+        {
+          "makeId": "aston-martin",
+          "modelId": "vantage",
+          "make": "Aston Martin",
+          "model": "Vantage"
+        }
+      ],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "Aston Martin",
+      "model": "DB12",
+      "status": "matched",
+      "matches": [
+        {
+          "makeId": "aston-martin",
+          "modelId": "db12",
+          "make": "Aston Martin",
+          "model": "DB12"
+        }
+      ],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "Aston Martin",
+      "model": "DBX",
+      "status": "matched",
+      "matches": [
+        {
+          "makeId": "aston-martin",
+          "modelId": "dbx",
+          "make": "Aston Martin",
+          "model": "DBX"
+        }
+      ],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "Aston Martin",
+      "model": "Vanquish",
+      "status": "matched",
+      "matches": [
+        {
+          "makeId": "aston-martin",
+          "modelId": "vanquish",
+          "make": "Aston Martin",
+          "model": "Vanquish"
+        }
+      ],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "Bentley",
+      "model": "Bentayga",
+      "status": "matched",
+      "matches": [
+        {
+          "makeId": "bentley",
+          "modelId": "bentayga",
+          "make": "Bentley",
+          "model": "Bentayga"
+        }
+      ],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "Bentley",
+      "model": "Bentayga Extended Wheelbase",
+      "status": "unmatched",
+      "matches": [],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "Bentley",
+      "model": "Continental GT",
+      "status": "matched",
+      "matches": [
+        {
+          "makeId": "bentley",
+          "modelId": "continental-gt",
+          "make": "Bentley",
+          "model": "Continental GT"
+        }
+      ],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "Bentley",
+      "model": "Continental GT Convertible",
+      "status": "unmatched",
+      "matches": [],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "Bentley",
+      "model": "Flying Spur",
+      "status": "matched",
+      "matches": [
+        {
+          "makeId": "bentley",
+          "modelId": "flying-spur",
+          "make": "Bentley",
+          "model": "Flying Spur"
+        }
+      ],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "Ferrari",
+      "model": "Amalfi",
+      "status": "matched",
+      "matches": [
+        {
+          "makeId": "ferrari",
+          "modelId": "amalfi",
+          "make": "Ferrari",
+          "model": "Amalfi"
+        }
+      ],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "Ferrari",
+      "model": "Amalfi Spider",
+      "status": "unmatched",
+      "matches": [],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "Ferrari",
+      "model": "296 GTB",
+      "status": "matched",
+      "matches": [
+        {
+          "makeId": "ferrari",
+          "modelId": "296-gtb",
+          "make": "Ferrari",
+          "model": "296 GTB"
+        }
+      ],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "Ferrari",
+      "model": "849 Testarossa",
+      "status": "matched",
+      "matches": [
+        {
+          "makeId": "ferrari",
+          "modelId": "849-testarossa",
+          "make": "Ferrari",
+          "model": "849 Testarossa"
+        }
+      ],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "Ferrari",
+      "model": "12Cilindri Coupe",
+      "status": "unmatched",
+      "matches": [],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "Ferrari",
+      "model": "12Cilindri Spider",
+      "status": "matched",
+      "matches": [
+        {
+          "makeId": "ferrari",
+          "modelId": "12cilindri-spider",
+          "make": "Ferrari",
+          "model": "12CILINDRI Spider"
+        }
+      ],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "Ferrari",
+      "model": "Purosangue",
+      "status": "matched",
+      "matches": [
+        {
+          "makeId": "ferrari",
+          "modelId": "purosangue",
+          "make": "Ferrari",
+          "model": "Purosangue"
+        }
+      ],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "McLaren",
+      "model": "Artura",
+      "status": "matched",
+      "matches": [
+        {
+          "makeId": "mclaren",
+          "modelId": "artura",
+          "make": "McLaren",
+          "model": "Artura"
+        }
+      ],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "McLaren",
+      "model": "GTS",
+      "status": "matched",
+      "matches": [
+        {
+          "makeId": "mclaren",
+          "modelId": "gts",
+          "make": "McLaren",
+          "model": "Gts"
+        }
+      ],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "McLaren",
+      "model": "750S",
+      "status": "matched",
+      "matches": [
+        {
+          "makeId": "mclaren",
+          "modelId": "750s",
+          "make": "McLaren",
+          "model": "750S"
+        }
+      ],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "Mercedes-Benz",
+      "model": "CLA",
+      "status": "matched",
+      "matches": [
+        {
+          "makeId": "mercedes-benz",
+          "modelId": "cla",
+          "make": "Mercedes-Benz",
+          "model": "CLA"
+        }
+      ],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "Mercedes-Benz",
+      "model": "C-Class",
+      "status": "matched",
+      "matches": [
+        {
+          "makeId": "mercedes-benz",
+          "modelId": "c-class",
+          "make": "Mercedes-Benz",
+          "model": "C-Class"
+        }
+      ],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "Mercedes-Benz",
+      "model": "E-Class Sedan Long",
+      "status": "unmatched",
+      "matches": [],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "Mercedes-Benz",
+      "model": "S-Class",
+      "status": "matched",
+      "matches": [
+        {
+          "makeId": "mercedes-benz",
+          "modelId": "s-class",
+          "make": "Mercedes-Benz",
+          "model": "S-Class"
+        }
+      ],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "Mercedes-Benz",
+      "model": "Mercedes-Maybach S-Class",
+      "status": "unmatched",
+      "matches": [],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "Mercedes-Benz",
+      "model": "E-Class Sedan",
+      "status": "unmatched",
+      "matches": [],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "Mercedes-Benz",
+      "model": "EQS",
+      "status": "matched",
+      "matches": [
+        {
+          "makeId": "mercedes-benz",
+          "modelId": "eqs",
+          "make": "Mercedes-Benz",
+          "model": "EQS"
+        }
+      ],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "Mercedes-Benz",
+      "model": "Mercedes-Maybach EQS SUV",
+      "status": "unmatched",
+      "matches": [],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "Mercedes-Benz",
+      "model": "GLA",
+      "status": "matched",
+      "matches": [
+        {
+          "makeId": "mercedes-benz",
+          "modelId": "gla",
+          "make": "Mercedes-Benz",
+          "model": "GLA"
+        }
+      ],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "Mercedes-Benz",
+      "model": "GLC",
+      "status": "matched",
+      "matches": [
+        {
+          "makeId": "mercedes-benz",
+          "modelId": "glc",
+          "make": "Mercedes-Benz",
+          "model": "GLC"
+        }
+      ],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "Mercedes-Benz",
+      "model": "GLE",
+      "status": "matched",
+      "matches": [
+        {
+          "makeId": "mercedes-benz",
+          "modelId": "gle",
+          "make": "Mercedes-Benz",
+          "model": "GLE"
+        }
+      ],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "Mercedes-Benz",
+      "model": "GLS",
+      "status": "matched",
+      "matches": [
+        {
+          "makeId": "mercedes-benz",
+          "modelId": "gls",
+          "make": "Mercedes-Benz",
+          "model": "GLS"
+        }
+      ],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "Mercedes-Benz",
+      "model": "Mercedes-Maybach GLS",
+      "status": "unmatched",
+      "matches": [],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "Mercedes-Benz",
+      "model": "G-Class",
+      "status": "matched",
+      "matches": [
+        {
+          "makeId": "mercedes-benz",
+          "modelId": "g-class",
+          "make": "Mercedes-Benz",
+          "model": "G-Class"
+        }
+      ],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "Mercedes-Benz",
+      "model": "GLC Coupé",
+      "status": "unmatched",
+      "matches": [],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "Mercedes-Benz",
+      "model": "GLE Coupé",
+      "status": "unmatched",
+      "matches": [],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "Mercedes-Benz",
+      "model": "CLE Cabriolet",
+      "status": "unmatched",
+      "matches": [],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "Mercedes-Benz",
+      "model": "Mercedes-Maybach SL Monogram Series",
+      "status": "unmatched",
+      "matches": [],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "Mercedes-Benz",
+      "model": "V-Class",
+      "status": "matched",
+      "matches": [
+        {
+          "makeId": "mercedes-benz",
+          "modelId": "v-class",
+          "make": "Mercedes-Benz",
+          "model": "V-Class"
+        }
+      ],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "Mercedes-Benz",
+      "model": "A-Class Hatchback",
+      "status": "unmatched",
+      "matches": [],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "Mercedes-Benz",
+      "model": "CLE Coupé",
+      "status": "unmatched",
+      "matches": [],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "Mercedes-Benz",
+      "model": "Mercedes-AMG GT Coupé",
+      "status": "unmatched",
+      "matches": [],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "Mercedes-Benz",
+      "model": "GLC Electric",
+      "status": "unmatched",
+      "matches": [],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "Mercedes-Benz",
+      "model": "EQS SUV",
+      "status": "unmatched",
+      "matches": [],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "Nissan",
+      "model": "Tekton",
+      "status": "unmatched",
+      "matches": [],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "Nissan",
+      "model": "Gravite",
+      "status": "unmatched",
+      "matches": [],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "Nissan",
+      "model": "Magnite",
+      "status": "unmatched",
+      "matches": [],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "Porsche",
+      "model": "911",
+      "status": "matched",
+      "matches": [
+        {
+          "makeId": "porsche",
+          "modelId": "911",
+          "make": "Porsche",
+          "model": "911"
+        }
+      ],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "Porsche",
+      "model": "Taycan",
+      "status": "matched",
+      "matches": [
+        {
+          "makeId": "porsche",
+          "modelId": "taycan",
+          "make": "Porsche",
+          "model": "Taycan"
+        }
+      ],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "Porsche",
+      "model": "Panamera",
+      "status": "matched",
+      "matches": [
+        {
+          "makeId": "porsche",
+          "modelId": "panamera",
+          "make": "Porsche",
+          "model": "Panamera"
+        }
+      ],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "Porsche",
+      "model": "Macan",
+      "status": "matched",
+      "matches": [
+        {
+          "makeId": "porsche",
+          "modelId": "macan",
+          "make": "Porsche",
+          "model": "Macan"
+        }
+      ],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "Porsche",
+      "model": "Cayenne",
+      "status": "matched",
+      "matches": [
+        {
+          "makeId": "porsche",
+          "modelId": "cayenne",
+          "make": "Porsche",
+          "model": "Cayenne"
+        }
+      ],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "Renault",
+      "model": "Duster",
+      "status": "matched",
+      "matches": [
+        {
+          "makeId": "renault",
+          "modelId": "duster",
+          "make": "Renault",
+          "model": "Duster"
+        }
+      ],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "Renault",
+      "model": "Triber",
+      "status": "unmatched",
+      "matches": [],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "Renault",
+      "model": "Kiger",
+      "status": "unmatched",
+      "matches": [],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "Renault",
+      "model": "Kwid",
+      "status": "matched",
+      "matches": [
+        {
+          "makeId": "renault",
+          "modelId": "kwid",
+          "make": "Renault",
+          "model": "Kwid"
+        }
+      ],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "Rolls-Royce",
+      "model": "Ghost",
+      "status": "matched",
+      "matches": [
+        {
+          "makeId": "rolls-royce",
+          "modelId": "ghost",
+          "make": "Rolls-Royce",
+          "model": "Ghost"
+        }
+      ],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "Rolls-Royce",
+      "model": "Phantom",
+      "status": "matched",
+      "matches": [
+        {
+          "makeId": "rolls-royce",
+          "modelId": "phantom",
+          "make": "Rolls-Royce",
+          "model": "Phantom"
+        }
+      ],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "Rolls-Royce",
+      "model": "Cullinan",
+      "status": "matched",
+      "matches": [
+        {
+          "makeId": "rolls-royce",
+          "modelId": "cullinan",
+          "make": "Rolls-Royce",
+          "model": "Cullinan"
+        }
+      ],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "Rolls-Royce",
+      "model": "Spectre",
+      "status": "matched",
+      "matches": [
+        {
+          "makeId": "rolls-royce",
+          "modelId": "spectre",
+          "make": "Rolls-Royce",
+          "model": "Spectre"
+        }
+      ],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "Škoda",
+      "model": "Kylaq",
+      "status": "unmatched",
+      "matches": [],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "Škoda",
+      "model": "Slavia",
+      "status": "unmatched",
+      "matches": [],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "Škoda",
+      "model": "Kushaq",
+      "status": "unmatched",
+      "matches": [],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "Škoda",
+      "model": "Kodiaq",
+      "status": "matched",
+      "matches": [
+        {
+          "makeId": "skoda",
+          "modelId": "kodiaq",
+          "make": "Škoda",
+          "model": "Kodiaq"
+        }
+      ],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "Škoda",
+      "model": "Octavia RS",
+      "status": "unmatched",
+      "matches": [],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "Škoda",
+      "model": "Superb",
+      "status": "matched",
+      "matches": [
+        {
+          "makeId": "skoda",
+          "modelId": "superb",
+          "make": "Škoda",
+          "model": "Superb"
+        }
+      ],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "Volkswagen",
+      "model": "Taigun",
+      "status": "unmatched",
+      "matches": [],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "Volkswagen",
+      "model": "Tayron",
+      "status": "matched",
+      "matches": [
+        {
+          "makeId": "volkswagen",
+          "modelId": "tayron",
+          "make": "Volkswagen",
+          "model": "Tayron"
+        }
+      ],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "Volkswagen",
+      "model": "Virtus",
+      "status": "matched",
+      "matches": [
+        {
+          "makeId": "volkswagen",
+          "modelId": "virtus",
+          "make": "Volkswagen",
+          "model": "Virtus"
+        }
+      ],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "Volkswagen",
+      "model": "Golf GTI",
+      "status": "unmatched",
+      "matches": [],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "Volvo Cars",
+      "model": "XC90",
+      "status": "unmatched",
+      "matches": [],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "Volvo Cars",
+      "model": "XC60",
+      "status": "unmatched",
+      "matches": [],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "Volvo Cars",
+      "model": "EC40",
+      "status": "unmatched",
+      "matches": [],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "Volvo Cars",
+      "model": "EX30",
+      "status": "unmatched",
+      "matches": [],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "Volvo Cars",
+      "model": "EX90",
+      "status": "unmatched",
+      "matches": [],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "Isuzu",
+      "model": "mu-X",
+      "status": "matched",
+      "matches": [
+        {
+          "makeId": "isuzu",
+          "modelId": "mu-x",
+          "make": "Isuzu",
+          "model": "Mu-X"
+        }
+      ],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "MG Motor",
+      "model": "Hector Tomahawk EV",
+      "status": "unmatched",
+      "matches": [],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "MG Motor",
+      "model": "Hector Tomahawk PHEV",
+      "status": "unmatched",
+      "matches": [],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "MG Motor",
+      "model": "Majestor",
+      "status": "unmatched",
+      "matches": [],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "MG Motor",
+      "model": "Cyberster",
+      "status": "unmatched",
+      "matches": [],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "MG Motor",
+      "model": "M9",
+      "status": "unmatched",
+      "matches": [],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "Toyota",
+      "model": "Urban Cruiser Ebella",
+      "status": "unmatched",
+      "matches": [],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "Mahindra",
+      "model": "XUV 3XO EV",
+      "status": "unmatched",
+      "matches": [],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "Mahindra",
+      "model": "XEV 9S",
+      "status": "unmatched",
+      "matches": [],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "Lotus",
+      "model": "Eletre",
+      "status": "matched",
+      "matches": [
+        {
+          "makeId": "lotus",
+          "modelId": "eletre",
+          "make": "Lotus",
+          "model": "Eletre"
+        }
+      ],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "Lotus",
+      "model": "Emeya",
+      "status": "matched",
+      "matches": [
+        {
+          "makeId": "lotus",
+          "modelId": "emeya",
+          "make": "Lotus",
+          "model": "Emeya"
+        }
+      ],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    },
+    {
+      "brand": "Lotus",
+      "model": "Emira",
+      "status": "matched",
+      "matches": [
+        {
+          "makeId": "lotus",
+          "modelId": "emira",
+          "make": "Lotus",
+          "model": "Emira"
+        }
+      ],
+      "indiaAvailability": null,
+      "indiaSpecifications": null,
+      "publicationStatus": "quarantined"
+    }
+  ]
+}
