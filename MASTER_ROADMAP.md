@@ -399,3 +399,7 @@ Added reload/revocation browser assertions and legal launch gate document. Stage
 ### Stage 6 local implementation checkpoint
 
 Separate stage6-firebase-local branch: proposed rules and demo-project emulator configuration (production rules unchanged), anonymous/authenticated boundary tests, offline import and rollback planner and unit tests, local-only CI. Planner cannot activate or write production. Full normalized schema and source approval verification remain gates; no production eligible records. Stage 4/5 browser QA remains open. No OEM checks or deployment.
+
+### Stage 6 normalized validation checkpoint
+
+Reuses normalized catalogue validator with actual source registry, requires published lineage, exact collection structure and safety variant/model consistency; emits offline checksum and no activation. Rollback validates current version and integer target count. Browser selected-state test identifiers added across branches after repeated assertion failures. CI pending; production rules unchanged. No OEM checks or deployment.
