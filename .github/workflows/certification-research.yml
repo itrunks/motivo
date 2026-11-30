@@ -1,0 +1,24 @@
+name: Certification research
+on:
+  push:
+    branches: [stage8-catalogue-local]
+    paths:
+      - 'scripts/research_autoplus_metadata.py'
+      - 'scripts/validate_government_source_review.py'
+      - 'research/india/government-variant-source-review.json'
+      - '.github/workflows/certification-research.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  research:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/validate_government_source_review.py
+      - run: python3 scripts/research_autoplus_metadata.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: autoplus-metadata
+          path: research-output/autoplus-metadata.json
