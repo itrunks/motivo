@@ -1,12 +1,16 @@
 # Motivo master roadmap
 
+## Owner scope change — 2026-11-30
+
+Owner directs that all further OEM audits and OEM checks across every brand/model be deferred. Preserve existing evidence and unresolved gaps; do not mark incomplete audits as verified. Proceed to Stage 3 using existing evidence and eligible alternative sources, with validation and publication safeguards unchanged. Stage 1/2 OEM gaps are deferred rather than resolved. No Firebase production writes authorized by this scope change.
+
 Owner direction (2026-11-28): full India passenger-car catalogue before public launch; no pending audits. Firebase access only after stages 1–5. This roadmap supersedes earlier launch sequencing.
 
 | Stage | Gate | Status |
 |---|---|---|
-| 1 | Current OEM brand/model/exact variant inventory reconciled | In progress |
-| 2 | All audits resolved; unknown fields explicitly documented | Pending |
-| 3 | Source approvals, normalized production catalogue, validation | Pending |
+| 1 | Current OEM brand/model/exact variant inventory reconciled | Deferred (owner scope change) |
+| 2 | All audits resolved; unknown fields explicitly documented | Deferred (no further OEM checks) |
+| 3 | Source approvals, normalized production catalogue, validation | In progress |
 | 4 | Website search, filters, recommendations, comparison and local QA | Pending |
 | 5 | Ads code disabled by default, privacy, terms, consent, hosting eligibility | Pending |
 | 6 | Firebase import, API, rules, backup and rollback | On hold |
