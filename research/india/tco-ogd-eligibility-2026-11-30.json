@@ -1,0 +1,45 @@
+{
+  "date": "2026-11-30",
+  "ci": {
+    "run": 46404828224,
+    "conclusion": "success"
+  },
+  "tco": {
+    "url": "https://huggingface.co/datasets/bhavabhuthi/tco-india/blob/main/README.md",
+    "declaredCompilationLicense": "CC-BY-4.0",
+    "declaredFactsLicense": "CC0-1.0",
+    "notice": "Non-commercial research and educational use",
+    "upstream": [
+      "CarDekho",
+      "CarWale"
+    ],
+    "decision": "hold_pending_clarification_and_upstream_review",
+    "documentedFiles": [
+      "car/brands.parquet",
+      "car/models.parquet",
+      "car/variants.parquet",
+      "car/prices.parquet"
+    ],
+    "documentedFields": [
+      "source_coverage",
+      "variant",
+      "city",
+      "dated on-road price"
+    ],
+    "fileInspection": "Tree and viewer inaccessible; no parquet bytes accessed",
+    "recordsRetrieved": 0
+  },
+  "ogd": {
+    "url": "https://data.gov.in/catalogs/",
+    "catalogue": "Vehicle Statistics Report for the year 2026",
+    "publisher": "Karnataka Transport Department",
+    "resources": 10,
+    "scope": "Office and month registration counts by category",
+    "portalNotice": "Sandbox and maintenance notice observed",
+    "decision": "aggregate research only, actual resource licence and bytes not inspected",
+    "recordsRetrieved": 0
+  },
+  "approvedRecords": 0,
+  "mappingsValidated": 0,
+  "productionWrites": 0
+}
